@@ -1,15 +1,15 @@
 {
-  "date": "2026-11-29",
-  "written_at": "2026-11-29T12:43:15Z",
-  "title": "AI Rebound Meets a Near-Certain Fed Hike as Jobs Week Starts",
-  "dek": "Stocks head into the last trading day of November after their best week since April 2025, led by a rebound in battered AI and chip shares. The week ahead tests that rally with a full slate of labor data, Friday's jobs report, and a Fed that markets expect to raise rates on December 9.",
+  "date": "2026-11-30",
+  "written_at": "2026-11-30T12:43:14Z",
+  "title": "Tech Rally Extends Into Month-End as Huang and Jobs Week Loom",
+  "dek": "U.S. stock futures point higher on the last trading day of November, led again by chip and memory stocks after a powerful Asian session. Investors are weighing that momentum against a week that brings Nvidia CEO Jensen Huang before Congress, a full slate of labor data and a Fed hike that markets treat as nearly certain on December 9.",
   "quick": [
-    "S&P 500 rose 1.6% Friday to 7,297.49 and 5.6% for the week, its best week since April 2025; Nasdaq gained about 6.7% on the week.",
-    "Fed funds futures price a quarter-point hike on December 9 as close to certain, with roughly a 60% chance of another in January.",
-    "10-year Treasury yield ended near 4.94%; the 30-year sits above 5.3%.",
-    "OPEC+ meets today and is expected to hold output targets steady for early 2027; Brent ended the week near $95, WTI near $83.",
-    "Regulators closed Indiana's United Fidelity Bank, the largest U.S. bank failure since 2024; First Citizens takes over its deposits.",
-    "Big data week: ISM manufacturing and JOLTS Tuesday, ISM services Thursday, November jobs report Friday (about 90,000 expected)."
+    "Futures up early: Nasdaq-100 about 1.2%, S&P 500 about 0.6%, Dow about 0.2%, per Yahoo Finance, after the S&P's best week since April 2025.",
+    "Asia surged: Korea's Kospi jumped 6.2% after authorities expanded a market stabilization fund; Japan's Nikkei closed back above 60,000.",
+    "OPEC+ kept first-quarter 2027 targets unchanged but pushed 2027 quota decisions to June; Brent edged up to near $96.70, still headed for a roughly 20% monthly drop.",
+    "Spain's center-right Popular Party won Sunday's election and is expected to govern with Vox; Spanish bank shares rose.",
+    "Reports say Tesla and SpaceX are nearing an all-stock merger; Tesla shares rose premarket. Neither company has confirmed a deal.",
+    "Today: Chicago PMI (9:45 a.m. ET), Cyber Monday spending, Rubrik earnings after the close. Huang faces closed-door House briefings Tuesday."
   ],
   "sections": [
     {
@@ -18,45 +18,45 @@
       "blocks": [
         {
           "type": "point",
-          "head": "AI and chip stocks stage a sharp holiday-week comeback",
-          "what": "After a steep sell-off in AI-linked companies that, per Fox Business, erased the Nasdaq's gains for the year and pushed the S&P 500 and Dow into correction territory, buyers returned in force. In Friday's shortened session the S&P 500 rose 1.6%, the Nasdaq Composite 2.3% and the Dow 1.2%. For the week the S&P 500 gained 5.6%, the Nasdaq about 6.7% and the Dow about 5.5%, according to Reuters. Memory and chip names led Friday: Sandisk jumped almost 16%, Micron about 7.6% and Marvell about 7.3%.",
-          "why": "Tech and communication services carry the most weight in the S&P 500, so the direction of AI stocks largely sets the direction of the index. Investors quoted by Reuters said the bounce has not answered the core question of whether heavy AI infrastructure spending will pay off, so volatility in megacap tech is likely to stay high.",
-          "watch": "Whether the rally holds on Monday, the last trading day of a month in which Reuters reported the S&P 500 and Nasdaq were tracking their worst November since 2008."
+          "head": "Chip and AI stocks keep rebounding into month-end",
+          "what": "U.S. stock futures rose early Monday, with Nasdaq-100 futures up about 1.2%, S&P 500 futures about 0.6% and Dow futures about 0.2%, according to Yahoo Finance. That follows a week in which the S&P 500 and Dow each gained about 5.7% and the Nasdaq Composite 6.7%, after the S&P had fallen more than 11% from its October record. Memory and chip names are again leading premarket: Micron was up about 4% and AMD and Broadcom each about 1.8%, according to Investing.com.",
+          "why": "Technology and communication services are the largest weights in the S&P 500, so chip stocks largely set the index's direction. Analysts quoted in market coverage say the rebound still has to prove itself.",
+          "watch": "Whether the rally holds into the close on a month-end day, when fund rebalancing can add volatility."
         },
         {
           "type": "point",
-          "head": "Fed hike on December 9 is now almost fully priced in",
-          "what": "The Fed has been raising rates since September, and its target range now stands at 3.75% to 4.00%. October's PCE inflation report, released November 25, showed headline prices up 3.8% from a year earlier and core prices up 3.3%, both rising 0.3% for the month, with core slightly above the roughly 3.2% consensus. CME FedWatch readings cited by several outlets put the odds of a quarter-point hike to 4.00% to 4.25% at roughly 98% to 99%.",
-          "why": "A hike is already in prices, so the market's focus is shifting to how many more follow. Pricing that leans toward further increases in January keeps pressure on short-term Treasury yields, supports the dollar and weighs on rate-sensitive groups like small caps, real estate and utilities.",
-          "watch": "Friday's jobs report is the last major data point before the meeting; a strong number could revive talk of a larger move."
+          "head": "Huang heads to Capitol Hill this week",
+          "what": "Nvidia CEO Jensen Huang is due to give a closed-door, transcribed briefing Tuesday to three House committees (Foreign Affairs, Intelligence and the Select Committee on the Chinese Communist Party), then testify publicly before the Senate Banking Committee on Thursday, according to CNBC and The Hill. Lawmakers are focused on China's access to Nvidia chips and related national-security questions. Nvidia shares slipped just under 1% premarket to about $149, according to several market reports, even as other chip stocks rose.",
+          "why": "Nvidia is one of the biggest weights in both the S&P 500 and Nasdaq. Any new export restrictions or findings from the hearings could move the whole semiconductor group and the AI trade more broadly.",
+          "watch": "Thursday's public Senate session, scheduled for 10 a.m. ET."
         },
         {
           "type": "point",
-          "head": "OPEC+ meets today to set policy for early 2027",
-          "what": "OPEC+ ministers meet Sunday after the group's current output framework runs only through December 31. Reuters, citing people familiar with the talks, reported the group agreed in principle to keep first-quarter 2027 targets unchanged. Iraq and Kazakhstan have challenged assessments of their production capacity as too low, complicating plans for new 2027 baselines. Brent settled Friday near $95.44 and posted its first weekly gain of November, while WTI near $83 fell for a fourth straight week.",
-          "why": "Oil sits near $95 Brent largely because of Middle East supply risk tied to the US-Iran war, including attacks on tankers and Saudi energy facilities. A steady OPEC+ decision would leave that risk premium in place; any surprise on quotas would move energy stocks, inflation expectations and Treasury yields.",
-          "watch": "The official communique later today and how crude trades when futures reopen Sunday evening."
+          "head": "Fed hike next week is nearly fully priced in",
+          "what": "The Fed's target range is 3.75% to 4.00%, and fed funds futures tracked by CME FedWatch put the odds of a quarter-point hike on December 9 at roughly 95% to 99%, according to several reports. Economists surveyed by Bloomberg expect Friday's jobs report to show payrolls rose about 90,000 in November, with unemployment steady at 4.1%.",
+          "why": "With a December hike already in prices, this week's labor data mainly shape expectations for January and beyond. A strong report would tend to lift short-term Treasury yields and the dollar and weigh on rate-sensitive stocks; a weak one could ease that pressure.",
+          "watch": "Friday's November jobs report, the last major data point before the Fed meets."
         },
         {
           "type": "point",
-          "head": "United Fidelity Bank closed in biggest U.S. failure since 2024",
-          "what": "The Office of the Comptroller of the Currency closed Evansville, Indiana-based United Fidelity Bank on Friday and named the FDIC receiver, according to CNBC and NPR. First Citizens Bank & Trust is taking on substantially all deposits and buying substantially all assets, and the bank's 22 branches will reopen under the First Citizens name. United Fidelity had about $5.9 billion in assets and $5.4 billion in deposits; the FDIC estimates the cost to its insurance fund at $1.83 billion. It is the seventh FDIC-insured bank failure this year.",
-          "why": "The failure is small relative to the banking system and depositors are covered, but it arrives as the Fed raises rates. Regional bank shares and First Citizens stock are the most direct read-throughs on Monday.",
-          "watch": "Any signs of stress at other mid-sized lenders and how the regional bank ETF trades Monday."
+          "head": "OPEC+ holds steady, delays 2027 quotas to June",
+          "what": "OPEC+ kept its production targets unchanged for the first quarter of 2027 but put off decisions on 2027 quotas until a June 6 meeting, after Iraq held up a review of members' production capacity, according to Reuters-based reports. The January Brent contract rose about 1.3% to $96.72 a barrel Monday morning, according to CNBC. Both Brent and WTI are still on track to fall about 20% in November, their first monthly drop since June.",
+          "why": "The delay prolongs uncertainty about supply next year, as some analysts warn of a possible glut. For now, attacks on tankers and Saudi energy sites tied to the US-Iran war are limiting the decline, which keeps energy stocks and inflation expectations sensitive to Middle East headlines.",
+          "watch": "January Brent expires today, and the February contract trades several dollars lower, so headline Brent quotes may drop on the roll."
         },
         {
           "type": "point",
-          "head": "Nvidia steadies after Huang's reinstatement as CEO",
-          "what": "Nvidia's board reinstated Jensen Huang as president and CEO on November 23, after he resigned November 12, according to the company and Reuters. Nvidia said an independent investigation will continue with Huang's cooperation and announced a new board committee on trade compliance and national security. The Wall Street Journal and Reuters reported that the SEC is also probing the company. Nvidia shares rose 0.8% Friday after trading lower most of the session.",
-          "why": "Nvidia is one of the largest weights in the S&P 500 and Nasdaq, so news about its leadership and the probes moves the indexes and the wider chip group.",
-          "watch": "Any updates on the investigation or SEC inquiry."
+          "head": "Tesla and SpaceX reportedly near an all-stock merger",
+          "what": "The Wall Street Journal, citing people familiar with the talks, reported that Tesla and SpaceX could agree to combine by year-end or shortly after, creating a company worth roughly $3.4 trillion, which would be the largest corporate deal on record. Neither company has confirmed a deal, price or timetable. Tesla rose premarket after jumping about 5% Friday.",
+          "why": "Tesla is one of the largest S&P 500 and Nasdaq stocks, so merger headlines can move consumer-discretionary sector returns. The exchange ratio, and how much Tesla holders are paid, is the main open question.",
+          "watch": "Any official confirmation or terms from either company."
         },
         {
           "type": "point",
-          "head": "Holiday shopping off to a strong online start",
-          "what": "Adobe reported that U.S. shoppers spent $9.7 billion online on Black Friday by 6:30 p.m. ET, 12.8% more than at the same point a year earlier, against its full-day forecast of $13 billion to $13.4 billion. Adobe expects Cyber Monday to bring in $15.1 billion, up 6.2%. Adobe's figures are not adjusted for inflation, which is running near 3.8% by the PCE measure.",
-          "why": "Spending data feed directly into retail and e-commerce stocks and into the debate over how well consumers are holding up under higher rates.",
-          "watch": "Adobe's final Black Friday tally and Cyber Monday results."
+          "head": "Spain's right wins power; Spanish banks rally",
+          "what": "Prime Minister Pedro Sánchez conceded after Sunday's snap election. The center-right Popular Party won about 132 to 134 seats and the hard-right Vox 52, together above the 176 needed for a majority in the 350-seat parliament, according to CNBC and other outlets. Spain's IBEX 35 rose about 1% to 1.5% Monday morning, led by Santander, BBVA and CaixaBank, according to Reuters and Investing.com.",
+          "why": "Investors are betting that a new right-leaning government could scale back or remove a windfall tax on Spanish lenders, according to Reuters.",
+          "watch": "Coalition talks between PP leader Alberto Núñez Feijóo and Vox."
         }
       ]
     },
@@ -65,16 +65,16 @@
       "kicker": "Asia, Europe, FX",
       "blocks": [
         {
-          "type": "p",
-          "text": "It is Sunday, so Asian markets have not yet opened for the new week; trading in Tokyo, Hong Kong and Shanghai begins Sunday evening U.S. time. The figures below are Friday's closes."
-        },
-        {
           "type": "sub",
           "text": "Asia"
         },
         {
           "type": "p",
-          "text": "Asia rallied Friday as the global chip sell-off eased. Japan's Nikkei 225 rose about 2.1% to 58,711. Hong Kong's Hang Seng gained about 2.1%, and the Shanghai Composite climbed about 3.7% to roughly 3,606, its strongest move among the major regional indexes."
+          "text": "Asian stocks surged as the chip rally spread. South Korea's Kospi jumped 6.2% to 5,221.17 after financial authorities and major institutions agreed to expand the country's market stabilization fund, a step the Wall Street Journal said reflects growing worry about volatility. Taiwan's Taiex rose 4.6%, also on chip strength. Japan's Nikkei 225 gained 2.3% to 60,070.75, back above 60,000, though more stocks fell than rose in Tokyo's main market. China's CSI 300 rose about 1.3% and the Shanghai Composite about 1.9%; Hong Kong's Hang Seng added about 0.9%."
+        },
+        {
+          "type": "p",
+          "text": "China's official manufacturing PMI came in at 49.4 for November, up slightly from 49.3 but below the 50 line that separates growth from contraction for a second month; the non-manufacturing gauge held at 49.7. Bank of Japan Governor Kazuo Ueda said the bank would make an appropriate decision at its next meeting, which Reuters said cemented expectations of a rate hike on December 17 to 18; Japanese bond yields rose after his remarks."
         },
         {
           "type": "sub",
@@ -82,7 +82,7 @@
         },
         {
           "type": "p",
-          "text": "The Stoxx 600 rose about 1.1% Friday to 643.84, with technology up about 2.3% on gains in chip equipment makers such as ASML, ASM International and Infineon, and miners up about 3.5% as copper and gold rebounded. The index gained about 1.8% for the week but was on track for a November decline of about 1.5%. Germany's DAX rose 0.9% (about 2.6% for the week) and Britain's FTSE 100 added 0.8% (about 3.4% for the week). Spain holds a snap general election today; polls point to a possible change of government, with results expected this afternoon U.S. time, which could move Spanish bonds and bank shares on Monday."
+          "text": "European stocks were modestly higher. The Stoxx 600 rose about 0.2% to 645.09 by mid-morning London time, according to Reuters, after a 2.9% gain last week, its best since May. Spain's IBEX outperformed after the election, though Reuters reported the broader European banks index was flat by midday."
         },
         {
           "type": "sub",
@@ -90,22 +90,22 @@
         },
         {
           "type": "p",
-          "text": "The dollar index rose about 0.25% Friday to near 104.0, ending with a small weekly gain as Fed hike bets kept U.S. rates attractive. The euro slipped about 0.3% to near $1.093. The yen remains the pressure point: the dollar ended near 159.5 yen, just below the 160 level where analysts warn Japan's Ministry of Finance could step in again; Japan spent heavily defending the yen over the summer, and the gap between U.S. and Japanese rates remains wide even after three Bank of Japan hikes this year. The pound ended near $1.31 and the dollar near 6.65 yuan."
+          "text": "The dollar index traded around 104.3, just below last week's 20-month high near 104.5, supported by expectations of further Fed hikes. The euro was slightly weaker near $1.09 and the pound near $1.31 in European trading. The yen firmed briefly after Ueda's comments, but the dollar was still near 159.7 yen early in the European session, close to the 160 level that analysts have flagged as a possible trigger for Japanese intervention. The dollar was little changed near 6.65 yuan."
         }
       ]
     },
     {
       "title": "Market Snapshot",
-      "kicker": "Futures",
+      "kicker": "Pre-market",
       "live": "snapshot",
       "blocks": [
         {
           "type": "p",
-          "text": "U.S. stock futures are closed for the weekend and reopen at 6 p.m. ET tonight, so the futures prices in the table reflect Friday's finish. The S&P 500 closed at 7,297.49, the Dow at 50,774.94 and the Nasdaq at 24,129.50, all near their highs of the session. The Russell 2000 of small caps rose about 1.7%. The VIX volatility index fell about 11% to near 23.8, a sign of calmer nerves, but it remains above the low-to-mid teens typical of quiet markets."
+          "text": "U.S. markets open at 9:30 a.m. ET. Futures point to a higher start, with the Nasdaq-100 leading at about 1.2%, the S&P 500 up about 0.6% and the Dow about 0.2%, according to Yahoo Finance's early read. Friday's close was 7,297.49 for the S&P 500, 50,774.94 for the Dow and 24,129.50 for the Nasdaq Composite. Chips and other AI-linked stocks are again doing the heavy lifting, while the Dow lags."
         },
         {
           "type": "p",
-          "text": "Friday's gains came in thin, holiday-shortened trading that ended at 1 p.m. ET, which can exaggerate moves. Monday is month-end, when portfolio rebalancing can add noise, and the tone of tonight's futures open will show whether buyers are still willing to chase the rebound after a 5%-plus week."
+          "text": "The VIX volatility index ended Friday near 23.5, below its recent highs but still well above the low-to-mid teens typical of calm markets. Month-end rebalancing can create unusual moves late in the session."
         }
       ]
     },
@@ -115,19 +115,18 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Treasury yields rose Friday. The 2-year yield ended near 4.71%, the 10-year near 4.94% and the 30-year near 5.33%, each up 7 to 9 basis points on the day. The 10-year finished the week roughly where it started, after having traded above 5% for much of the autumn. The curve is upward sloping: the 10-year sits about 23 basis points above the 2-year, and the 30-year about 61 basis points above it, reflecting investor demand for extra pay to hold long-term debt amid high inflation and heavy government borrowing."
+          "text": "Treasury yields were mixed and little changed this morning, according to CNBC. The 2-year yield was near 4.72%, the 10-year near 4.93% and the 30-year near 5.31%. The curve slopes upward: the 10-year sits about 21 basis points above the 2-year, and the 30-year about 59 basis points above it, reflecting the extra return investors demand to hold long-term debt amid high inflation and heavy government borrowing."
         },
         {
           "type": "sub",
-          "text": "What the Fed is signaling"
+          "text": "What the Fed has signaled"
         },
         {
           "type": "list",
           "items": [
-            "Minutes from the October meeting said almost all officials expected further rate increases would likely be appropriate under their baseline outlooks.",
-            "Governor Christopher Waller told CNBC on November 18 the Fed may need to get more aggressive, though he said a quarter-point move paired with a signal of another in January could suffice instead of a half-point hike.",
-            "New York Fed President John Williams said November 23 that inflation is still too high and did not rule out moves at consecutive meetings.",
-            "Dallas Fed President Lorie Logan has backed two more quarter-point hikes; Cleveland Fed President Beth Hammack has favored a more gradual pace."
+            "Minutes from the October meeting said almost all officials expected further rate increases would likely be appropriate.",
+            "October's PCE report showed headline inflation at 3.8% from a year earlier and core at 3.3%, keeping pressure on the Fed.",
+            "Fed officials entered their customary quiet period on Saturday ahead of the December 8 to 9 meeting, so few policy comments are expected this week."
           ]
         },
         {
@@ -136,43 +135,44 @@
         },
         {
           "type": "p",
-          "text": "Fed funds futures, as tracked by CME FedWatch and cited by several outlets, put the chance of a quarter-point hike on December 9 at about 98% to 99%, with only a small probability on a half-point move. CoinDesk, cited in market reports, put the odds of another hike in January near 60%."
+          "text": "Fed funds futures, as tracked by CME FedWatch and cited in several reports, put the probability of a quarter-point hike to 4.00% to 4.25% on December 9 at roughly 95% to 99%. One recent reading put the chance of a further hike in January near 59% and by March near 31%."
         },
         {
           "type": "sub",
-          "text": "Fed speakers"
+          "text": "Fed speakers today"
         },
         {
           "type": "p",
-          "text": "No Fed speakers are scheduled today. Fed officials entered their customary quiet period ahead of the December 8 to 9 meeting on Saturday, which limits comments on policy. The economic calendar lists Governor Michelle Bowman for Tuesday; under the blackout, any remarks would be expected to avoid the rate outlook."
+          "text": "None. The economic calendar lists Governor Michelle Bowman on Tuesday; under the blackout, remarks would be expected to avoid the rate outlook."
         }
       ]
     },
     {
       "title": "Stocks & Sectors",
-      "kicker": "Leaders and laggards",
+      "kicker": "Equities",
       "blocks": [
         {
           "type": "p",
-          "text": "All 11 S&P 500 sectors rose Friday, but the gains were lopsided toward growth. Technology led with a gain of about 2.8%, followed by consumer discretionary at about 2.1% and communication services at about 2.0%, the three groups that fell hardest during the AI sell-off. Materials gained about 1.8%, helped by the rebound in metals, and industrials about 1.6%."
+          "text": "All 11 S&P 500 sectors rose in Friday's shortened session, but the gains were tilted toward growth. Technology led with about 2.7%, followed by consumer discretionary at about 2.1% and communication services at about 2.0%, the three groups hit hardest in the earlier AI sell-off. Materials gained about 1.8% on the rebound in metals and industrials about 1.6%."
         },
         {
           "type": "p",
-          "text": "Defensive sectors lagged: utilities and health care each rose only about 0.3%, consumer staples about 0.4% and real estate about 0.6%. That pattern, with money rotating back into beaten-down growth names rather than safe havens, is typical of a relief rally. Rising Treasury yields also held back rate-sensitive groups like utilities and real estate."
+          "text": "Defensive groups lagged: utilities and health care rose about 0.3% each, consumer staples about 0.4% and real estate about 0.6%. With the 30-year yield above 5.3%, rate-sensitive sectors such as utilities and real estate continue to face a headwind."
         },
         {
           "type": "sub",
-          "text": "Stocks in focus for Monday"
+          "text": "Pre-market movers"
         },
         {
           "type": "list",
           "items": [
-            "Sandisk, Micron and Marvell: memory and chip stocks led Friday's rally; Marvell reports results Tuesday.",
-            "Nvidia: shares steadied after its CEO's reinstatement; investors are watching the ongoing internal investigation and reported SEC probe.",
-            "First Citizens BancShares and regional banks: First Citizens is taking over United Fidelity's deposits and assets.",
-            "Anthropic: the recent IPO, priced at $83, dipped below its offering price during the week before closing Friday near $90.88, according to Fox Business.",
-            "Retailers and e-commerce names: Cyber Monday sales data will be in focus after Adobe's strong early Black Friday read.",
-            "Energy stocks: will react to today's OPEC+ decision when markets reopen."
+            "Micron, AMD, Broadcom: chip stocks extend last week's rebound; Micron was up about 4% early, per Investing.com, tracking a 5.8% gain in SK Hynix in Seoul.",
+            "Nvidia: down just under 1% to about $149 ahead of Huang's congressional appearances.",
+            "Tesla: higher on reports of merger talks with SpaceX.",
+            "Logitech: down about 2.9% after JPMorgan downgraded the stock to underweight, according to CNBC.",
+            "Rio Tinto: up nearly 2% after UBS upgraded the miner to buy, according to CNBC.",
+            "Retailers and e-commerce: Adobe reported Black Friday online sales of a record $13.1 billion, up 11.1%, and forecasts $15.1 billion for Cyber Monday, up 6.2%.",
+            "Ashland: up for sale to Clariant in a deal of about $4.7 billion, the Wall Street Journal reported."
           ]
         }
       ]
@@ -187,7 +187,7 @@
         },
         {
           "type": "p",
-          "text": "Brent settled Friday near $95.44 a barrel and WTI near $83, leaving an unusually wide gap of about $12 between the global and U.S. benchmarks. Brent rose about 3.1% for the week, ending three weeks of declines, while WTI fell for a fourth week. Supply risk from the US-Iran war, including attacks on tankers near the Strait of Hormuz and on Saudi energy infrastructure, is keeping prices high. Today's OPEC+ meeting is expected to keep output targets steady for the first quarter of 2027; the EIA's latest outlook projects Brent averaging about $99 in December."
+          "text": "Brent's January contract rose about 1.3% to $96.72 a barrel this morning, according to CNBC, and WTI was near $84, also up more than 1%. Both are still headed for a monthly drop of about 20%, ending a four-month string of gains. OPEC+ left first-quarter targets unchanged and deferred 2027 decisions to June; Supply risk from the US-Iran war, including attacks on tankers and Saudi facilities, is keeping a floor under prices."
         },
         {
           "type": "sub",
@@ -195,7 +195,7 @@
         },
         {
           "type": "p",
-          "text": "Gold jumped about 3% Friday to around $3,650 an ounce in thin holiday trading, rebounding roughly 7% from a 15-month low hit on Wednesday. It is still down about 6% for November and far below its record of about $5,500 earlier this year. Higher U.S. interest rates and a firm dollar have weighed on gold, which pays no interest; Friday's bounce tracked the broader rebound in metals and risk appetite."
+          "text": "Spot gold rose about 0.6% to roughly $3,674 an ounce early Monday, according to Reuters-based reports, but is down about 5.4% for November and on track for a third straight monthly loss. Expected Fed hikes and a dollar near a 20-month high are the main headwinds, since gold pays no interest."
         },
         {
           "type": "sub",
@@ -203,7 +203,7 @@
         },
         {
           "type": "p",
-          "text": "Bitcoin has drifted lower over the weekend, trading roughly between $58,500 and $59,500 on Sunday, down from above $61,000 at Friday's peak. Ether is near $1,610. Crypto news outlets linked part of the weekend decline to reports that a wallet tied to World Liberty Financial swapped about $20 million of Ether for stablecoins. Bitcoin's weekly change was close to flat heading into Sunday's weekly close, a level traders watch for signs of trend."
+          "text": "Bitcoin was trying to stabilize near $60,000 on Monday after another week of losses, according to FXStreet, and is down roughly 24% for November. Ether was trading around $1,600 to $1,650. Sentiment was also hit by turmoil at Trump family-backed World Liberty Financial: its WLFI token fell more than 50% and its USD1 stablecoin briefly traded as low as 94 cents, below its dollar peg, according to the Wall Street Journal."
         }
       ]
     },
@@ -213,27 +213,23 @@
       "live": "calendar",
       "blocks": [
         {
-          "type": "p",
-          "text": "There are no U.S. economic releases today; it is Sunday. The items that matter most for the start of the week:"
-        },
-        {
           "type": "list",
           "items": [
-            "Today: OPEC+ ministerial meeting; Spain's general election results this afternoon U.S. time; U.S. futures reopen at 6 p.m. ET.",
-            "Monday: Chicago PMI, expected at 54.2 versus 55.3 prior; Cyber Monday sales; last trading day of November.",
-            "Tuesday: ISM manufacturing index, expected at 55.2 versus 55.5, with its prices component seen easing to 71.1 from 75.2; JOLTS job openings, expected at 7.49 million.",
-            "Wednesday: ADP private payrolls, expected at 80,000."
+            "9:45 a.m. ET, Chicago PMI: expected at 54.2 versus 55.3 in October. An early hint for Tuesday's ISM survey.",
+            "10:30 a.m. ET, Dallas Fed manufacturing survey: a read on Texas factory activity, cited by CNBC as one of today's data points.",
+            "All day, Cyber Monday: Adobe forecasts $15.1 billion in U.S. online spending, which would be the first day above $15 billion; its tally is expected Tuesday.",
+            "Month-end: last trading day of November; watch for rebalancing flows near the close."
           ]
         }
       ]
     },
     {
       "title": "Earnings to Watch",
-      "kicker": "This week",
+      "kicker": "Reports",
       "blocks": [
         {
           "type": "p",
-          "text": "No major companies report today. These are the key reports for the week ahead; CrowdStrike, which had been scheduled for December 1, already reported on November 23."
+          "text": "A light day for earnings. The main report comes after the bell; the bigger software and chip names report later in the week."
         },
         {
           "type": "table",
@@ -244,24 +240,24 @@
           ],
           "rows": [
             [
-              "Marvell Technology",
-              "Tue, Dec 1",
-              "Demand for custom AI chips and data-center networking after the stock's sharp rebound Friday."
+              "Rubrik",
+              "Today, after the close",
+              "Analysts expect adjusted EPS of about $0.08, in line with guidance of $0.07 to $0.09, on revenue near $430 million to $439 million. The company has beaten its guidance for 10 straight quarters; the stock rose 4.7% Friday to $112.89."
             ],
             [
               "Okta",
               "Tue, Dec 1, after the close",
-              "Identity-security spending and subscription growth."
+              "Identity-security demand and subscription growth."
             ],
             [
               "Salesforce",
               "Wed, Dec 2, after the close",
-              "Guidance of $11.42B to $11.50B revenue and $3.42 to $3.44 adjusted EPS; options price a move of about 10.5%; AI agent adoption."
+              "Revenue guidance and adoption of its AI agent products."
             ],
             [
               "Snowflake",
               "Wed, Dec 2, after the close",
-              "Product revenue growth and whether AI workloads are lifting data-cloud usage."
+              "Product revenue growth and whether AI workloads are lifting usage."
             ]
           ]
         }
@@ -269,15 +265,15 @@
     },
     {
       "title": "Week Ahead",
-      "kicker": "Big picture",
+      "kicker": "Dec 1 to 4",
       "live": "week",
       "blocks": [
         {
           "type": "p",
-          "text": "This is the last full week of data before the Fed's December 8 to 9 meeting, and it is weighted toward the labor market. Tuesday's ISM manufacturing survey and JOLTS openings, Wednesday's ADP report, Thursday's jobless claims (expected at 188,000) and ISM services index (expected at 54.6) build up to Friday's November jobs report. Economists surveyed by LSEG and Bloomberg expect payrolls rose about 90,000, down from 165,000 in October, with unemployment steady at 4.1% and average hourly earnings up 0.3% for the month. Friday also brings the University of Michigan's preliminary consumer sentiment reading, expected near 53.1, and its gauge of inflation expectations, last at 4.3%. A strong jobs number would reinforce expectations of a hike in December and another early next year; a weak one could ease some rate pressure but also revive growth worries. In earnings, Salesforce and Snowflake on Wednesday will test whether the AI rebound has support beyond chipmakers."
+          "text": "This is the last full week of data before the Fed's December 8 to 9 meeting, and it centers on jobs. Tuesday brings the ISM manufacturing index, expected at 55.2, with its prices gauge seen easing to 71.1 from 75.2, plus JOLTS job openings, expected near 7.49 million; the same day Huang gives his closed-door briefing to House committees. Wednesday has ADP private payrolls, expected at 80,000, and Salesforce and Snowflake earnings. Thursday brings jobless claims (expected at 188,000), the ISM services index (expected at 54.6) and Huang's public Senate Banking testimony. Friday's November jobs report is the main event: economists surveyed by Bloomberg expect about 90,000 new jobs, unemployment at 4.1% and hourly earnings up 0.3% for the month, followed by the University of Michigan's sentiment survey, expected near 53.1."
         }
       ]
     }
   ],
-  "bottom_line": "Markets enter the week after a strong relief rally in AI and chip stocks, but with a Fed hike almost fully priced in, oil near $95 Brent and yields near multi-year highs. This week's labor data and Friday's jobs report will decide whether the rebound holds."
+  "bottom_line": "The tone is risk-on, with chip stocks extending last week's rebound and Asia rallying hard. The rally now faces a dense week of tests: Huang's hearings, the jobs report and a Fed hike that markets treat as all but certain."
 }
