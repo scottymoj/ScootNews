@@ -1,255 +1,264 @@
 {
- "date": "2026-12-02",
- "written_at": "2026-12-02T12:42:47Z",
- "title": "Nasdaq Futures Slip as Nvidia Scrutiny Grows; Buffett Dies at 96",
- "dek": "Nasdaq futures are down about 1% after lawmakers in both parties criticized Nvidia CEO Jensen Huang's testimony, while Dow futures are slightly higher. The 10-year Treasury yield is holding just above 5% ahead of the ADP jobs report and a Fed meeting next week where a rate hike is nearly fully priced in.",
- "quick": [
-  "Tech-heavy futures are lower: early in the morning Nasdaq 100 futures were down about 1.1% and S&P 500 futures about 0.3%, while Dow futures were up about 0.2%.",
-  "Nvidia is down about 2.5% before the bell after lawmakers said Jensen Huang's 11-hour closed-door testimony left key questions unanswered. His public Senate hearing is Thursday.",
-  "Warren Buffett died Tuesday at 96. Berkshire Hathaway's Class B shares are down about 1% in early trading.",
-  "The 10-year Treasury yield is near 5.06%, after closing above 5% Tuesday for the first time since November. Markets treat a quarter-point Fed hike on Dec. 9 as close to certain.",
-  "Oil is up about 1% (Brent near $95.60) on renewed tanker attacks in the Strait of Hormuz. Bitcoin is just under $60,000.",
-  "Today: ADP private payrolls at 8:15 a.m. ET (about 80,000 expected). After the close: Salesforce and Snowflake."
- ],
- "sections": [
-  {
-   "title": "What's Driving Markets",
-   "kicker": "Top stories",
-   "blocks": [
+  "date": "2026-12-03",
+  "written_at": "2026-12-03T12:42:59Z",
+  "title": "Bitcoin plunges on encryption warning as futures slide before Huang hearing",
+  "dek": "US stock futures are down nearly 1% across the board as Bitcoin falls to its lowest level in more than two years, Salesforce drops on a soft outlook and investors wait for Nvidia CEO Jensen Huang's public Senate testimony at 10 a.m. ET. Treasury yields and oil are lower and gold is up about 2%.",
+  "quick": [
+    "S&P 500, Dow and Nasdaq futures are each down roughly 0.9%, after a mixed Wednesday in which the Dow rose for a seventh straight day.",
+    "Bitcoin is down about 12% near $52,400 and Ether about 9%, after the NSA and major tech companies urged a faster move to quantum-resistant encryption.",
+    "Jensen Huang testifies publicly before the Senate Banking Committee at 10 a.m. ET; Nvidia fell about 3% on Wednesday.",
+    "Salesforce is down about 10% to 11% pre-market on a weak fourth-quarter forecast; Snowflake is up about 6% to 8% after raising its outlook.",
+    "Treasury yields are down about 5 basis points, with the 10-year near 5.02%, as investors look to Friday's jobs report and next week's Fed decision.",
+    "Gold is up about 2.3% near $3,766; oil is down nearly 2%, with Brent near $93.50."
+  ],
+  "sections": [
     {
-     "type": "point",
-     "head": "Nvidia under pressure after Huang's marathon House testimony",
-     "what": "Jensen Huang was questioned behind closed doors by House committee leaders for more than 11 hours on Tuesday about how restricted AI chips reached China and about his relationship with Alice Huang, a suspected Chinese intelligence asset. He said he did not believe she was a spy and that he had not given her sensitive information. Lawmakers from both parties said he was evasive; House Foreign Affairs Chair Brian Mast described his answers as showing 'willful blindness.' Nvidia closed up 2.7% at $156.67 on Tuesday but is down about 2.5% in pre-market trading.",
-     "why": "Nvidia is the largest weight in the Nasdaq and the S&P 500, so its slide is the main reason Nasdaq futures are underperforming. WSJ reported that Asian chip stocks pared gains overnight on concern that Nvidia could face more regulatory scrutiny.",
-     "watch": "Nvidia's general counsel Tim Teter is scheduled before the House committees today. Huang testifies publicly to the Senate Banking Committee on Thursday. The White House says Commerce Secretary Howard Lutnick will also appear at a rescheduled Senate Banking hearing; no date has been confirmed."
-    },
-    {
-     "type": "point",
-     "head": "Fed hike next week is nearly fully priced in; bond yields stay high",
-     "what": "The federal funds target range is 3.75% to 4.00% after the Fed's September hike, its first since 2023. CME FedWatch data cited by several outlets shows traders putting the odds of a quarter-point hike at the Dec. 8 to 9 meeting at about 97% to 99%. The 10-year Treasury yield closed at about 5.05% on Tuesday, up from about 4.92% on Monday, and is near 5.06% this morning.",
-     "why": "A 10-year yield above 5% raises borrowing costs for mortgages and companies and puts pressure on stock valuations, especially richly valued growth stocks. Because a quarter-point hike is already priced in, this week's jobs data matter mostly for whether the Fed moves by a half point instead, or signals another hike in January.",
-     "watch": "Today's ADP report and Friday's official November jobs report are the last major data before the decision. Fed officials are in their pre-meeting quiet period, so there will be no Fed commentary this week."
-    },
-    {
-     "type": "point",
-     "head": "Warren Buffett dies at 96",
-     "what": "Berkshire Hathaway's longtime chairman and CEO died Tuesday, according to WSJ, NYT, CNBC and MarketWatch. Greg Abel has run Berkshire as CEO since January 1, 2026. Berkshire Class B shares closed at $573.72 on Tuesday and were indicated about 1% lower in early trading.",
-     "why": "The market impact is expected to be limited to Berkshire, because the succession happened almost a year ago. Investors will watch how Abel uses Berkshire's large cash reserves, which reported estimates put at roughly $350 billion to $400 billion.",
-     "watch": "Any statements from Berkshire on his estate, share conversions or governance, and how Berkshire stock trades in the first full session after the news."
-    },
-    {
-     "type": "point",
-     "head": "Strait of Hormuz attacks push oil higher again",
-     "what": "Brent crude is near $95.60 a barrel and WTI near $87, both up about 1% this morning. Trade reports point to renewed tanker incidents and mines in the Strait of Hormuz as the US naval blockade of Iran continues with no US-Iran agreement in sight. OPEC+ has put off setting its 2027 production baselines until a June meeting.",
-     "why": "Higher oil feeds inflation worries, which supports the case for Fed hikes and higher Treasury yields. Energy stocks benefit (the sector rose 1.4% Tuesday), while airlines and other fuel-heavy industries face higher costs.",
-     "watch": "Weekly EIA crude inventory data at 10:30 a.m. ET, and any shipping disruptions in the Gulf."
-    },
-    {
-     "type": "point",
-     "head": "House sends major energy permitting bill to the President",
-     "what": "The House on Tuesday passed a broad permitting overhaul, known as BAAJA, that is meant to speed approvals for energy infrastructure such as power plants and transmission lines. It has already cleared the Senate, and President Trump is expected to sign it, according to CNBC, NYT, NPR and The Verge.",
-     "why": "Energy and tech companies pushed for the bill because AI data centers need large amounts of new power. It could help utilities, power-equipment makers and grid builders over time. Environmental groups are split on it."
-    }
-   ]
-  },
-  {
-   "title": "Overnight & Global",
-   "kicker": "Asia, Europe, FX",
-   "blocks": [
-    {
-     "type": "sub",
-     "text": "Asia"
-    },
-    {
-     "type": "p",
-     "text": "Asian markets were mostly higher, following Wall Street's tech rally, but pulled back from their highs after the Nvidia testimony headlines. Japan's Nikkei 225 rose about 0.5% to roughly 60,630. South Korea's Kospi led the region with a gain of about 2.2%, helped by a 5.1% jump in memory-chip maker SK Hynix, according to AP. Hong Kong's Hang Seng fell about 0.6%, while Shanghai gained about 0.4%."
-    },
-    {
-     "type": "sub",
-     "text": "Europe"
-    },
-    {
-     "type": "p",
-     "text": "European stocks are slightly higher. The Stoxx 600, Germany's DAX and London's FTSE 100 are each up about 0.2% to 0.3%. WSJ reported that energy and aerospace shares led the early gains, with energy following the rise in crude prices."
-    },
-    {
-     "type": "sub",
-     "text": "Currencies"
-    },
-    {
-     "type": "p",
-     "text": "The dollar index is little changed near 104.7. The euro is around $1.086, close to multi-month lows. The yen is weak at about 161 per dollar; currency strategists have pointed to the 160 to 161 range as an area where Japan has previously stepped in to support its currency. The pound is about $1.302, and China's yuan is slightly firmer at about 6.66 per dollar. High US yields are keeping the dollar strong against low-yielding currencies like the yen."
-    }
-   ]
-  },
-  {
-   "title": "Market Snapshot",
-   "kicker": "Pre-market",
-   "live": "snapshot",
-   "blocks": [
-    {
-     "type": "p",
-     "text": "US futures are mixed, with a split between tech and the rest of the market. Nasdaq 100 futures were down roughly 0.9% to 1.1% this morning, S&P 500 futures were down about 0.2% to 0.3%, and Dow futures were up about 0.2%. The weakness is concentrated in Nvidia and other chip names after Tuesday's gains. Dow futures are holding up because the Dow is less dependent on large tech stocks."
-    },
-    {
-     "type": "p",
-     "text": "On Tuesday the S&P 500 rose 0.8% to 7,404.20, the Nasdaq Composite gained 1.3% to 24,800.05, and the Dow added 0.2%. Chips led the gains: AMD rose about 8.4%, Broadcom 5.4% and Cerebras about 17% after announcing an AI inference partnership with Nvidia. The rally held even as the 10-year yield moved back above 5%. The VIX volatility index is near 19.7, a moderate level."
-    }
-   ]
-  },
-  {
-   "title": "Rates & the Fed",
-   "kicker": "Bonds",
-   "blocks": [
-    {
-     "type": "p",
-     "text": "Treasury yields are near the highest levels in about two decades. As of this morning the 2-year yield was about 4.84%, the 10-year about 5.06% and the 30-year about 5.42%, all up slightly. The curve slopes upward: the 10-year is about 22 basis points above the 2-year, and the 30-year is about 36 basis points above the 10-year. That means long-term rates are higher than short-term ones, which reflects concerns about inflation, heavy government borrowing and a Fed that is still raising rates. WSJ reported that Treasurys extended their selloff in Asian trading as stocks rallied and hike expectations held."
-    },
-    {
-     "type": "p",
-     "text": "Fed officials have generally favored more tightening. Governor Christopher Waller has backed a December hike and said a half-point increase may be needed unless the Fed clearly signals another hike in January. New York Fed President John Williams said the situation does not call for dramatic action, a sign of caution about a larger move. Philadelphia Fed President Anna Paulson has backed further gradual tightening. Fed funds futures price a quarter-point hike next week as nearly certain, with only a small chance of a half point, according to CME FedWatch data cited by several outlets. A quarter-point hike would lift the target range to 4.00% to 4.25%."
-    },
-    {
-     "type": "sub",
-     "text": "Fed speakers today"
-    },
-    {
-     "type": "list",
-     "items": [
-      "None. The Fed is in its pre-meeting quiet period until after the Dec. 8 to 9 decision."
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Stocks & Sectors",
-   "kicker": "Leaders and laggards",
-   "blocks": [
-    {
-     "type": "sub",
-     "text": "Tuesday's sector moves"
-    },
-    {
-     "type": "p",
-     "text": "Technology led the S&P 500 with a gain of about 2.2%, driven by chipmakers. Industrials (+1.8%), communication services (+1.5%) and energy (+1.4%) followed, with energy supported by rising oil. Health care was the weakest sector, down about 1.4%, followed by consumer staples (-0.8%), real estate and materials (each about -0.3%). Money moved out of defensive sectors and into AI-linked and cyclical stocks. Real estate also faces pressure from the 10-year yield above 5%."
-    },
-    {
-     "type": "sub",
-     "text": "Notable pre-market movers"
-    },
-    {
-     "type": "list",
-     "items": [
-      "Nvidia: down about 2.5% after lawmakers criticized Huang's testimony; other AI chip stocks are softer with it.",
-      "Berkshire Hathaway: Class B shares down about 1% after the death of Warren Buffett.",
-      "Macy's: down about 2% despite beating third-quarter profit estimates and raising its full-year outlook for the third time this year; sales were slightly below forecasts.",
-      "Salesforce and Snowflake: options markets imply unusually large post-earnings moves (about 9% and 13%, according to Benzinga Pro data) ahead of tonight's reports."
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Commodities & Crypto",
-   "kicker": "Oil, gold, digital assets",
-   "blocks": [
-    {
-     "type": "sub",
-     "text": "Oil"
-    },
-    {
-     "type": "p",
-     "text": "WTI is near $87 a barrel and Brent near $95.60, each up roughly 1%. The main driver is risk to supply through the Strait of Hormuz, where trade reports cite new tanker attacks and mines while the US blockade of Iran continues. OPEC+ disagreements over member production capacity have also added uncertainty. A MarketWatch analysis noted that oil and Treasury yields are rising together again, which some strategists read as a sign of solid growth rather than only inflation pressure."
-    },
-    {
-     "type": "sub",
-     "text": "Gold"
-    },
-    {
-     "type": "p",
-     "text": "Gold futures are up about 0.7% to around $3,638 an ounce. Spot gold was about $3,630 early this morning, roughly 14% below its level a year ago, according to AOL's daily price report. High real yields and a strong dollar have weighed on gold this year. Geopolitical risk from the Iran conflict is giving it some support today."
-    },
-    {
-     "type": "sub",
-     "text": "Crypto"
-    },
-    {
-     "type": "p",
-     "text": "Bitcoin is down about 1% to just under $60,000, close to the bottom of its 52-week range of roughly $55,500 to $97,800, according to Investing.com data. Ether is down about 0.5% to around $1,676. Crypto has struggled as interest rates rise. Separately, WSJ reported that the NYSE and Nasdaq are each launching plans to offer tokenized versions of traditional shares."
-    }
-   ]
-  },
-  {
-   "title": "Today's Calendar",
-   "kicker": "Data",
-   "live": "calendar",
-   "blocks": [
-    {
-     "type": "list",
-     "items": [
-      "ADP private payrolls (8:15 a.m. ET): consensus is about 80,000 for November, down from 86,000 in October; the forecast range is roughly 75,000 to 95,000. A much stronger number would add to talk of a half-point Fed hike.",
-      "EIA crude oil inventories (10:30 a.m. ET): a forecast build of about 1.0 million barrels. With oil already elevated, a surprise draw could push prices higher.",
-      "Nvidia general counsel Tim Teter is due before the House committees. This is not a data release, but it could move chip stocks."
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Earnings to Watch",
-   "kicker": "Reports",
-   "blocks": [
-    {
-     "type": "table",
-     "cols": [
-      "Company",
-      "When",
-      "What to watch"
-     ],
-     "rows": [
-      [
-       "Salesforce (CRM)",
-       "After the close",
-       "Consensus is roughly $3.43 to $3.45 adjusted EPS on about $11.5B revenue (about 12% growth, helped by Informatica). Focus is on AI agent demand and full-year guidance."
-      ],
-      [
-       "Snowflake (SNOW)",
-       "After the close",
-       "Revenue expected around $1.65B to $1.7B. Investors want to see AI workloads keep product revenue growth near its raised 36% outlook, and the stock's high valuation leaves little room for a miss."
-      ],
-      [
-       "Macy's (M)",
-       "Reported before the open",
-       "Beat on profit and raised its outlook, but sales were slightly short. Read-through for holiday spending."
-      ],
-      [
-       "Bank of Montreal / Bank of Nova Scotia",
-       "Before the open",
-       "Loan-loss provisions and the Canadian credit outlook."
-      ],
-      [
-       "Signet Jewelers (SIG)",
-       "Before the open",
-       "EPS around $0.85 and revenue around $1.4B expected; holiday guidance. Options imply a large move."
-      ],
-      [
-       "Five Below, American Eagle, C3.ai",
-       "After the close",
-       "Holiday-quarter outlook from retailers; for C3.ai, enterprise AI software demand."
+      "title": "What's Driving Markets",
+      "kicker": "Top stories",
+      "blocks": [
+        {
+          "type": "point",
+          "head": "Encryption warning sends Bitcoin to a two-year low",
+          "what": "The National Security Agency on Wednesday urged operators of national security systems to speed up their move to post-quantum cryptography, citing security risks surfaced by AI research. A group of tech companies including Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft and OpenAI backed the guidance in a joint statement, according to The Verge, BBC and WSJ. Bitcoin fell about 12% over the past day to roughly $52,400, its lowest level since 2024, and Ether dropped about 9% to near $1,520. The NSA said the issue is not an immediate, widespread threat, and its guidance did not name Bitcoin.",
+          "why": "Cryptocurrencies rely on the kinds of cryptography the warning covers, so investors sold crypto and crypto-linked stocks. Cybersecurity stocks are rising instead: pre-market reports show Cloudflare up about 10%, Palo Alto Networks about 8% and CrowdStrike about 6%. Bloomberg reported that the crypto selloff also added to demand for safe havens such as government bonds, the yen and the Swiss franc.",
+          "watch": "Crypto-related stocks at the open, and whether Bitcoin holds near $53,000, a level some analysts cite as the average cost basis of existing coins."
+        },
+        {
+          "type": "point",
+          "head": "Jensen Huang faces the Senate Banking Committee at 10 a.m. ET",
+          "what": "Nvidia's CEO gives his first public testimony today, after more than 11 hours of closed-door House questioning on Tuesday and a session with Nvidia general counsel Tim Teter on Wednesday. The inquiry covers how restricted AI chips reached China and his relationship with Alice Huang, whom US officials suspect of spying for China. Committee leaders from both parties said Teter's account differed from Huang's, according to WSJ, NYT and The Hill. In released remarks, Huang denies sharing sensitive information and says Nvidia did not knowingly sell to customers diverting chips to China. Nvidia shares fell about 3% on Wednesday.",
+          "why": "Nvidia is the largest weight in the S&P 500 and Nasdaq, so the hearing could move the whole market, not just chip stocks. Investors are watching for signs of new export rules, penalties or leadership questions. Asian markets were mixed overnight, with Hong Kong lower, as WSJ reported concern about new AI chip regulation.",
+          "watch": "Commerce Secretary Howard Lutnick is set to testify publicly to the same committee on Dec. 17 about chip export enforcement."
+        },
+        {
+          "type": "point",
+          "head": "Salesforce slides on a soft outlook; Snowflake rises",
+          "what": "Salesforce beat third-quarter estimates, with revenue up 13% to $11.63 billion and adjusted earnings of $4.14 a share, but forecast fourth-quarter revenue of $12.14 billion to $12.29 billion, below the roughly $12.34 billion analysts expected. It also guided to slower growth in contracted future revenue. Shares are down about 10% to 11% pre-market. Snowflake's product revenue grew 45% to about $1.68 billion, its fourth straight quarter of faster growth, and it raised its full-year product revenue forecast to about $6.23 billion. Its adjusted profit missed by 3 cents, but shares are up about 6% to 8%.",
+          "why": "The two reports show investors are paying for clear AI-driven growth (Snowflake) and selling slowdowns (Salesforce). Software stocks have been under pressure over concerns that AI could slow demand for older business software, so Salesforce's guidance adds to that debate."
+        },
+        {
+          "type": "point",
+          "head": "Yields fall as investors wait for jobs data and next week's Fed hike",
+          "what": "The 10-year Treasury yield is down about 5 basis points to around 5.02%, and the 2-year is near 4.82%. CME FedWatch data cited by CNBC show traders pricing about a 91.5% chance of a quarter-point hike at the Fed's Dec. 8 to 9 meeting and about 8.5% for a half point. The current target range is 3.75% to 4.00%. On Wednesday, ADP reported that private employers added 76,000 jobs in November, close to forecasts.",
+          "why": "Lower yields usually help rate-sensitive stocks such as real estate, utilities and small caps. With a quarter-point hike mostly priced in, Friday's jobs report matters for whether the Fed goes bigger or signals another hike in January.",
+          "watch": "Weekly jobless claims at 8:30 a.m. and the ISM services index at 10 a.m. ET."
+        },
+        {
+          "type": "point",
+          "head": "Oil falls on rising US supply despite Hormuz tensions",
+          "what": "WTI crude is down about 1.9% near $85.30 and Brent about 1.9% near $93.50. Reports from several energy outlets point to a larger-than-expected rise in US crude stockpiles and record US production. Iran threatened to strike energy facilities across the Middle East if its own are attacked, according to CNBC, and NYT reported Iranian strikes on ships and US drones in the Strait of Hormuz on Wednesday.",
+          "why": "Lower oil eases inflation concerns, which helps bonds, and lowers costs for airlines and transport companies. It is a drag on energy stocks. The Hormuz risk is limiting how far prices fall."
+        }
       ]
-     ]
-    }
-   ]
-  },
-  {
-   "title": "Week Ahead",
-   "kicker": "Rest of the week",
-   "live": "week",
-   "blocks": [
+    },
     {
-     "type": "p",
-     "text": "Thursday brings weekly jobless claims (about 192,000 expected) and the ISM services index (about 54.6 expected), along with Jensen Huang's public Senate Banking Committee hearing, a key event for Nvidia and AI stocks. Friday's November jobs report is the main data release of the week: forecasts call for about 90,000 jobs added, down from 165,000, with unemployment steady at 4.1% and hourly wages up 0.3%. The University of Michigan's preliminary consumer sentiment and inflation expectations come out later Friday. The jobs report is the last major data before the Fed's Dec. 8 to 9 meeting, so a strong number would likely raise odds of a half-point hike or another hike in January, and push yields higher."
+      "title": "Overnight & Global",
+      "kicker": "Asia · Europe · FX",
+      "blocks": [
+        {
+          "type": "sub",
+          "text": "Asia"
+        },
+        {
+          "type": "p",
+          "text": "Asia was mixed. Japan's Nikkei 225 rose about 1.6% to around 61,600, and South Korea's Kospi jumped more than 3%, led by memory-chip makers SK Hynix and Samsung, according to several market reports. Hong Kong's Hang Seng fell, with reported losses between about 0.5% and 1.3% depending on timing, and Shanghai was roughly flat. WSJ described the tech-led gains as fragile, citing concern about the AI trade and higher interest rates."
+        },
+        {
+          "type": "sub",
+          "text": "Europe"
+        },
+        {
+          "type": "p",
+          "text": "European stocks are roughly flat after a strong Wednesday, when the Stoxx 600 gained about 1.1% to its best close since mid-November and London's FTSE 100 closed at a record. This morning the FTSE is up about 0.2%, while the Stoxx 600 and Germany's DAX are little changed. WSJ reported that eurozone bond yields fell along with Treasurys, though an earlier rally in French bonds faded."
+        },
+        {
+          "type": "sub",
+          "text": "Currencies"
+        },
+        {
+          "type": "p",
+          "text": "The dollar index is little changed near 104.9, around its strongest level since early 2025. The euro is about $1.083 and the pound is down about 0.25% to near $1.298. The yen firmed slightly to about 160.4 per dollar. That is still close to the 160 to 161 range where traders watch for Japanese intervention, and reports say Treasury Secretary Scott Bessent and Japan's finance minister are due to speak, with the yen's weakness expected to come up. China's yuan is steady near 6.66 per dollar."
+        }
+      ]
+    },
+    {
+      "title": "Market Snapshot",
+      "kicker": "Futures",
+      "live": "snapshot",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "US stock futures are broadly lower before the open. S&P 500, Dow and Nasdaq 100 futures are each down roughly 0.9%, a weaker picture than earlier this morning, when WSJ described futures as mixed with Nasdaq flat. Selling has spread beyond tech as Bitcoin's drop, Salesforce's slide and caution before the Huang hearing weigh on sentiment. Lower Treasury yields are not offsetting it so far."
+        },
+        {
+          "type": "p",
+          "text": "On Wednesday the S&P 500 was nearly unchanged at 7,401, the Nasdaq Composite fell 0.4% to 24,689 as the AI rebound stalled, and the Dow gained 0.6% to 51,257 for a seventh straight gain. The Russell 2000 rose 0.5%. The VIX volatility index jumped about 13% to around 20.8, its highest level in recent sessions, which shows investors buying more protection ahead of the testimony and jobs data."
+        }
+      ]
+    },
+    {
+      "title": "Rates & the Fed",
+      "kicker": "Bonds",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Treasurys are rallying. The 2-year yield is about 4.82%, the 10-year about 5.02% and the 30-year about 5.38%, each down roughly 5 basis points. Bloomberg reported that global bonds gained as the Bitcoin plunge raised demand for safe assets, and lower oil prices also helped. The curve still slopes upward: the 10-year is about 21 basis points above the 2-year, and the 30-year is about 36 basis points above the 10-year. Even after today's drop, the 10-year remains above 5%, near its highest levels in about two decades."
+        },
+        {
+          "type": "p",
+          "text": "The Fed raised rates in September for the first time since 2023, and the target range is now 3.75% to 4.00%. Before the quiet period began, Governor Christopher Waller backed a December hike and said a half point might be needed without a clear signal of more tightening. New York Fed President John Williams said conditions did not call for dramatic action. Fed funds futures, per CME FedWatch data cited by CNBC, put the odds of a quarter-point hike next week at about 91.5% and a half-point hike at about 8.5%. Recent labor data have been firm: job openings rose to 7.74 million in October, the highest since May 2024."
+        },
+        {
+          "type": "sub",
+          "text": "Fed speakers today"
+        },
+        {
+          "type": "list",
+          "items": [
+            "None. Fed officials are in the pre-meeting quiet period until after the Dec. 9 decision."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Stocks & Sectors",
+      "kicker": "Equities",
+      "blocks": [
+        {
+          "type": "sub",
+          "text": "Wednesday's sector moves"
+        },
+        {
+          "type": "p",
+          "text": "Defensive sectors led the S&P 500 on Wednesday. Health care gained about 1.7%, utilities 1.4% and consumer staples 1.3%, followed by energy (+0.9%) and financials (+0.6%). Technology was the weakest sector, down about 0.9%, as Nvidia fell around 3% on the congressional testimony. Communication services and materials each lost about 0.3%. That pattern, with money moving from AI and chip stocks into steadier sectors, is the reverse of Tuesday's tech-led rally."
+        },
+        {
+          "type": "sub",
+          "text": "Notable pre-market movers"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Salesforce: down about 10% to 11% on a fourth-quarter revenue forecast below estimates and slowing backlog growth.",
+            "Snowflake: up about 6% to 8% after 45% product revenue growth and a higher full-year outlook.",
+            "Cloudflare, Palo Alto Networks, CrowdStrike: up roughly 6% to 10% after the government and Big Tech encryption warning.",
+            "Crypto-linked stocks: under pressure as Bitcoin falls about 12%.",
+            "Nvidia: reports on its pre-market move differ, ranging from a small gain to a loss of about 3%, ahead of Huang's 10 a.m. testimony.",
+            "Dollar General: down about 3% to 5% even though third-quarter EPS rose 16% to $1.49, above the roughly $1.40 consensus, same-store sales rose 3.1%, and the company raised its full-year profit outlook to $7.90 to $8.00 a share.",
+            "Kroger: third-quarter adjusted EPS of $1.23 beat the roughly $1.17 consensus on sales of $34.9 billion. It raised its full-year profit guidance and approved a new $2 billion buyback, but identical sales excluding fuel rose only 0.1%."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Commodities & Crypto",
+      "kicker": "Oil · Gold · Crypto",
+      "blocks": [
+        {
+          "type": "sub",
+          "text": "Oil"
+        },
+        {
+          "type": "p",
+          "text": "WTI is near $85.30 a barrel and Brent near $93.50, each down about 1.9%. Energy news outlets cited a larger-than-expected build in US crude inventories, record US output and expectations of more global supply. Middle East risk is the main counterweight. Iran threatened region-wide strikes on energy sites if its own facilities are hit, and there were new attacks on shipping in the Strait of Hormuz. One analysis estimated that oil flows through the strait were about 80% of pre-war levels in November. US gasoline and fuel costs remain well above where they were before the Iran conflict."
+        },
+        {
+          "type": "sub",
+          "text": "Gold"
+        },
+        {
+          "type": "p",
+          "text": "Gold futures are up about 2.3% to around $3,766 an ounce, back above $3,700. Lower Treasury yields and demand for safe havens during the crypto selloff are the main drivers, according to CoinDesk and other market reports. Gold has struggled for much of this year as high real yields and a strong dollar raised the cost of holding an asset that pays no interest."
+        },
+        {
+          "type": "sub",
+          "text": "Crypto"
+        },
+        {
+          "type": "p",
+          "text": "Bitcoin is near $52,400, down about 12% over 24 hours, and Ether is near $1,520, down about 9%. CoinDesk reported that Bitcoin dipped below $53,000, and WSJ called it the lowest price since September 2024. Beyond the encryption concerns, analysts point to heavy outflows from US spot Bitcoin funds in November and to rising interest rates, which reduce demand for assets that don't pay income. Bitcoin is now more than 50% below its October 2025 peak above $126,000."
+        }
+      ]
+    },
+    {
+      "title": "Today's Calendar",
+      "kicker": "Data",
+      "live": "calendar",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "Weekly jobless claims (8:30 a.m. ET): about 192,000 expected, versus 189,000 last week. Low claims would support the case for Fed hikes.",
+            "ISM services index (10 a.m. ET): forecast 54.6, versus 54.5. Services make up most of the economy, and the index's prices-paid component is a closely watched inflation signal.",
+            "Factory orders (10 a.m. ET): a 0.4% rise is expected after 1.8%.",
+            "Jensen Huang's Senate Banking testimony (10 a.m. ET): not a data release, but likely the biggest single market event today.",
+            "Natural gas storage (10:30 a.m. ET): a draw of about 22 billion cubic feet is expected."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Earnings to Watch",
+      "kicker": "Reports",
+      "blocks": [
+        {
+          "type": "table",
+          "cols": [
+            "Company",
+            "When",
+            "What to watch"
+          ],
+          "rows": [
+            [
+              "Kroger (KR)",
+              "Reported before the open",
+              "Beat on profit and raised full-year guidance; flat identical sales are the weak spot."
+            ],
+            [
+              "Dollar General (DG)",
+              "Reported before the open",
+              "Beat and raised its outlook, but shares are lower. Read-through for lower-income shoppers."
+            ],
+            [
+              "Royal Bank, TD, CIBC",
+              "Before the open",
+              "Consensus EPS about $2.94, $1.76 and $1.73. Focus on loan-loss provisions and Canada's credit outlook."
+            ],
+            [
+              "Brown-Forman, Hormel",
+              "Before the open",
+              "Consumer demand for spirits and packaged food; EPS consensus about $0.46 and $0.38."
+            ],
+            [
+              "Veeva Systems (VEEV)",
+              "After the close",
+              "EPS around $1.68 expected. Gauge of software demand after Salesforce's soft guide."
+            ],
+            [
+              "Ulta Beauty (ULTA)",
+              "After the close",
+              "EPS around $5.71 expected. Holiday-season outlook and consumer spending."
+            ],
+            [
+              "DocuSign, Samsara, UiPath, SentinelOne",
+              "After the close",
+              "AI-related software demand; SentinelOne may get extra attention after the encryption warning."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Week Ahead",
+      "kicker": "Looking forward",
+      "live": "week",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Friday's November jobs report is the week's main event and the last major data before the Fed's Dec. 8 to 9 meeting. Economists polled by Dow Jones expect about 86,000 jobs added, down from 165,000, with unemployment steady at 4.1% and hourly earnings up 0.3%. A strong report would likely raise the odds of a half-point hike or another hike in January and push yields back up, while a weak one would support a quarter-point move. The University of Michigan's preliminary December consumer sentiment and inflation expectations follow Friday morning. Beyond this week, the Fed decision on Dec. 9 and Commerce Secretary Lutnick's Dec. 17 Senate testimony on Nvidia chip exports are the next scheduled events to watch."
+        }
+      ]
     }
-   ]
-  }
- ],
- "bottom_line": "Markets are cautious and split: chip stocks are lower on the Nvidia testimony fallout, while the rest of the market holds steady. With the 10-year yield above 5% and a Fed hike next week nearly certain, this week's jobs data are the main swing factor."
+  ],
+  "bottom_line": "The morning tone is risk-off: stock futures, crypto and oil are lower while Treasurys and gold gain. Huang's 10 a.m. testimony and Friday's jobs report are the next major tests before the Fed meets next week."
 }
