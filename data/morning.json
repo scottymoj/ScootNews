@@ -1,54 +1,54 @@
 {
- "date": "2026-12-05",
- "written_at": "2026-12-05T12:42:37Z",
- "title": "AI sell-off and jobs miss set up pivotal Fed week",
- "dek": "Markets are closed this Saturday. Friday ended with a broad tech sell-off led by Nvidia and AI infrastructure names, a surprise drop in November payrolls, and lower Treasury yields, with the Fed still widely expected to raise rates on Wednesday.",
+ "date": "2026-12-06",
+ "written_at": "2026-12-06T12:42:08Z",
+ "title": "Fed hike, CPI and AI doubts headline a crowded week",
+ "dek": "Markets are closed this Sunday. Stocks enter the Fed's final week of 2026 after Friday's AI-led sell-off, with a quarter-point rate hike nearly fully priced and Bitcoin bouncing from a two-year low over the weekend.",
  "quick": [
-  "Weekend edition: US markets are closed today; this brief recaps Friday and sets up next week.",
-  "S&P 500 fell 1.5% and the Nasdaq 2.4% Friday as Nvidia delayed its quarterly filing and a report said OpenAI is behind its revenue targets.",
-  "The economy lost 6,000 jobs in November versus forecasts for a gain of roughly 86,000, yet the unemployment rate dipped to 4.0%.",
-  "Treasury yields fell about 5 to 6 basis points; the 10-year ended near 5.02%. Futures still price a quarter-point Fed hike on Wednesday at roughly 95%.",
-  "Bitcoin broke below $50,000 for the first time in two years amid worries about quantum computing and encryption.",
-  "Next week: Fed decision Wednesday, CPI Thursday, Broadcom, Adobe and Costco earnings, and a Dec. 11 government funding deadline."
+  "Sunday edition: US stock markets are closed; this brief covers weekend news and sets up the week.",
+  "Friday's close: S&P 500 down 1.5% to about 7,297, Nasdaq down 2.4%, led by Nvidia and AI-linked names; the 10-year Treasury yield ended near 5.02%.",
+  "CME FedWatch put the odds of a quarter-point Fed hike on Wednesday at about 95% after Friday's weak jobs report.",
+  "Bitcoin fell to about $40,700 Saturday, its lowest since early 2024, then rebounded to around $45,000 after OpenAI and Anthropic said newly found encryption weaknesses are not an immediate threat.",
+  "Weekend risk headlines: a US F-16 went down in the Strait of Hormuz (pilot rescued), and militants killed eight people at Barrick's Reko Diq mine in Pakistan.",
+  "Nasdaq and NYSE Arca start overnight stock trading tonight at 9 p.m. ET, opening a 23-hour weekday trading schedule."
  ],
  "sections": [
   {
    "title": "What's Driving Markets",
-   "kicker": "Ranked by impact",
    "blocks": [
     {
      "type": "point",
-     "head": "Jobs report: payrolls shrink, unemployment rate dips",
-     "what": "The Labor Department said the economy shed 6,000 jobs in November, versus a consensus forecast for a gain of about 86,000 (some surveys had 82,000 to 92,000). September and October were revised down by a combined 78,000. The unemployment rate slipped to 4.0% from 4.1%, but mainly because fewer people were looking for work: labor force participation fell to 61.8%. Leisure and hospitality lost 31,000 jobs, transportation and warehousing 13,000 and government 12,000.",
-     "why": "The miss pushed Treasury yields lower and nearly erased bets on a half-point Fed hike, but it did not change expectations for a quarter-point move. Economists split on how to read it: the payroll number signals slowing demand for workers, while the lower jobless rate points to a tight supply of workers, which keeps wage and inflation pressure in view.",
-     "watch": "Whether Fed officials cite the weak payrolls in Wednesday's statement or projections."
+     "head": "Fed decision Wednesday: a hike is priced, the outlook is not",
+     "what": "The Fed's target range is 3.75% to 4.00%, and policymakers meet Tuesday and Wednesday. After Friday's jobs report, CME Group's FedWatch tool put the probability of a quarter-point hike to 4.00% to 4.25% at about 94.6%, with about 5.4% for a half-point move. This is the last scheduled meeting of the year and the second under Chair Kevin Warsh, and it comes with new economic projections.",
+     "why": "With a hike almost fully priced, Treasury yields, the dollar and rate-sensitive stocks such as homebuilders, utilities and small caps are likely to react more to the dot plot and Warsh's press conference than to the decision itself. Signals about how many more increases officials expect in 2027 are the key variable.",
+     "watch": "The 2 p.m. ET statement and projections Wednesday, then the 2:30 p.m. press conference."
     },
     {
      "type": "point",
-     "head": "Nvidia misses its quarterly filing deadline",
-     "what": "Nvidia told regulators it will not file its quarterly 10-Q on time, citing material weaknesses in internal controls tied to how executives' relationships and internal complaints were reported. The company said earlier conclusions on control effectiveness, and its auditor PricewaterhouseCoopers' related report, should no longer be relied on, though it did not identify a misstatement. It plans to use the SEC's five-day extension. Shares fell about 7.8% Friday.",
-     "why": "Nvidia is the largest weight in the S&P 500 and Nasdaq, so its slide pulled both indexes down and spilled into other chip names: Broadcom fell about 7.8%, AMD about 8% and Micron about 4.5%. The filing delay adds governance risk on top of the congressional scrutiny of CEO Jensen Huang.",
-     "watch": "Whether Nvidia files within the extension window, and Huang's closed-door House Intelligence Committee session scheduled for Dec. 10."
+     "head": "November inflation lands the morning after the Fed",
+     "what": "The consumer price index for November is due Thursday at 8:30 a.m. ET. Consensus forecasts in the app's calendar call for headline prices to slip 0.1% on the month, with the annual rate steady at 3.7%, and for core prices, which exclude food and energy, to rise 0.2% on the month.",
+     "why": "Because CPI arrives a day after the Fed, it will test whatever path officials lay out. A hotter-than-expected core reading could push short-term yields and the dollar up and weigh on growth stocks; a softer one could ease pressure on bonds.",
+     "watch": "The core monthly figure, which economists watch most closely for underlying trends."
     },
     {
      "type": "point",
-     "head": "OpenAI reportedly behind its revenue target",
-     "what": "The Wall Street Journal reported that OpenAI's annualized revenue was about $50 billion at the end of November, nearly 20% below an internal fourth-quarter target. OpenAI has not publicly confirmed the figures; other outlets including the BBC noted they had not independently verified them. Separately, OpenAI leadership told staff to prepare for the pressures of becoming a public company ahead of a possible IPO next year.",
-     "why": "Companies with heavy OpenAI exposure took the biggest hits: CoreWeave fell about 12% and Oracle about 9.4%, to a more than three-year low. The report revived questions about whether AI spending will pay off, a key support for tech valuations this year.",
-     "watch": "Oracle and Broadcom results, which investors will scan for signs of AI demand holding up."
+     "head": "Nvidia and the AI trade after a bruising week",
+     "what": "Nvidia shares fell about 7.8% Friday after the company said it would miss its quarterly filing deadline because of material weaknesses in internal controls tied to how executives' relationships were reported. Over the weekend, released transcripts of CEO Jensen Huang's closed-door House testimony, reported by CNBC, the BBC and NPR, showed he said he did not recall details more than 130 times and did not know answers more than 120 times. Huang is scheduled to appear before the House Intelligence Committee in a closed session on Thursday.",
+     "why": "Nvidia is the largest weight in the S&P 500 and Nasdaq, so further pressure would weigh on both indexes and on chipmakers such as Broadcom and AMD. Investors are also weighing a Wall Street Journal report that OpenAI's revenue is running below internal targets, which hit Oracle and CoreWeave Friday.",
+     "watch": "Whether Nvidia files its quarterly report within the SEC's five-day extension, and Broadcom's results Wednesday."
     },
     {
      "type": "point",
-     "head": "Jensen Huang's week in Washington",
-     "what": "Huang faced roughly three hours of questioning before the Senate Banking Committee about chips smuggled into China, his relationship with an executive at Megaspeed, an Nvidia customer under investigation, and his security clearance. He acknowledged AI chips had been smuggled into China. President Trump said he saw nothing criminal in the testimony and called for Congress to wrap up hearings, while lawmakers from both parties signaled more questions ahead.",
-     "why": "Investors are weighing the risk of tighter export controls and leadership uncertainty at the company that anchors the AI trade. Continued hearings keep headline risk elevated for semiconductor stocks.",
-     "watch": "The House Intelligence session on Dec. 10 and any proposed export-control legislation."
+     "head": "AI labs say encryption flaws are not an immediate threat",
+     "what": "OpenAI and Anthropic released a joint statement saying their researchers separately found weaknesses in some cryptography that protects the internet while testing unreleased AI models, that they disclosed them to the US government, and that the flaws are not an immediate threat, according to TechCrunch, The Verge and CNBC. The Wall Street Journal reported the two companies are restricting access to the research and speeding up a move to newer encryption standards. US security agencies said earlier in the week that AI advances do not yet pose a widespread threat to encryption.",
+     "why": "Encryption fears drove Bitcoin's steep sell-off and a rally in cybersecurity stocks last week. The statement appeared to calm crypto markets over the weekend, but the topic remains a source of volatility for crypto and for cybersecurity shares.",
+     "watch": "How cybersecurity stocks and crypto-linked shares trade when US markets reopen."
     },
     {
      "type": "point",
-     "head": "Fed set to hike despite the jobs miss",
-     "what": "The Fed's target range is 3.75% to 4.00%, and policymakers meet Tuesday and Wednesday. CME FedWatch data showed roughly a 95% chance of a quarter-point hike to 4.00% to 4.25% after the jobs report, with prediction market Kalshi near 97%. Former Fed Vice Chair Roger Ferguson said the report likely won't alter the December decision, and ING economists expect a December hike and probably one in January.",
-     "why": "A hike would be the Fed's second in about four months. With it largely priced in, markets will focus on the new projections for 2027, which could move Treasury yields, the dollar and rate-sensitive stocks."
+     "head": "Funding deadline Friday and Middle East risk",
+     "what": "Federal funding runs out at the end of Friday, Dec. 11. Reports indicate the main dispute is over funding for the Iran war, and Goldman Sachs analysts expect a short-term extension rather than a full-year deal. Separately, a US F-16 went down in the Strait of Hormuz on Friday; the pilot was rescued, and the Wall Street Journal, New York Times and The Hill reported the military is investigating whether friendly fire was involved.",
+     "why": "A shutdown would delay some government economic data and could weigh modestly on sentiment. Incidents around Hormuz keep a risk premium in oil prices, since shipping through the strait remains well below prewar levels.",
+     "watch": "Any stopgap bill votes in the House and Senate during the week."
     }
    ]
   },
@@ -61,7 +61,7 @@
     },
     {
      "type": "p",
-     "text": "Asian markets closed Friday before the US sell-off but already felt AI-related pressure. Japan's Nikkei 225 fell 2.7% to about 59,945, the Hang Seng lost 1.2% and the Shanghai Composite dropped 1.2%. Japan remains in focus because the yen has been trading near 161 per dollar, a level where traders are watching for possible intervention by Tokyo."
+     "text": "Asian markets are closed for the weekend and reopen Monday morning local time, which is Sunday evening in New York. On Friday, Japan's Nikkei 225 fell 2.7% to about 59,945, Hong Kong's Hang Seng lost 1.2% and the Shanghai Composite dropped 1.2%, as pressure on AI-related stocks spread across the region. Asian chip and tech names will be the first to react to Friday's US tech sell-off."
     },
     {
      "type": "sub",
@@ -69,7 +69,15 @@
     },
     {
      "type": "p",
-     "text": "European stocks largely sat out the tech slump. The Stoxx 600 ended flat near 656.6 and logged a second straight weekly gain, which Reuters put at nearly 5% over two weeks, the best such stretch since April. Germany's DAX and the UK's FTSE 100 each rose about 0.4% to 0.5%, while France's CAC 40 slipped 0.2%. European government bond yields fell alongside Treasuries after the US payrolls miss."
+     "text": "European stocks largely avoided Friday's tech slump. The Stoxx 600 ended flat near 656.6, while Germany's DAX and Britain's FTSE 100 each rose about 0.4% to 0.5%. Europe has less exposure to AI chip stocks, which has helped it hold up as US tech weakened."
+    },
+    {
+     "type": "sub",
+     "text": "Weekend headlines with market links"
+    },
+    {
+     "type": "p",
+     "text": "Militants attacked Barrick Mining's Reko Diq copper-gold project in Pakistan's Balochistan province, killing eight people, including three foreign nationals, according to the BBC, the Wall Street Journal and the Guardian, which cited Pakistan's foreign ministry. Reko Diq is one of the world's largest undeveloped copper and gold deposits, and Barrick had already slowed development there over security concerns. Barrick shares will be in focus Monday."
     },
     {
      "type": "sub",
@@ -77,22 +85,21 @@
     },
     {
      "type": "p",
-     "text": "The dollar index was little changed near 104.9. The euro held around $1.083 and the pound about $1.299. The dollar eased slightly against the yen to about 160.7, still near the levels that have prompted intervention talk. China's yuan weakened a touch to roughly 6.67 per dollar. Lower US yields after the jobs data limited dollar gains, but expectations of a Fed hike next week kept it supported."
+     "text": "The dollar index ended the week near 104.9, little changed Friday as lower Treasury yields offset expectations of a Fed hike. The euro held near $1.083 and the pound near $1.299. The yen stayed weak at about 160.7 per dollar, near levels where traders watch for possible intervention by Japan. China's yuan was about 6.67 per dollar. A more aggressive Fed outlook on Wednesday would tend to lift the dollar."
     }
    ]
   },
   {
    "title": "Market Snapshot",
    "live": "snapshot",
-   "kicker": "Friday's close",
    "blocks": [
     {
      "type": "p",
-     "text": "With markets shut for the weekend, the table below reflects Friday's closing levels. The S&P 500 fell 1.5% to about 7,297, the Dow lost about 400 points, or 0.8%, and the Nasdaq Composite dropped 2.4%. The small-cap Russell 2000 held up better, slipping just 0.2%, a sign the selling was concentrated in large tech names rather than a broad exit from stocks."
+     "text": "With US markets closed, the table reflects Friday's closing levels. The S&P 500 fell 1.5% to about 7,297, the Dow lost about 396 points, or 0.8%, and the Nasdaq Composite dropped 2.4%. The Russell 2000 slipped only 0.2%, a sign the selling was concentrated in large tech stocks. The VIX volatility index jumped about 17% to near 21.7 showing more demand for protection ahead of the Fed."
     },
     {
      "type": "p",
-     "text": "Friday's drop erased the week's gains: the S&P 500 finished essentially flat from the prior Friday's close, and the Dow and Nasdaq were also roughly unchanged on the week. The VIX volatility gauge jumped about 17% to near 21.7, reflecting more demand for downside protection heading into the Fed meeting. One practical note: starting Sunday at 9 p.m. ET, Nasdaq and NYSE Arca launch an overnight trading session, extending trading to 23 hours a day on weekdays, so Sunday-night prices will be visible for the first time."
+     "text": "Stock index futures resume trading Sunday evening, and this week adds something new: starting at 9 p.m. ET tonight, Nasdaq and NYSE Arca will run an overnight session until 4 a.m. ET, creating a 23-hour, five-day trading schedule. The Wall Street Journal and NPR report many banks and traders plan to stay on the sidelines at first, and overnight sessions allow fewer order types, with market orders rejected. Expect thin trading and wider price gaps overnight."
     }
    ]
   },
@@ -101,20 +108,21 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Treasuries rallied after the jobs report. The 2-year yield fell about 6 basis points to roughly 4.81%, the 10-year fell about 6 basis points to near 5.02%, and the 30-year declined about 4.5 basis points to around 5.37%. The curve remains upward-sloping, with the 10-year about 21 basis points above the 2-year and the 30-year about 36 basis points above the 10-year."
+     "text": "Treasuries rallied Friday after the payrolls report showed the economy lost 6,000 jobs in November. The 2-year yield fell about 6 basis points to roughly 4.81%, the 10-year fell about 6 basis points to near 5.02%, and the 30-year declined about 4.5 basis points to around 5.37%. The curve slopes upward: the 10-year sits about 21 basis points above the 2-year, and the 30-year about 36 basis points above the 10-year."
     },
     {
      "type": "p",
-     "text": "Fed officials are in their pre-meeting blackout period, so there are no scheduled public remarks before Wednesday's decision. President Trump said Thursday he had received a call from Fed Chair Kevin Warsh in which they discussed the economy and labor market."
+     "text": "Fed officials are in their pre-meeting blackout and have made no public policy comments. Markets have nearly fully priced a quarter-point hike Wednesday, according to CME FedWatch, after the weak jobs report trimmed bets on a half-point move. Economists disagree on the jobs data: some see falling payrolls as a sign of cooling demand for workers, while others point to the unemployment rate dipping to 4.0% as evidence of a tight labor supply that keeps wage pressure alive."
     },
     {
      "type": "p",
-     "text": "Fed funds futures imply a quarter-point increase is close to certain, while bets on a half-point move faded after the payrolls miss. Some analysts note futures still price additional hikes into 2027; ING says a January move is likely but anything beyond that is uncertain. The Fed's updated dot plot on Wednesday will show how far officials expect to go."
+     "text": "Treasury supply also matters this week, with a 10-year note auction Tuesday and a 30-year bond auction Thursday, just after CPI. Demand at those sales will be watched closely with long-term yields above 5%."
     },
     {
      "type": "list",
      "items": [
-      "Fed speakers today: none (weekend; blackout period ahead of the Dec. 8-9 meeting)."
+      "Fed speakers today: none (weekend; blackout period ahead of the Dec. 8-9 meeting).",
+      "First post-meeting remarks come Friday: Richmond Fed President Barkin and Chicago Fed President Goolsbee at 9:40 a.m. ET, Governor Waller at 2 p.m. ET and Governor Cook at 2:15 p.m. ET."
      ]
     }
    ]
@@ -128,29 +136,26 @@
     },
     {
      "type": "p",
-     "text": "Technology was by far the worst S&P 500 sector, down about 3.8%, dragged by Nvidia, Broadcom, AMD and Oracle. Industrials fell about 1%, and consumer discretionary and communication services each lost roughly 0.5% to 0.7%."
+     "text": "Technology was the clear laggard, down about 3.8%, as Nvidia, Broadcom, AMD and Oracle fell. Industrials lost about 1%, while consumer discretionary, communication services and utilities each slipped about 0.5% to 0.7%."
     },
     {
      "type": "p",
-     "text": "Defensive sectors gained as investors rotated out of AI names: health care led with a rise of about 1.6%, followed by real estate and consumer staples, each up about 1%. Lower bond yields helped real estate. Materials rose about 0.7% and energy was roughly flat despite lower oil prices."
+     "text": "Investors moved into defensive sectors. Health care led with a gain of about 1.6%, followed by real estate and consumer staples, each up about 1%. Lower bond yields helped real estate, materials rose about 0.7% and energy was roughly flat despite lower oil prices."
     },
     {
      "type": "sub",
-     "text": "Notable movers Friday"
+     "text": "Names to watch Monday"
     },
     {
      "type": "list",
      "items": [
-      "Nvidia: down about 7.8% after delaying its quarterly filing over internal-control weaknesses.",
-      "CoreWeave: down about 12% on the OpenAI revenue report, given its reliance on OpenAI as a customer.",
-      "Oracle: down about 9.4% to a more than three-year low on the same OpenAI concerns.",
-      "Broadcom and AMD: each down about 8% in the chip sell-off.",
-      "Ulta Beauty: up about 6.3% after beating quarterly estimates and raising its outlook."
+      "Nvidia: after the filing delay and released testimony transcripts, investors want assurances that its past numbers and auditor sign-off still hold.",
+      "Broadcom, AMD, Micron: chipmakers fell with Nvidia Friday; Broadcom reports Wednesday.",
+      "Oracle and CoreWeave: hit hardest by the OpenAI revenue report because of their reliance on OpenAI business.",
+      "Barrick Mining: in focus after the deadly attack at its Reko Diq project in Pakistan.",
+      "Crypto-linked stocks such as Coinbase and bitcoin miners: may track the weekend rebound in Bitcoin.",
+      "Bank of America: the Wall Street Journal reported that some investors privately question CEO Brian Moynihan's future."
      ]
-    },
-    {
-     "type": "p",
-     "text": "Also in the background: Berkshire Hathaway shares are trading without Warren Buffett, whose death at 96 the company announced on Dec. 1. Greg Abel is CEO, and analysts are watching for any shift in capital allocation or investor pressure."
     }
    ]
   },
@@ -163,7 +168,7 @@
     },
     {
      "type": "p",
-     "text": "Oil fell Friday. WTI crude settled at about $83.15 a barrel, down 1.4%, and Brent settled at $91.63, also down 1.4%. Brent lost nearly $4 on the week, while WTI ended roughly flat. Rising US crude inventories, the weak jobs data and softer Chinese demand outweighed supply risk in the Strait of Hormuz, where shipping data from Kpler cited by The National show flows at about half of prewar levels. An Iranian claim of tanker mine strikes Friday was not verified by Reuters or AP, and traders largely discounted it."
+     "text": "Oil ended the week lower. WTI crude was about $83.07 a barrel and Brent about $91.63, both down roughly 1.4% to 1.5% Friday, as rising US inventories and the weak jobs report outweighed supply worries. The F-16 incident in the Strait of Hormuz and continued shipping disruptions there keep supply risk in play when trading resumes Sunday evening. Qatar's energy minister told CNBC the Hormuz disruption has delayed expansion projects because equipment cannot be shipped through the strait."
     },
     {
      "type": "sub",
@@ -171,7 +176,7 @@
     },
     {
      "type": "p",
-     "text": "Gold firmed as Treasury yields fell, with gold futures up about 1.3% near $3,820 an ounce in the app's data. Price reports during the day varied widely, reflecting a volatile session that included early losses before the jobs report."
+     "text": "Gold futures rose about 1.3% Friday to near $3,820 an ounce as Treasury yields fell. A more aggressive Fed outlook would tend to push gold lower by lifting yields and the dollar, while geopolitical headlines tend to support it."
     },
     {
      "type": "sub",
@@ -179,7 +184,7 @@
     },
     {
      "type": "p",
-     "text": "Bitcoin fell below $50,000 Friday for the first time in about two years, after a roughly 14% drop on Thursday that data firm Glassnode described as its largest capitulation day ever, with holders realizing about $4 billion in losses. It was near $44,500 late Friday night in the app's data, down about 7.7% on the day, and Ether fell about 8% to around $1,400. The trigger was concern about quantum computing and AI breaking encryption, following US security agency guidance urging a move to post-quantum cryptography. Analysts note there is no public evidence that Bitcoin's cryptography has been broken. Because crypto trades through the weekend, prices may have moved since."
+     "text": "Bitcoin had another volatile weekend. It fell as low as about $40,700 Saturday on the Kraken exchange, its lowest since early 2024, extending a slide driven by fears that AI could break encryption. CNBC noted Bitcoin had roughly halved in a month. It then rebounded to around $45,100 by Sunday morning after the OpenAI and Anthropic statement eased those worries. Ether bounced to around $1,410. Analysts quoted in crypto outlets described the move as a rebound from very oversold conditions rather than a clear turn, and Bitcoin is still down more than 20% on the week."
     }
    ]
   },
@@ -189,14 +194,15 @@
    "blocks": [
     {
      "type": "p",
-     "text": "No US economic data or market sessions today. The releases that matter most come next week:"
+     "text": "No US economic data or regular market sessions today. Monday is light, with only consumer credit at 3 p.m. ET, forecast at a $14.2 billion increase after $27.8 billion. The releases that matter most come later in the week:"
     },
     {
      "type": "list",
      "items": [
-      "Wednesday, Dec. 9, 2 p.m. ET: Fed rate decision, statement and updated economic projections; markets expect a quarter-point hike to 4.00% to 4.25%.",
-      "Thursday, Dec. 10, 8:30 a.m. ET: November consumer price index, the last major inflation reading before year-end.",
-      "Friday, Dec. 11: federal funding deadline; a lapse would start a partial government shutdown on Dec. 12."
+      "Tuesday, 8:30 a.m. ET: trade balance, with the deficit forecast to widen to about $119.4 billion from $105.0 billion.",
+      "Wednesday, 2 p.m. ET: Fed decision and projections; a quarter-point hike to 4.00% to 4.25% is expected.",
+      "Thursday, 8:30 a.m. ET: November CPI, with headline prices forecast at -0.1% on the month and core at +0.2%; weekly jobless claims forecast at 193,000.",
+      "Friday: federal funding deadline; a lapse would begin a partial shutdown Saturday."
      ]
     }
    ]
@@ -206,7 +212,7 @@
    "blocks": [
     {
      "type": "p",
-     "text": "No major companies report this weekend. These are the key reports for the week ahead; dates were confirmed in multiple previews but can shift, so check closer to the day."
+     "text": "No major companies report today. These are the key reports for the coming week; dates can shift, so check closer to the day."
     },
     {
      "type": "table",
@@ -219,17 +225,17 @@
       [
        "AutoZone",
        "Tue, Dec. 8, before the open",
-       "Same-store sales and whether tariffs and higher costs are squeezing margins."
+       "Same-store sales and whether tariffs and costs are squeezing margins."
       ],
       [
        "Lululemon",
        "Tue, Dec. 8, after the close",
-       "Holiday-quarter guidance and US demand trends."
+       "Holiday-quarter guidance and US demand."
       ],
       [
        "Broadcom",
        "Wed, Dec. 9, after the close",
-       "AI chip and custom-silicon revenue after Friday's 8% drop; options imply a large move."
+       "AI chip and custom-silicon revenue after Friday's drop; a key read on AI spending."
       ],
       [
        "Adobe",
@@ -239,7 +245,7 @@
       [
        "Costco",
        "Thu, Dec. 10, after the close",
-       "Membership trends and consumer spending heading into the holidays."
+       "Membership trends and holiday consumer spending."
       ]
      ]
     }
@@ -251,10 +257,10 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Next week packs the year's last major catalysts into a few days. The Fed's decision Wednesday is expected to bring a quarter-point hike, so the market reaction will hinge on the dot plot and Chair Warsh's press conference, especially how many more increases officials signal for 2027. Thursday's CPI report lands the next morning and will show whether inflation supports that path. On the corporate side, Broadcom and Adobe on Wednesday are the key tests of AI demand after Friday's sell-off, and Jensen Huang returns to Capitol Hill for a closed-door House Intelligence session Thursday. Congress also faces a Dec. 11 funding deadline, and a shutdown would delay some government data releases. Overnight trading on Nasdaq and NYSE Arca begins Sunday evening."
+     "text": "This week packs the year's last big catalysts into a few days. The Fed is expected to raise rates Wednesday, so markets will focus on the projections and Chair Warsh's comments about 2027. Thursday's CPI report then tests that outlook, with a 30-year bond auction the same afternoon. In tech, Broadcom and Adobe report Wednesday after a week in which AI stocks lost ground, and Jensen Huang testifies before the House Intelligence Committee on Thursday. Congress must pass a funding bill by Friday to avoid a partial shutdown, and Fed officials return to public speaking Friday. Overnight trading starts tonight, so prices may move in hours that used to be quiet."
     }
    ]
   }
  ],
- "bottom_line": "Friday left markets defensive: tech stocks and crypto sold off sharply while bonds, defensive sectors and gold gained. The setup for next week centers on the Fed's expected hike and Thursday's inflation data."
+ "bottom_line": "Markets head into the week cautious after a sharp AI-led sell-off, with bonds and defensive stocks favored and crypto stabilizing for now. The Fed's outlook Wednesday and Thursday's CPI are the main tests."
 }
