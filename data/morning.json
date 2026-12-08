@@ -1,251 +1,250 @@
 {
-  "date": "2026-12-07",
-  "written_at": "2026-12-07T12:43:00Z",
-  "title": "Stocks steady before Fed hike as Nvidia slides again",
-  "dek": "US stock futures are mixed and little changed after Friday's AI-led sell-off, with Nasdaq futures lagging as Nvidia drops again on a delayed quarterly filing. A quarter-point Fed rate hike on Wednesday is close to fully priced, and the 10-year Treasury yield is holding near 5%.",
-  "quick": [
-    "Futures are mixed and quiet: Dow and S&P 500 contracts slightly higher, Nasdaq 100 contracts slightly lower, after Friday's 1.5% drop in the S&P 500 and 2.4% slide in the Nasdaq.",
-    "Nvidia is down roughly 4% in pre-market trading after delaying its quarterly 10-Q filing and citing a material weakness in internal controls.",
-    "The Fed meets Tuesday and Wednesday; CME FedWatch puts the odds of a quarter-point hike to 4.00%-4.25% at roughly 95%, with a small chance of a half-point move.",
-    "The 10-year Treasury yield sits near 5.03% and the 2-year near 4.81%, with $119 billion of new Treasury supply coming this week.",
-    "Brent crude is near $93 a barrel after new tanker attacks off the UAE coast; Bitcoin has rebounded to about $48,000 as quantum-encryption fears ease.",
-    "Nasdaq and NYSE Arca began 23-hour weekday trading Sunday night, with early overnight volume described as light."
-  ],
-  "sections": [
+ "date": "2026-12-08",
+ "written_at": "2026-12-08T12:42:15Z",
+ "title": "Chip stocks bounce in futures as Fed meeting begins",
+ "dek": "US stock futures are higher after two straight losing sessions, led by a pre-market rebound in Nvidia and other AI-linked shares. The Fed begins a two-day meeting today with a quarter-point hike close to fully priced, and the 10-year Treasury yield is holding near 5%.",
+ "quick": [
+  "Futures are up: S&P 500 contracts roughly 0.3% to 0.5% higher and Nasdaq 100 contracts up roughly 0.4% to 0.9%, after Monday's 1% drop in the S&P 500 and 1.5% slide in the Nasdaq.",
+  "Nvidia is up about 1% to 2.5% before the bell after a 5.7% fall Monday on its delayed quarterly filing; Tesla is down about 2% more after losing roughly 10% when merger talks with SpaceX ended.",
+  "The Fed's two-day meeting starts today; CME FedWatch puts the odds of a quarter-point hike to 4.00%-4.25% on Wednesday at about 95%.",
+  "Treasury yields are little changed: the 10-year is near 5.0% and the 2-year near 4.8%, with a 10-year note auction this afternoon.",
+  "Brent crude is near $90 a barrel after an LNG tanker caught fire in the Strait of Hormuz; gold is just under $3,800 and Bitcoin is near $47,000.",
+  "AutoZone beat earnings forecasts before the open; Synopsys, Lululemon and Casey's report after the close."
+ ],
+ "sections": [
+  {
+   "title": "What's Driving Markets",
+   "blocks": [
     {
-      "title": "What's Driving Markets",
-      "blocks": [
-        {
-          "type": "point",
-          "head": "Fed set to raise rates again on Wednesday",
-          "what": "The Federal Reserve's two-day meeting starts Tuesday and ends Wednesday at 2 p.m. ET, followed by new economic projections and Chair Kevin Warsh's press conference. The target range is currently 3.75% to 4.00%. CME FedWatch data cited by CNBC and FXStreet put the chance of a quarter-point hike at roughly 94% to 96%, with about a 5% to 6% chance of a half-point increase. The Fed resumed hiking in September, its first increase since July 2023, as an energy-driven inflation rebound reversed earlier progress.",
-          "why": "A hike is largely in prices already, so the market reaction will hinge on the projections and Warsh's guidance for 2027. A signal of more hikes would tend to push short-term yields and the dollar higher and weigh on rate-sensitive stocks; a softer tone could ease pressure on tech and small caps.",
-          "watch": "Whether officials pencil in more hikes for 2027, and how many policymakers dissent in either direction."
-        },
-        {
-          "type": "point",
-          "head": "Nvidia falls again after delaying its quarterly filing",
-          "what": "Nvidia shares were down roughly 4% before the open, according to the Irish Times and Forbes, after the chipmaker delayed its quarterly 10-Q report and pointed to a material weakness in internal controls. The stock fell more than 7% on Friday after CEO Jensen Huang faced bipartisan criticism at a Senate Banking Committee hearing on chip sales to Megaspeed, a firm lawmakers questioned over possible diversion of chips to China. Forbes and CBS also reported a federal investigation into a former Megaspeed executive. Attorney General Todd Blanche said there is no evidence so far that Huang or Nvidia committed a crime, but the investigation continues, according to CNBC.",
-          "why": "Nvidia is one of the largest weights in the S&P 500 and Nasdaq, so its slide pulls the indexes down directly and weighs on chip stocks and the wider AI trade. The tech sector ETF fell 3.9% on Friday, and European chipmakers were lower this morning.",
-          "watch": "Whether Nvidia files by Wednesday's deadline, and any comment from its auditor."
-        },
-        {
-          "type": "point",
-          "head": "Friday's surprise job loss shapes the Fed debate",
-          "what": "The Labor Department said Friday that the economy lost 6,000 jobs in November, versus economists' forecasts of a gain of about 86,000. September and October were revised down by a combined 78,000. The unemployment rate edged down to 4.0% from 4.1%, and average hourly pay was up 3.0% from a year earlier, the smallest annual gain in almost six years, according to reports on the release.",
-          "why": "Weak hiring and slower wage growth complicate the case for repeated Fed hikes, though inflation remains the Fed's main stated concern. The dollar slipped after the report but still posted its sixth straight weekly gain, according to Reuters.",
-          "watch": "Thursday's November CPI report, which comes the day after the Fed decides."
-        },
-        {
-          "type": "point",
-          "head": "Oil climbs after new tanker attacks near the Strait of Hormuz",
-          "what": "Brent crude was trading near $93 a barrel and US crude near $84 this morning, rebounding after two straight daily losses. Reports said a tanker was struck near Fujairah off the UAE coast, and the US military said it disabled a commercial tanker trying to breach its blockade of Iranian ports as Gulf-mediated talks stalled, according to CNBC. Qatar's energy minister told CNBC the Hormuz disruption has delayed key expansion projects.",
-          "why": "Higher oil feeds directly into inflation and is a big reason the Fed is raising rates. It supports energy stocks such as BP and Shell, which rose in Europe this morning, and hurts fuel-heavy sectors such as airlines.",
-          "watch": "Any progress in talks over shipping through the strait, and Wednesday's US inventory data."
-        },
-        {
-          "type": "point",
-          "head": "Samsung nears a reported $15 billion deal for Modexus",
-          "what": "Samsung Electronics is close to an all-cash deal for Modexus Solutions, the Wisconsin-based maker of data-center cooling systems formerly known as Modine, Bloomberg reported, with an announcement possible this week. A Samsung official said the company could not confirm the talks, according to the Korea Herald. Modexus shares were up more than 40% in pre-market trading from Friday's close near $142.59.",
-          "why": "If completed, it would be the largest overseas acquisition by a South Korean company. It highlights continued demand for data-center infrastructure even as investors question AI chip spending, and could lift other cooling and power-equipment suppliers.",
-          "watch": "An official announcement from either company."
-        },
-        {
-          "type": "point",
-          "head": "Wall Street moves to 23-hour trading",
-          "what": "Nasdaq and NYSE Arca, along with several smaller exchanges, began trading stocks 23 hours a day, five days a week, starting Sunday at 9 p.m. ET, according to the NYT, WSJ and CNBC. Brokers told the WSJ that activity in Asia during the first session was light.",
-          "why": "The change lets investors react to overnight news in exchange-traded stocks rather than only in futures. Near term, analysts quoted by the WSJ do not expect major shifts in global trading flows, but overnight price moves in individual stocks may become more visible."
-        }
-      ]
+     "type": "point",
+     "head": "Fed opens its December meeting with a hike expected",
+     "what": "The Federal Reserve begins its two-day policy meeting today, with the decision, new economic projections and Chair Kevin Warsh's press conference due Wednesday afternoon. The fed funds target range is 3.75% to 4.00% after a September hike; in October the Fed held steady, with Governor Lisa Cook and Cleveland Fed President Beth Hammack dissenting in favor of a hike. CME FedWatch shows about a 95% probability of a quarter-point increase this week.",
+     "why": "With the hike itself largely priced, markets are focused on the dot plot and Warsh's guidance for 2027. Deutsche Bank expects the projections to signal more tightening ahead; a more hawkish path would tend to lift short-term yields and the dollar and pressure high-valuation stocks, while signs the cycle is near its end would do the opposite.",
+     "watch": "Wednesday 2 p.m. ET statement and projections; 2:30 p.m. ET press conference."
     },
     {
-      "title": "Overnight & Global",
-      "blocks": [
-        {
-          "type": "sub",
-          "text": "Asia"
-        },
-        {
-          "type": "p",
-          "text": "Asian markets were mixed as investors tried to recover from last week's AI-led losses. Japan's Nikkei 225 ended about 0.5% lower, while Hong Kong's Hang Seng edged up about 0.4% and the Shanghai Composite slipped about 0.5%. Brokers told the WSJ that the first session of extended US trading drew little action from Asian investors."
-        },
-        {
-          "type": "sub",
-          "text": "Europe"
-        },
-        {
-          "type": "p",
-          "text": "European stocks were roughly flat in morning trading, with the Stoxx 600 near 657 and Britain's FTSE 100 near 10,980. Reuters reported that technology was the weak spot, with chipmakers Infineon and STMicroelectronics each down about 2% as investors awaited Nvidia's delayed filing. Oil majors such as BP gained with crude, and wind-turbine maker Vestas fell sharply after a blade incident at a wind park. The Stoxx 600 had risen about 2% last week."
-        },
-        {
-          "type": "sub",
-          "text": "Currencies"
-        },
-        {
-          "type": "p",
-          "text": "The dollar is slightly softer this morning, with the dollar index near 104.8, down about 0.1%. It has risen for six straight weeks and touched a 21-month high Friday before the jobs report pulled it back, according to Reuters. The euro is near $1.085, just above its 2026 low around $1.08. The yen remains weak at about 160.5 per dollar; reports note that the 160 level is widely watched as a possible trigger for Japanese government intervention. The pound is near $1.30, and China's yuan is little changed around 6.67 per dollar."
-        }
-      ]
+     "type": "point",
+     "head": "Nvidia steadies after a two-day slide tied to its delayed 10-Q",
+     "what": "Nvidia fell about 5.7% Monday to close near $130.87 after it said it would miss its quarterly 10-Q deadline and disclosed material weaknesses in internal controls over financial reporting, linked to a board review involving CEO Jensen Huang. The company said previously issued financial statements contain no misstatements. AMD fell about 5% and Broadcom about 2% Monday. Nvidia shares are up roughly 1% to 2.5% in pre-market trading.",
+     "why": "Nvidia is one of the largest weights in the S&P 500 and Nasdaq, so its moves drive the tech sector and the indexes. Investors want to see a clean filing and auditor sign-off; a further delay would likely weigh on chip stocks again.",
+     "watch": "Whether the 10-Q is filed this week; Huang is scheduled to testify before Congress on Thursday."
     },
     {
-      "title": "Market Snapshot",
-      "live": "snapshot",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "US stock futures are mixed and moving only slightly as of early morning. S&P 500 and Dow futures are modestly higher while Nasdaq 100 futures are slightly lower, held back by Nvidia's pre-market drop. Reuters described trading as choppy, with investors weighing doubts about the AI growth outlook before the Fed's last meeting of the year. Overnight, Nasdaq futures had been down closer to 1% before recovering."
-        },
-        {
-          "type": "p",
-          "text": "For context, Friday was a sharp down day: the S&P 500 fell 1.5% to about 7,297, the Nasdaq Composite dropped 2.4% to about 24,187, and the Dow lost 0.8% to about 50,761. One market report put the Nasdaq about 11% below its recent high, which meets the common definition of a correction. The Russell 2000 fell only 0.2%, and the VIX volatility index is near 22, above its long-run average, signaling elevated but not extreme nervousness."
-        }
-      ]
+     "type": "point",
+     "head": "Tesla and SpaceX end merger talks",
+     "what": "Tesla and SpaceX said Monday that special committees at both companies could not agree on terms, chiefly valuation, and ended discussions about combining. A regulatory filing said the committees were dissolved and Tesla's adviser engagements ended. Reports put Tesla's Monday drop at about 10%, and the shares are down roughly 2% more before the open.",
+     "why": "The end of the talks took out a premium investors had built into Tesla shares and added to selling in consumer-discretionary and tech stocks Monday. Analysts note the companies remain partners on other projects and talks could resurface."
     },
     {
-      "title": "Rates & the Fed",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Treasury yields are little changed this morning. The 2-year yield is near 4.81%, the 10-year near 5.03% and the 30-year near 5.39%. That leaves the 10-year about 22 basis points above the 2-year and the 30-year about 36 basis points above the 10-year, a positively sloped curve. A 10-year yield above 5% keeps mortgage and corporate borrowing costs high and puts pressure on stock valuations, especially in growth sectors."
-        },
-        {
-          "type": "p",
-          "text": "Supply is a focus this week: the Treasury is selling about $119 billion of debt, including $58 billion of 3-year notes today, a $39 billion 10-year reopening Tuesday and a $22 billion 30-year reopening Thursday. Analysts have flagged weak demand at the long-end auctions as a risk that could push long-term yields higher."
-        },
-        {
-          "type": "p",
-          "text": "On the Fed, futures markets price a quarter-point hike Wednesday as nearly certain. Governor Christopher Waller has argued for a half-point move unless the Fed clearly signals another hike in January, saying inflation is spreading. Chair Warsh has generally resisted giving forward guidance. President Trump on Sunday called for a large rate cut instead, according to Benzinga and FXStreet. Futures-based tools show markets do not expect a cut until late 2027."
-        },
-        {
-          "type": "sub",
-          "text": "Fed speakers today"
-        },
-        {
-          "type": "list",
-          "items": [
-            "None. Fed officials are in their customary quiet period before Wednesday's decision.",
-            "After the meeting, Barkin, Goolsbee, Waller and Cook are scheduled to speak Friday."
-          ]
-        }
-      ]
+     "type": "point",
+     "head": "Hormuz tensions keep oil supported",
+     "what": "An LNG tanker caught fire in the Strait of Hormuz, and Iran's Revolutionary Guards claimed three more tankers hit naval mines on Monday, a claim no independent maritime authority has confirmed. Vice President JD Vance said US forces do not face a threat that justifies major combat operations against Iran and that energy flows from the Gulf can be maintained. Iran's foreign minister said Tehran would reopen the strait if the US meets conditions from earlier talks, while Treasury Secretary Scott Bessent said Iran will lose all oil income by the end of the month.",
+     "why": "Disruption risk in Hormuz keeps a premium in crude and in shipping and insurance costs, which feeds into inflation expectations and Treasury yields. Any credible move toward reopening the strait would likely pull oil lower.",
+     "watch": "Weekly API inventory data after the close today and EIA data Wednesday morning."
     },
     {
-      "title": "Stocks & Sectors",
-      "blocks": [
-        {
-          "type": "sub",
-          "text": "Friday's sector scorecard"
-        },
-        {
-          "type": "p",
-          "text": "Friday's session showed a clear move out of tech and into defensive sectors. Technology was by far the worst S&P 500 sector, down 3.9%, driven by Nvidia and other AI-linked chip stocks. Industrials fell about 1%, and consumer discretionary, communication services and utilities each lost about 0.5% to 0.7%."
-        },
-        {
-          "type": "p",
-          "text": "Health care led, up 1.5%, followed by real estate (up 1.1%), consumer staples (up 1.0%) and materials (up 0.7%). Health care and staples tend to attract buyers when investors want steadier earnings, while real estate got some help as the 10-year yield dipped after the weak jobs report."
-        },
-        {
-          "type": "sub",
-          "text": "Notable pre-market movers"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Nvidia: down roughly 4% after delaying its 10-Q and disclosing a material weakness in internal controls.",
-            "Modexus Solutions: up more than 40% on reports Samsung is nearing a $15 billion all-cash takeover.",
-            "Brighthouse Financial: down sharply (about 14%, per Benzinga) after terminating its $4.1 billion, $70-a-share sale to Aquarian Capital because the buyer could not show full financing, according to the company's SEC filing; Brighthouse says it will keep pursuing a sale.",
-            "Micron: in focus after Bernstein warned its advantage in conventional memory chips could reverse, according to MarketWatch.",
-            "Crypto-linked stocks: in focus as Bitcoin rebounds from its weekend low."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Commodities & Crypto",
-      "blocks": [
-        {
-          "type": "sub",
-          "text": "Oil"
-        },
-        {
-          "type": "p",
-          "text": "Brent is near $93 a barrel and WTI near $84, up roughly 0.5% to 1% this morning. The driver is renewed attacks on shipping near the Strait of Hormuz, including a reported strike on a tanker off Fujairah. Offsetting that, reports note Middle East oil flows recovered to about 80% of pre-war levels in November and the International Energy Agency expects a supply surplus. Brent had settled near $94.79 last week after reports of tankers hitting mines."
-        },
-        {
-          "type": "sub",
-          "text": "Gold"
-        },
-        {
-          "type": "p",
-          "text": "Gold futures were up about 0.7% in early trading, near $3,810 an ounce. A slightly weaker dollar and continued Middle East tension are supportive, while higher US rates limit the appeal of a metal that pays no interest."
-        },
-        {
-          "type": "sub",
-          "text": "Crypto"
-        },
-        {
-          "type": "p",
-          "text": "Bitcoin is trading near $48,000, up about 3% in the past day, and Ether is near $1,500. Bitcoin fell to roughly $40,800 over the weekend after OpenAI and Anthropic said their researchers had found weaknesses in some widely used cryptography while testing unreleased AI models, and the NSA urged a faster move to quantum-resistant encryption. Prices recovered after the companies said they are working to prevent such attacks, according to the WSJ and CNBC, and Binance co-CEO Richard Teng told CNBC fears of an imminent threat are unfounded. Bitcoin remains far below its October 2025 record above $126,000."
-        }
-      ]
-    },
-    {
-      "title": "Today's Calendar",
-      "live": "calendar",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "It is a light day for US data, and the Fed is in its quiet period, so trading is likely to be driven by Nvidia, oil and positioning ahead of Wednesday."
-        },
-        {
-          "type": "list",
-          "items": [
-            "3-year Treasury note auction ($58 billion): a gauge of demand for short-term government debt before the Fed hikes.",
-            "Consumer credit for October, 3 p.m. ET: forecasts call for a $14.2 billion increase after $27.8 billion the prior month. Low market impact.",
-            "Toll Brothers earnings after the close: an early read on the high end of the housing market."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Earnings to Watch",
-      "blocks": [
-        {
-          "type": "table",
-          "cols": [
-            "Company",
-            "When",
-            "What to watch"
-          ],
-          "rows": [
-            [
-              "Toll Brothers (TOL)",
-              "After the close; call Tuesday 8:30 a.m. ET",
-              "Fiscal Q4 results; analysts expect about $4.88 a share. Watch gross margins (HousingWire's preview sees about 25% excluding charges), 2027 delivery guidance, and buybacks after the company raised its 2026 target to $700 million."
-            ],
-            [
-              "Hello Group (MOMO)",
-              "Before the open",
-              "China-based social app maker; a read on Chinese consumer spending on online entertainment."
-            ]
-          ]
-        },
-        {
-          "type": "p",
-          "text": "The bigger earnings tests come later in the week, led by Broadcom after Wednesday's close."
-        }
-      ]
-    },
-    {
-      "title": "Week Ahead",
-      "live": "week",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The week is built around three events. On Wednesday, the Fed is expected to raise rates by a quarter point, and its new projections and Warsh's press conference will show how many more hikes officials expect in 2027; the Bank of Canada is also expected to raise rates by a quarter point that day. Broadcom reports after Wednesday's close, with analysts expecting about $3.82 a share on $34.9 billion in revenue, according to CMC Markets; it is a key test for AI spending after Nvidia's slide. On Thursday morning, November CPI is expected to show headline prices roughly flat for the month and core prices up 0.2%, with core inflation running about 2.9% from a year earlier, per Barron's. Because CPI arrives a day after the Fed decides, a surprise could quickly shift expectations for January. Also on the docket: the 10-year auction Tuesday, the 30-year auction Thursday, and four Fed speakers on Friday, including Waller."
-        }
-      ]
+     "type": "point",
+     "head": "China's trade data and policy pledge lift Asia",
+     "what": "China's November exports rose 30.2% from a year earlier in dollar terms, roughly in line with a Reuters poll, while imports jumped 41.8%, the fastest growth since May 2021. The trade surplus for the first 11 months reached $1.16 trillion. Separately, Chinese leaders pledged more economic support at a Politburo meeting Monday.",
+     "why": "Strong imports point to firmer domestic demand in China, which supports commodity prices, miners and Asian exporters. The policy pledge helped mainland shares rally overnight."
     }
-  ],
-  "bottom_line": "Markets are calm on the surface this morning, with futures little changed, but Nvidia's troubles, 5% Treasury yields and a nearly certain Fed hike leave investors cautious. Wednesday's Fed guidance and Thursday's CPI report are likely to set direction for the rest of the year."
+   ]
+  },
+  {
+   "title": "Overnight & Global",
+   "blocks": [
+    {
+     "type": "sub",
+     "text": "Asia"
+    },
+    {
+     "type": "p",
+     "text": "Asian markets mostly rose despite Wall Street's tech-led losses. Japan's Nikkei 225 gained about 0.7% to around 60,000. Hong Kong's Hang Seng rose roughly 0.5% to 1% depending on the source and time, and the Shanghai Composite rallied 1.1% after the Politburo's support pledge and the strong import data. The Reserve Bank of Australia held its cash rate at 4.85% in a unanimous decision, pausing after five hikes this year. Governor Michele Bullock said the board did not consider a hike this time but is unsure whether rates are restrictive enough, with headline inflation at 4.9% in October."
+    },
+    {
+     "type": "sub",
+     "text": "Europe"
+    },
+    {
+     "type": "p",
+     "text": "European indexes opened higher, with tech and banks among the gainers; the Stoxx 600, Germany's DAX and London's FTSE 100 were each up around 0.3% to 0.4% in early trading. In German politics, lawmakers in the state of Saxony-Anhalt are expected to vote today on a premier who could come from the Alternative for Germany party, a result mainstream parties have been trying to block."
+    },
+    {
+     "type": "sub",
+     "text": "Currencies"
+    },
+    {
+     "type": "p",
+     "text": "The dollar is slightly firmer ahead of the Fed, with the dollar index near 104.7. The euro is near $1.086 and the pound near $1.30, both little changed. The yen is around 160.4 per dollar; it has strengthened for three straight sessions, but it remains near the 160 level where Japanese officials have warned they may step in. China's yuan is steady near 6.67 per dollar."
+    }
+   ]
+  },
+  {
+   "title": "Market Snapshot",
+   "live": "snapshot",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Futures point to a rebound after two straight down days. On Monday the S&P 500 fell 1.0% to 7,222.54, the Nasdaq Composite dropped 1.5%, the Dow lost 0.7% and the small-cap Russell 2000 slid 1.7%, as the end of the Tesla-SpaceX talks and Nvidia's filing problems kept money moving out of tech. This morning Nasdaq 100 futures lead, up roughly 0.4% to 0.9% in different readings, while S&P 500 futures are up about 0.3% to 0.5% and Dow futures about 0.1% to 0.3%."
+    },
+    {
+     "type": "p",
+     "text": "The VIX volatility index eased to about 22.4 Monday, still above its long-run average, which shows investors are paying up for protection ahead of the Fed and Thursday's inflation data. Stock trading now runs 23 hours a day on weekdays at Nasdaq and NYSE Arca, so more of the overnight price action is happening in actual shares as well as futures."
+    }
+   ]
+  },
+  {
+   "title": "Rates & the Fed",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Treasuries are quiet ahead of the decision. The 2-year yield is near 4.8%, the 10-year near 5.0% and the 30-year near 5.37%, each within about a basis point of Monday's levels. The curve stays upward sloping: the 10-year sits about 20 basis points above the 2-year and the 30-year about 56 basis points above it, so investors are still asking for extra yield to hold long-dated debt."
+    },
+    {
+     "type": "p",
+     "text": "The 2-year yield fell about 7 basis points late last week even with a hike priced, which some strategists read as a sign traders expect the tightening cycle to end soon; others call it pre-meeting positioning. Fed funds futures, via CME FedWatch, imply roughly a 95% chance of a quarter-point hike Wednesday. The debate is over 2027: Warsh has said little about his own policy preferences, and the dot plot will show how many more hikes, if any, officials expect."
+    },
+    {
+     "type": "p",
+     "text": "Supply is also in focus. About $119 billion of Treasury coupons are being sold this week, including a 10-year note auction at 1 p.m. ET today and a 30-year bond auction Thursday. Weak demand at either could push long-term yields higher."
+    },
+    {
+     "type": "sub",
+     "text": "Fed speakers today"
+    },
+    {
+     "type": "list",
+     "items": [
+      "None. Officials are in the pre-meeting quiet period. Barkin, Goolsbee, Waller and Cook are scheduled to speak Friday, after the decision."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stocks & Sectors",
+   "blocks": [
+    {
+     "type": "sub",
+     "text": "Monday's sector moves"
+    },
+    {
+     "type": "p",
+     "text": "Communication services was the only S&P 500 sector to rise Monday, gaining 1.7%, helped by Meta, which analysts linked to early demand for its new AI device. Health care was flat and consumer staples fell only about 0.2%, as investors moved into defensive groups. Technology was the weakest sector, down about 2.3% on Nvidia and other chip names. Consumer discretionary fell about 2.2% on Tesla's drop, and industrials fell about 2.2%. Materials lost about 1.7%."
+    },
+    {
+     "type": "sub",
+     "text": "Pre-market movers"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Nvidia: up roughly 1% to 2.5% after Monday's 5.7% drop on its delayed filing and control weaknesses.",
+      "Tesla: down about 2%, adding to Monday's roughly 10% slide after merger talks with SpaceX ended.",
+      "CoreWeave: up about 3% to 5% after a share sale and a reported $3 billion investment from Jane Street, following Monday's drop on a shelf filing.",
+      "AutoZone: reported fiscal first-quarter earnings of $37.51 a share, above analyst estimates of about $35 to $36, on revenue of about $5.0 billion, up 7.2%. Domestic same-store sales rose 3.5%.",
+      "Chip stocks broadly: reports describe a pre-market rebound led by semiconductors after two days of losses."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Commodities & Crypto",
+   "blocks": [
+    {
+     "type": "sub",
+     "text": "Oil"
+    },
+    {
+     "type": "p",
+     "text": "Brent crude is around $90 a barrel and US benchmark WTI around $81 to $82, with readings this morning ranging from slightly lower to up about 0.8%. Shipping risk in the Strait of Hormuz, including today's tanker fire, is supporting prices, while rising global supply and steady OPEC+ quotas are holding them back. Some analysts expect Brent to stay in an $88 to $98 range while the conflict continues."
+    },
+    {
+     "type": "sub",
+     "text": "Gold"
+    },
+    {
+     "type": "p",
+     "text": "Gold is trading around $3,785 an ounce, just below $3,800, after reaching about $3,823 Monday, its highest since November 18. Analysts say the prospect of a longer Fed hiking cycle, along with a slightly firmer dollar, is keeping gold from moving higher before the decision."
+    },
+    {
+     "type": "sub",
+     "text": "Crypto"
+    },
+    {
+     "type": "p",
+     "text": "Bitcoin is near $47,000, up from a weekend low of about $41,000, its lowest since January 2024. Selling has been driven by concerns that advances in AI and quantum computing could threaten the cryptography behind older wallets, along with large outflows from US spot Bitcoin ETFs: about $1.8 billion left them in the week to December 4. Standard Chartered halved its end-2027 Bitcoin forecast to $100,000. Ether is near $1,430, down about 1% to 1.5% over the past day."
+    }
+   ]
+  },
+  {
+   "title": "Today's Calendar",
+   "live": "calendar",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Today's US data is light. The main scheduled events for markets are the Fed meeting's first day and the 10-year auction."
+    },
+    {
+     "type": "list",
+     "items": [
+      "8:30 a.m. ET, trade balance: forecasters expect the deficit to widen to about $119 billion from $105 billion.",
+      "8:30 a.m. ET, revised third-quarter productivity and unit labor costs: productivity is forecast to be revised up to 4.5% and unit labor costs down to -1.4%. Lower labor costs per unit would ease wage-driven inflation concerns.",
+      "1 p.m. ET, 10-year Treasury note auction: demand is a test of appetite for long-term debt with yields near 5%.",
+      "4:30 p.m. ET, API weekly oil inventories, closely watched given Hormuz supply risk."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Earnings to Watch",
+   "blocks": [
+    {
+     "type": "table",
+     "cols": [
+      "Company",
+      "When",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "AutoZone",
+       "Before open (reported)",
+       "Beat estimates with EPS of $37.51 and 7.2% revenue growth; watch the call for commentary on parts demand and pricing."
+      ],
+      [
+       "Synopsys",
+       "After close",
+       "Chip-design software demand tied to custom AI chips, and the contribution from its Ansys acquisition, as chip stocks are under pressure."
+      ],
+      [
+       "Lululemon",
+       "After close",
+       "Consensus EPS near $1; North America sales, which fell 8% last quarter, and the China growth outlook."
+      ],
+      [
+       "Casey's General Stores",
+       "After close",
+       "Consensus EPS near $5.80; same-store sales, fuel margins and store expansion."
+      ],
+      [
+       "Toll Brothers",
+       "After close",
+       "Home orders and pricing with mortgage rates elevated and long-term yields near 5%."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Week Ahead",
+   "live": "week",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Wednesday is the main event: the Fed decision, updated projections and Warsh's press conference, with a quarter-point hike to 4.00%-4.25% widely expected and the 2027 rate path the key unknown. Thursday brings November CPI. Forecasters polled by FactSet expect headline prices to slip 0.1% on the month as gasoline falls, with the annual rate holding at 3.7%. Core CPI is expected to rise about 0.2% on the month and 2.9% on the year, up from 2.6%, though some forecasters see 3.0%. Thursday also has weekly jobless claims, the 30-year bond auction and Jensen Huang's congressional testimony. Earnings from Broadcom, Adobe and Costco later in the week will test AI spending and consumer demand, and Micron reports the following week. Four Fed officials speak Friday after the quiet period ends."
+    }
+   ]
+  }
+ ],
+ "bottom_line": "Futures are rebounding from two days of tech-led selling, but positioning is cautious ahead of Wednesday's expected Fed hike, Thursday's CPI report and an unresolved Nvidia filing. Yields near 5% and oil near $90 remain the main pressure points."
 }
