@@ -1,15 +1,15 @@
 {
- "date": "2026-12-09",
- "written_at": "2026-12-09T12:42:37Z",
- "title": "Futures slip as Fed rate hike and Nvidia filing deadline converge",
- "dek": "US stock futures are lower, led by a roughly 1% drop in Nasdaq 100 contracts, as investors wait for an expected quarter-point Fed rate hike at 2 p.m. ET and for Nvidia to file its delayed quarterly report by today's deadline. Treasury yields are slightly lower, with the 10-year just under 5%, and Broadcom and Adobe report after the close.",
+ "date": "2026-12-10",
+ "written_at": "2026-12-10T12:42:40Z",
+ "title": "Futures fall after Fed signals more hikes; November CPI next",
+ "dek": "US stock futures are lower, led by the Nasdaq 100, as investors digest the Fed's projection of two more rate hikes in 2027 and a pause on a large AI data-center project. November consumer prices at 8:30 a.m. ET are the next big test, with Costco reporting after the close.",
  "quick": [
-  "Futures are down: S&P 500 contracts about 0.5%, Nasdaq 100 about 0.9% to 1%, Dow about 0.4%, giving back part of Tuesday's tech-led gain (S&P 500 +0.5%, Nasdaq +0.8%).",
-  "The Fed announces its decision at 2 p.m. ET; CME FedWatch puts the odds of a quarter-point hike to 4.00%-4.25% at about 95%, and all 93 economists in a Reuters poll expect it. Chair Kevin Warsh speaks at 2:30.",
-  "Nvidia must file its delayed 10-Q today after flagging material weaknesses in internal controls; chip stocks fell in Asia, with Tokyo Electron down 8%.",
-  "Yields are a touch lower: the 10-year is near 4.99% and the 2-year near 4.79%. The dollar sits near a 21-month high and the yen is around 161 per dollar.",
-  "Brent crude is near $91 and WTI near $82; gold is near $3,770 spot; Bitcoin is near $47,500.",
-  "Chewy and Campbell's reported this morning; Broadcom and Adobe report after the close. November CPI comes Thursday morning."
+  "Futures are down: S&P 500 contracts roughly 0.6% to 0.8%, Nasdaq 100 roughly 0.9% to 1.2%, Dow about 0.8%, after a flat Wednesday close (S&P 500 7,258).",
+  "The Fed raised rates a quarter point to 4.00%-4.25% in a 12-0 vote; the median projection puts the rate at 4.6% by the end of 2027, implying about two more hikes.",
+  "November CPI is due at 8:30 a.m. ET: economists expect headline prices to fall 0.1% on the month (3.7% a year) and core prices to rise 0.2% (2.9% a year).",
+  "AI trade under pressure: Nscale paused work on a $45 billion data center for Anthropic while it seeks financing. Broadcom beat and guided higher; Adobe's 2027 outlook disappointed.",
+  "Nvidia filed its delayed 10-Q, disclosing SEC, Justice Department and Commerce investigations; shares are slightly higher before the bell.",
+  "10-year yield near 4.94%, 2-year near 4.78%; yen near 161 per dollar; Brent near $90, gold near $3,765, Bitcoin near $48,000."
  ],
  "sections": [
   {
@@ -17,43 +17,44 @@
    "blocks": [
     {
      "type": "point",
-     "head": "Fed expected to raise rates for a second time this cycle",
-     "what": "The Federal Open Market Committee ends its two-day meeting at 2 p.m. ET with a statement and new economic projections, followed by Chair Kevin Warsh's press conference at 2:30. A quarter-point increase would lift the target range to 4.00%-4.25% from 3.75%-4.00%, following a hike in September. CME FedWatch shows about a 95% chance of 25 basis points and about 5% for a half-point move; all 93 economists polled by Reuters expect the quarter-point hike, and 52 of them expect at least one more increase after December.",
-     "why": "With the hike itself almost fully priced, the market reaction will likely hinge on the dot plot's path for 2027 and Warsh's tone. A signal of several more hikes would tend to push short-term yields and the dollar higher and weigh on growth stocks; a signal that the Fed may pause would tend to do the opposite. The decision comes one day before November CPI, and after a November jobs report that showed payrolls falling by 6,000.",
-     "watch": "Number of dissents and whether any favor a half-point move; the median 2027 dot; whether Warsh offers any forward guidance."
+     "head": "Fed hikes again and signals two more increases next year",
+     "what": "The Federal Reserve raised its target range by a quarter point to 4.00%-4.25% on Wednesday, its second increase this cycle, in a unanimous 12-0 vote. Officials' median projection puts the rate at 4.6% at the end of 2027, up from 4.1% in September, which implies roughly two more quarter-point hikes. Projections show PCE inflation at 3.7% this year falling to 2.4% next year, unemployment at 4.1% rising to 4.2%, and growth of 2.9% this year and 2.5% in 2027. Chair Kevin Warsh said inflation has remained too high, declined to give forward guidance, and said Fed communications will change in 2027.",
+     "why": "The projections were more hawkish than some investors expected: the S&P 500 and Nasdaq fell about 1.4% to 1.5% after the 2 p.m. statement before recovering to finish flat. Overnight, the hawkish path is weighing on rate-sensitive growth stocks, keeping short-term yields near 4.8% and supporting the dollar.",
+     "watch": "Whether today's inflation data confirms or challenges the Fed's case for more hikes."
     },
     {
      "type": "point",
-     "head": "Nvidia faces filing deadline amid governance questions",
-     "what": "Nvidia has until today to file its delayed quarterly 10-Q. The company said it found material weaknesses in internal controls tied to senior executives' undisclosed relationships with customers, and it withdrew earlier internal-control sign-offs, including auditor PwC's opinion; it has said past financial results will not need to be restated. Separately, federal prosecutors in Manhattan unsealed a superseding indictment Tuesday charging a Chinese executive, Shuwei Shao, with helping Singapore-based Megaspeed divert more than $2.5 billion of Nvidia-equipped servers to China. Nvidia shares have fallen for several straight sessions and are lower again before the bell.",
-     "why": "Nvidia is the largest weight in the Nasdaq 100 and S&P 500, so its move drives index futures and AI-linked chip stocks worldwide. A timely, clean filing could ease pressure on semiconductors; a missed deadline could complicate the company's access to capital markets and prolong the selloff.",
-     "watch": "Whether the 10-Q is filed today and what it says about related-party dealings and the Taiwan shipment review."
+     "head": "November CPI at 8:30 a.m. ET is today's main event",
+     "what": "Economists expect the consumer price index to dip 0.1% in November after a 0.4% rise in October, leaving the annual rate at 3.7%. Core prices, which exclude food and energy, are expected to rise 0.2% on the month, down from 0.3%; the core annual rate is expected to climb to 2.9% from 2.6% because a soft reading a year ago drops out of the comparison.",
+     "why": "With the Fed now projecting more hikes, a hotter-than-expected core number would likely push Treasury yields and the dollar higher and add pressure on technology stocks. A softer reading could ease some of the pressure on bonds and growth stocks. Recent CPI releases in October and November ran hotter than forecast and triggered sharp selloffs.",
+     "watch": "The core monthly figure and shelter costs; weekly jobless claims come out at the same time (192,000 expected)."
     },
     {
      "type": "point",
-     "head": "White House presses Fed governors directly for lower rates",
-     "what": "President Trump's aide Natalie Harp emailed members of the Fed's Board of Governors over the weekend relaying the president's call for lower interest rates, according to CNBC, the New York Times and the Associated Press. The message resembled a Truth Social post comparing US rates with other countries'. The Fed declined to comment, and the White House did not respond directly to the AP.",
-     "why": "The episode adds attention to Fed independence just as the central bank is expected to raise rates. Investors will watch whether it shows up in Warsh's remarks or in any change in long-term Treasury yields and the dollar, which tend to react to perceived political pressure on policy."
+     "head": "AI data-center financing worries return after Nscale pause",
+     "what": "UK-based Nscale, which is backed by Nvidia, said late Wednesday it is temporarily pausing work on its West Virginia campus being built for Anthropic under a contract valued at about $45 billion. The company said it expects financing to close in the first quarter of 2027 and will resume construction then; Bloomberg described the move as part of a cash squeeze, and the Financial Times reported the contract allows Anthropic to walk away if financing or delivery deadlines are missed. Nscale had already pushed its planned IPO into next year.",
+     "why": "The pause revives concerns about how AI infrastructure is being financed and is a key reason Nasdaq futures are underperforming. It weighs on data-center suppliers, chipmakers and power and cooling names; in Europe, Aker fell about 5% at the open on the news.",
+     "watch": "Any comment from Nvidia on its reported credit guarantee for Nscale's bridge financing."
     },
     {
      "type": "point",
-     "head": "Broadcom and Adobe report after the close",
-     "what": "Broadcom has guided to about $34.8 billion in fiscal fourth-quarter revenue, including about $21.7 billion of AI chip revenue; analysts' consensus is near $34.9 billion in revenue and about $3.83 in adjusted earnings per share, according to previews. Options imply roughly a 10% move in the stock. Adobe guided to $6.30 to $6.35 in adjusted EPS on $6.80 billion to $6.85 billion of revenue and is expected to give fiscal 2027 targets.",
-     "why": "Broadcom is one of the largest AI hardware names, so its outlook will feed into chip and data-center stocks Thursday, especially with Nvidia under pressure. Adobe is a test of whether AI is helping or hurting established software companies.",
-     "watch": "Broadcom's AI revenue outlook for fiscal 2027 and any comment on Google custom-chip orders; Adobe's annual recurring revenue growth."
+     "head": "Broadcom beats and raises; Adobe's outlook disappoints",
+     "what": "Broadcom's fiscal fourth-quarter revenue rose 97% to $35.4 billion, with AI chip sales up 245% to $22.3 billion, above its own $21.7 billion guidance. It forecast first-quarter revenue of $38.7 billion, roughly double a year ago and above the $37.2 billion analysts expected, raised its fiscal 2027 AI revenue outlook to $125 billion from $115 billion, and authorized a $20 billion buyback. Adobe beat fourth-quarter estimates with revenue of $6.87 billion, but its fiscal 2027 revenue forecast of $27.9 billion to $28.1 billion fell short of the roughly $29 billion analysts expected; Bernstein downgraded the stock.",
+     "why": "Broadcom is up about 1.5% to 2.7% before the bell, a sign that AI hardware demand remains strong even as financing worries grow. Adobe is down about 5% to 6%, near its 52-week low, adding to concerns that AI tools are eating into demand for established software; the stock has lost more than 40% this year."
     },
     {
      "type": "point",
-     "head": "Trade deficit hits 19-month high on AI hardware imports",
-     "what": "The US goods and services trade deficit widened 15% in October to $120.3 billion, the largest since March 2025, the Commerce Department said Tuesday. Imports rose 5.8% to $451.6 billion while exports rose 2.8% to $331.4 billion. Computers, semiconductors, telecom gear and related parts accounted for $11.8 billion of the increase as companies build AI data centers.",
-     "why": "A wider deficit subtracts from GDP, and Reuters noted trade could weigh on fourth-quarter growth. It also underlines how heavily the AI buildout depends on imports from Taiwan and Vietnam."
+     "head": "Nvidia files delayed 10-Q, discloses federal investigations",
+     "what": "Nvidia filed its quarterly report by Wednesday's extended deadline. The filing says the SEC, Justice Department and Commerce Department, along with several states, are investigating matters including ties to customers, export-control compliance and CEO Jensen Huang's relationships and conduct. It disclosed a grand jury subpoena about Singapore-based Megaspeed received in December 2025, said possible export-control fines could be material, and said it cannot estimate potential losses. A separate filing cut Huang's base salary to $1.",
+     "why": "Removing the filing deadline eased one near-term risk, and Nvidia shares are about 1% higher before the bell. But the probes, combined with Congress folding three AI chip export-control bills into the annual defense bill, keep regulatory risk elevated for Nvidia and chip-equipment makers such as ASML.",
+     "watch": "Progress on the defense bill's chip provisions and any further disclosures from the board's independent investigation."
     },
     {
      "type": "point",
-     "head": "Shutdown deadline Friday; House votes today on stopgap",
-     "what": "Government funding runs out at midnight Friday, December 11. The House plans to vote today on a short-term bill extending most funding through March 19; the Senate has not scheduled a vote on it and has postponed one of its own funding votes this week.",
-     "why": "A shutdown would delay federal economic data releases and could weigh on consumer and business sentiment. Markets have so far treated it as a secondary risk next to the Fed.",
-     "watch": "The House vote outcome today and whether Senate leaders schedule a vote before Friday."
+     "head": "Shutdown deadline is Friday at midnight",
+     "what": "The House passed a stopgap bill 344-74 on Wednesday that would fund most of the government through March 19. The Senate postponed a procedural vote on a broader package, with disputes including Democrats' demands for restrictions on Iran war funding, and both chambers must pass identical text before funding lapses at the end of Friday.",
+     "why": "A shutdown would delay federal economic data and could weigh on sentiment, but markets have so far treated it as a secondary risk next to the Fed and inflation.",
+     "watch": "Whether Senate leaders schedule a vote on the House stopgap today or Friday."
     }
    ]
   },
@@ -66,11 +67,11 @@
     },
     {
      "type": "p",
-     "text": "Asian stocks fell ahead of the Fed, with chip stocks hit hardest by the Nvidia filing concerns. Japan's Nikkei 225 closed down about 1.1% at 59,355, as Tokyo Electron slumped 8% and memory maker Kioxia fell about 5.7%. Hong Kong's Hang Seng closed down about 0.5% at 22,443, and Shanghai stocks also slipped. In Seoul, Samsung shares fell about 2% after it agreed to buy US data-center cooling maker Modexus Solutions for about $14.5 billion in cash, a 31% premium to Tuesday's close. Citi cut its target for Korea's Kospi index to 7,500 from 10,000, citing uncertainty over 2027 earnings."
+     "text": "Asian markets mostly rose, as investors took the Fed's hike in stride and chip stocks rebounded after Broadcom's results and Nvidia's filing. South Korea's Kospi was the standout, jumping as much as 3.5% in early trade on a semiconductor recovery before paring gains. Japan's Nikkei 225 gained about 0.8% to roughly 59,814 after briefly touching 60,000 for the first time. Hong Kong's Hang Seng was about flat near 22,450, and Shanghai rose about 0.5%."
     },
     {
      "type": "p",
-     "text": "China's November consumer prices rose 0.6% from a year earlier, a touch slower than October, while producer prices rose 5.3%, easing from October but slightly above the 5.2% forecast. New Zealand's central bank raised its cash rate by a quarter point to 3% and said more increases are likely, lifting the New Zealand dollar."
+     "text": "TSMC reported November revenue of about NT$562 billion, up 63.5% from a year earlier and down 4.3% from October, keeping monthly sales above NT$500 billion since August as AI chip demand holds up."
     },
     {
      "type": "sub",
@@ -78,7 +79,7 @@
     },
     {
      "type": "p",
-     "text": "European shares edged up in early trading after three straight losing sessions. The Stoxx 600 was up about 0.4% near 656 shortly after the open, Germany's DAX gained about 0.5% and London's FTSE 100 about 0.3%, helped by defense and bank stocks. Technology was the weakest sector, down about 0.5%, tracking the Asian chip selloff, while travel company TUI jumped after full-year results."
+     "text": "European shares opened lower after the Fed. The Stoxx 600 was down about 0.3% near 654 in early trading, with technology the weakest sector, down about 1.1%. ASML was a key drag after warning about a US bill that could further restrict its chip-equipment sales to China. Banks and health care also slipped. Germany's DAX was down roughly 0.2% to 0.4% in early trade. London's FTSE 100 closed at a record of about 10,978 on Wednesday."
     },
     {
      "type": "sub",
@@ -86,7 +87,7 @@
     },
     {
      "type": "p",
-     "text": "The dollar index is near 104.7, close to the 21-month high of 105.31 it hit last Friday, as markets price in the Fed hike; it is up about 6.6% this year. The yen weakened to around 161 per dollar, close to last week's low of 161.48 and its weakest level since Japan's July intervention, which Bloomberg says raises the risk of another intervention. The euro is roughly flat near $1.086 and the pound near $1.30. China's yuan is around 6.675 per dollar, slightly weaker this month but up about 4.8% for the year."
+     "text": "The dollar index is little changed near 104.7 to 104.8, close to its 21-month high, after swinging sharply around the Fed decision. The yen is near 161 per dollar after briefly weakening to almost 161.70 following the hike, its weakest since Japan's July intervention; traders see this area as a risk zone for another intervention, and economists expect the Bank of Japan to raise rates at its December 17-18 meeting. The euro is around $1.086 to $1.088 and the pound near $1.30, both slightly lower. China's yuan is steady near 6.67 per dollar."
     }
    ]
   },
@@ -96,11 +97,11 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Index futures point to a lower open. As of early European trading, S&P 500 futures were down about 0.5%, Nasdaq 100 futures down about 0.9% to 1%, and Dow futures down about 0.4%. The weakness is concentrated in technology and chips, the same group that led Tuesday's rebound, as Nvidia's filing deadline and the Asian chip selloff weigh on sentiment."
+     "text": "Index futures point to a lower open ahead of the 8:30 a.m. CPI report. As of early morning, S&P 500 futures were down roughly 0.6% to 0.8%, Nasdaq 100 futures down roughly 0.9% to 1.2%, and Dow futures down about 0.8%, according to CNBC and other market reports. The selling reflects the Fed's higher projected rate path and renewed worry about AI financing after the Nscale pause, partly offset by Broadcom's strong outlook."
     },
     {
      "type": "p",
-     "text": "On Tuesday the S&P 500 rose 0.5% to 7,257, the Dow gained 318 points (0.6%) to 50,739 and the Nasdaq Composite rose 0.8%, snapping a losing streak with help from a roughly 4% gain in Microsoft. Small caps lagged, with the Russell 2000 down 0.3%. The VIX volatility index eased to about 21.8, still above its long-run average, reflecting caution ahead of the Fed. The S&P 500 is down about 1.2% so far in December but up about 6% for the year."
+     "text": "Wednesday was a round trip. Stocks dropped after the Fed's 2 p.m. statement, with the Dow down as much as 0.9%, then recovered to close almost unchanged: the S&P 500 rose 0.01% to 7,258.07, the Nasdaq Composite gained 0.2% to 24,063.38, and the Dow slipped 3.63 points to 50,735.17. Small caps outperformed, with the Russell 2000 up about 0.7%. The VIX volatility index is near 20.7, above its long-run average, showing that investors are still paying up for protection."
     }
    ]
   },
@@ -109,11 +110,11 @@
    "blocks": [
     {
      "type": "p",
-     "text": "Treasury yields are slightly lower this morning. The 10-year yield is near 4.99%, down about 2 basis points and back just under 5% after closing near 5.03% Tuesday. The 2-year is near 4.79%, down about 3 basis points, and the 30-year near 5.35%. That leaves the 2-year/10-year curve positively sloped by about 20 basis points, and the 2-year/30-year gap at about 56 basis points. Yields are near their highest levels in many years, which keeps borrowing costs for mortgages and companies elevated."
+     "text": "Treasury yields are little changed after the Fed decision as traders wait for inflation data, according to CNBC. The 2-year yield is near 4.78%, the 10-year near 4.94% and the 30-year near 5.32%. That leaves the 2-year/10-year curve positively sloped by about 16 basis points and the 2-year/30-year gap at about 54 basis points. The 10-year has stayed just under 5%, near its highest levels in many years, which keeps mortgage rates and corporate borrowing costs elevated; Wednesday's data showed November existing home sales fell 6.2% to a 3.49 million annual pace, the lowest since July 2010, which the National Association of Realtors attributed to higher mortgage rates."
     },
     {
      "type": "p",
-     "text": "The quarter-point hike is close to fully priced, per CME FedWatch, so attention is on the Fed's updated projections. Deutsche Bank economists expect the dot plot to signal more tightening ahead, while Goldman Sachs' Jan Hatzius sees the Fed more likely to wait until March 2027 for its next move. Some analysts expect dissents from officials favoring a half-point increase. Warsh has historically been reluctant to give forward guidance, so his press conference may leave the path open. Thursday's November CPI and a 30-year bond auction are the next tests for the bond market."
+     "text": "The Fed's new projections show at least another half point of tightening in 2027, though Warsh did not commit to any timing and repeated that he prefers not to give forward guidance. He also said he did not receive the email a White House aide sent to Fed governors urging lower rates. Today's CPI and a 30-year bond auction at 1 p.m. ET are the next tests for the bond market; a weak auction could push long-term yields back above 5%."
     },
     {
      "type": "sub",
@@ -122,8 +123,8 @@
     {
      "type": "list",
      "items": [
-      "None scheduled besides Chair Warsh's 2:30 p.m. ET press conference.",
-      "Officials return to public remarks Friday: Barkin and Goolsbee (9:40 a.m. ET), Waller (2 p.m.) and Cook (2:15 p.m.)."
+      "None scheduled; officials return to public remarks Friday.",
+      "Friday: Barkin and Goolsbee (9:40 a.m. ET), Governor Waller (2 p.m.) and Governor Cook (2:15 p.m.)."
      ]
     }
    ]
@@ -133,11 +134,15 @@
    "blocks": [
     {
      "type": "sub",
-     "text": "Tuesday's leaders and laggards"
+     "text": "Wednesday's leaders and laggards"
     },
     {
      "type": "p",
-     "text": "Communication services (up about 1.7%) and technology (up about 1.5%) led the S&P 500 on Tuesday as software and big tech rebounded, with Microsoft up about 4%. Energy and financials posted small gains. Materials (down about 1.2%) and utilities (down about 1.0%) were the weakest sectors, followed by consumer staples (down about 0.5%), as investors rotated back toward growth stocks and higher yields weighed on rate-sensitive, dividend-paying groups. Tesla extended its decline after Monday's roughly 10% drop when merger talks with SpaceX ended."
+     "text": "Materials (up about 1.3%), industrials (up about 1.1%) and technology (up about 0.8%) led the S&P 500 on Wednesday. Technology was lifted by chipmakers: the semiconductor index rose about 3.3% and Micron jumped about 11% after a CHIPS Act-related restriction on its share buybacks expired, freeing it to use a buyback authorization of more than $35 billion. Real estate and energy posted small gains, and utilities were flat."
+    },
+    {
+     "type": "p",
+     "text": "Health care (down about 0.7%) and consumer staples (down about 0.6%) were the weakest sectors, followed by consumer discretionary, communication services and financials, each down about 0.3% to 0.4%. Defensive groups lagged as investors rotated toward cyclical and chip stocks."
     },
     {
      "type": "sub",
@@ -146,12 +151,12 @@
     {
      "type": "list",
      "items": [
-      "Nvidia: lower ahead of today's 10-Q deadline, extending a multi-day slide tied to internal-control and governance concerns.",
-      "Lululemon: sharply lower after trimming its full-year forecast, citing softer sales over the Thanksgiving-to-Cyber-Monday period, and saying it will exit footwear.",
-      "Chewy: fiscal third-quarter net sales rose 8.3% to $3.38 billion and earnings were $0.19 a share, up from $0.14; adjusted EBITDA rose 27% to $229.8 million, above the top of its guidance.",
-      "Campbell's: first-quarter net sales fell 1.3% to $2.6 billion and adjusted EPS fell about 42% to $0.45, above analysts' estimate of about $0.42; the company reaffirmed its full-year outlook.",
-      "Marvell: in focus after its CEO defended the planned Lumentum acquisition following a selloff in the shares.",
-      "Chip equipment and memory names: likely pressured after Tokyo Electron's 8% drop in Japan."
+      "Adobe: down about 5% to 6% after its fiscal 2027 revenue forecast fell about $1 billion short of estimates and Bernstein downgraded the stock.",
+      "Broadcom: up about 1.5% to 2.7% after AI chip revenue rose 245% and it guided first-quarter revenue to $38.7 billion, well above estimates.",
+      "Nvidia: up about 1% after filing its delayed 10-Q, though the filing detailed multiple federal investigations.",
+      "Ciena: reported fiscal fourth-quarter revenue of $1.80 billion, up 33%, and adjusted EPS of $1.89; it raised its fiscal 2027 revenue outlook to about $8.6 billion and added a $5 billion buyback, though an inventory charge cut gross margin.",
+      "Micron: in focus after Wednesday's roughly 11% gain; it reports quarterly results December 17.",
+      "AI infrastructure names (data-center builders, power and cooling suppliers): watch for pressure after Nscale paused its Anthropic project."
      ]
     }
    ]
@@ -165,7 +170,7 @@
     },
     {
      "type": "p",
-     "text": "Brent crude is near $90.90 a barrel and WTI near $82.40, roughly flat to slightly higher. Prices touched their lowest in nearly two weeks on Tuesday on expectations of ample supply and Saudi Aramco's cut to its prices for Asian buyers, then recovered on renewed risk in the Gulf: tanker attacks around the Strait of Hormuz and a Houthi strike on Riyadh's Kingdom Tower overnight that injured 13 people. The Energy Department's weekly inventory report is due at 10:30 a.m. ET, with a crude build of about 1.5 million barrels expected."
+     "text": "Brent crude is near $90 a barrel and WTI near $82, roughly flat. Rising US inventories and a stronger dollar after the Fed hike are holding prices back, while shipping risks in the Persian Gulf and fresh US sanctions are providing support. Brent's premium over WTI, about $8, is wider than usual."
     },
     {
      "type": "sub",
@@ -173,7 +178,7 @@
     },
     {
      "type": "p",
-     "text": "Spot gold is trading near $3,760 to $3,775 an ounce, little changed after two small daily losses, with futures near $3,800. A strong dollar and high real yields are limiting gains, while traders wait for the Fed's rate guidance."
+     "text": "Spot gold is near $3,765 an ounce, down about 1.6% from Wednesday's close, according to price trackers cited by USA Today and Trading Economics, as the Fed's higher rate path and a firm dollar reduce the appeal of a metal that pays no interest. CNBC reports gold is on track for its worst year since 2013, though some strategists say the selloff may be nearing a bottom."
     },
     {
      "type": "sub",
@@ -181,7 +186,7 @@
     },
     {
      "type": "p",
-     "text": "Bitcoin is near $47,500 and Ether near $1,420, both down slightly over the past day and near multi-year lows after a steep slide in recent weeks. Higher rates and weak risk appetite have weighed on crypto, and sentiment gauges show it in oversold territory."
+     "text": "Bitcoin is near $48,000, with readings this morning ranging from about $47,800 to $48,900, and Ether is near $1,480. Both remain near multi-year lows after a steep slide, and sentiment gauges show extreme fear. Higher interest rates and weaker appetite for risk, including the AI-related selloff, continue to weigh on crypto."
     }
    ]
   },
@@ -192,12 +197,11 @@
     {
      "type": "list",
      "items": [
-      "2:00 p.m. ET, Fed decision, statement and projections: a 25 basis-point hike to 4.00%-4.25% is expected. This is the main event.",
-      "2:30 p.m. ET, Warsh press conference: watch for guidance on 2027 hikes.",
-      "9:45 a.m. ET, Bank of Canada rate decision.",
-      "10:00 a.m. ET, existing home sales and wholesale inventories (wholesale expected up 0.8%): lower-impact housing and inventory reads.",
-      "10:30 a.m. ET, EIA crude inventories: a build of about 1.5 million barrels expected.",
-      "All day: Nvidia's 10-Q deadline and the House stopgap funding vote."
+      "8:30 a.m. ET, November CPI: headline -0.1% m/m and 3.7% y/y expected; core +0.2% m/m and 2.9% y/y. This is the day's main event.",
+      "8:30 a.m. ET, weekly jobless claims: about 192,000 expected after 181,000.",
+      "1:00 p.m. ET, 30-year Treasury bond auction: a test of demand for long-term debt with yields above 5%.",
+      "2:00 p.m. ET, federal budget statement for November.",
+      "All day: Senate action on the stopgap funding bill ahead of Friday's midnight deadline."
      ]
     }
    ]
@@ -214,29 +218,29 @@
      ],
      "rows": [
       [
-       "Broadcom (AVGO)",
+       "Costco (COST)",
        "After close",
-       "AI chip revenue vs. ~$21.7B guide; fiscal 2027 AI outlook; custom-chip customers"
+       "EPS ~$4.91-$4.94 on ~$74.8B revenue; sales already reported up 12.7% to $74.36B, so focus is membership fees, margins and tariff refunds; options imply ~4% move"
       ],
       [
-       "Adobe (ADBE)",
-       "After close",
-       "Revenue vs. $6.80B-$6.85B guide; recurring revenue growth; fiscal 2027 targets"
-      ],
-      [
-       "Vail Resorts (MTN)",
-       "After close",
-       "Season pass sales and early ski-season visits"
-      ],
-      [
-       "Chewy (CHWY)",
+       "Ciena (CIEN)",
        "Reported before open",
-       "Beat own guidance; sales +8.3% to $3.38B; watch outlook and Autoship trends"
+       "Revenue +33% to $1.80B; adj. EPS $1.89; FY27 revenue outlook raised to ~$8.6B; inventory charge hit margin"
       ],
       [
-       "Campbell's (CPB)",
-       "Reported before open",
-       "Adj. EPS $0.45 above estimates; sales down 1.3%; full-year guidance reaffirmed"
+       "Birkenstock (BIRK)",
+       "Before open",
+       "Holiday demand and tariff effects on margins"
+      ],
+      [
+       "RH (RH)",
+       "After close",
+       "Housing-market weakness and its effect on high-end furniture demand"
+      ],
+      [
+       "Planet Labs (PL)",
+       "After close",
+       "Government and defense satellite-data contracts"
       ]
      ]
     }
@@ -248,10 +252,10 @@
    "blocks": [
     {
      "type": "p",
-     "text": "After today's Fed decision, the focus shifts to inflation. November CPI arrives Thursday at 8:30 a.m. ET, with economists expecting headline prices to dip about 0.1% for the month, keeping the annual rate near 3.7%, and core prices to rise about 0.2%, lifting the core annual rate to about 2.9% from 2.6% because of a low base a year ago. Thursday also brings weekly jobless claims, a 30-year Treasury auction and Costco earnings after the close, where analysts expect about $4.94 a share on $74.7 billion in revenue. Friday features four Fed speakers, including Governor Waller, and the government funding deadline at midnight. November producer prices follow next Tuesday."
+     "text": "After today's CPI, the focus turns to Washington and Fed speakers. Government funding runs out at midnight Friday, and the Senate still has to act on the House-passed stopgap. Friday also brings the first remarks from Fed officials since the hike, including Governors Waller and Cook, which could clarify how many officials favor moving early in 2027. Next week, November producer prices arrive Tuesday, Micron reports December 17, and the Bank of Japan meets December 17-18, where economists expect a quarter-point hike that could affect the yen and global bond yields."
     }
    ]
   }
  ],
- "bottom_line": "The tone is cautious: stock futures are lower, led by chips, while bonds and currencies are steady as markets wait for a widely expected Fed hike. The Fed's projections, Warsh's remarks and Nvidia's filing are likely to set direction for the rest of the day."
+ "bottom_line": "The tone is cautious: futures are lower as investors absorb the Fed's signal of more hikes and fresh doubts about AI financing, while bonds and currencies are steady. The November CPI report is likely to set the direction for stocks and yields for the rest of the day."
 }
