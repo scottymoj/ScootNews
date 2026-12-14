@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-13",
-  "written_at": "2026-12-13T12:41:55Z",
-  "title": "Central banks, Oracle and Micron headline the week before Christmas",
-  "dek": "Sunday edition: US markets are closed, and futures reopen at 6 p.m. ET. The S&P 500 starts the week roughly 10% below its record after a 3% weekly loss, with three central bank decisions, retail sales, Oracle and Micron, and a Trump-Xi meeting on the calendar.",
+  "date": "2026-12-14",
+  "written_at": "2026-12-14T12:43:02Z",
+  "title": "Futures edge up as Oracle, G20 and Iran set Monday's tone",
+  "dek": "US stock futures are modestly higher after back-to-back weekly losses, with Asian tech stocks rebounding and oil recovering part of Friday's slide. Oracle reports after the close, the G20 opens in Miami, and three central bank decisions loom later in the week.",
   "quick": [
-    "Markets are closed today. Friday: S&P 500 +0.3% to 7,066.17, Nasdaq +1.1%, Dow -0.3%; S&P 500 and Dow both lost more than 3% on the week.",
-    "President Trump signed the stopgap funding bill Friday, so government funding now runs through mid-March.",
-    "G20 in Miami: Trump is expected to sign a Vietnam trade deal Monday and host China's Xi on Tuesday. The White House expects no major announcements from the Xi meeting.",
-    "The US blockade of Iran remains in force, according to the US military. Iran says it would reopen Hormuz within two days if its demands are met. Oil starts the week near August lows.",
-    "Data this week: producer prices Tuesday, retail sales Wednesday, housing starts and the Philadelphia Fed survey Thursday. Oracle reports Monday and Micron Thursday.",
-    "The ECB and Bank of England decide Thursday and the Bank of Japan Friday. Markets price high odds of a hike at all three."
+    "Futures are up modestly: early reports put S&P 500 futures up about 0.2% and Dow futures up about 150 points, with Nasdaq 100 futures near flat.",
+    "Oracle reports after the close; analysts expect about $1.89 a share on roughly $21.3 billion in revenue, with funding of its AI buildout the main question.",
+    "Oil is bouncing about 1.5% (Brent near $86) after Iran claimed tankers hit mines near Hormuz, which the US disputes, and President Trump said the US could go on the offensive.",
+    "Asia rallied on tech: Japan's Nikkei rose about 1.9% and South Korea's Kospi about 1.3%; Japan's Tankan survey hit its best reading since 1991.",
+    "Anthropic shares are down about 3% before the open ahead of Tuesday's expiry of a lockup covering about 303 million shares.",
+    "No major US data today. The G20 opens in Miami with a US-Vietnam trade signing, and the White House holds its hearing on Fed Governor Lisa Cook."
   ],
   "sections": [
     {
@@ -17,49 +17,50 @@
       "blocks": [
         {
           "type": "point",
-          "head": "A bruised market enters a heavy final full week",
-          "what": "The S&P 500 closed Friday at 7,066.17, down more than 3% for the week and roughly 10% below its October record, the threshold for a correction. Friday's 0.3% gain came from chipmakers and airlines. The Dow slipped 0.3% to 48,993.88 and the Nasdaq rose 1.1%. The VIX fell about 11% Friday to 23.25. That is lower than Thursday but still above its long-run average.",
-          "why": "The selloff came from two sources: a Fed that raised rates last week and signaled more, and doubts about how the AI data-center buildout will be financed. This week's data and earnings will test both. The Wall Street Journal reports that value stocks are beating high-growth stocks by the widest margin since 2000 as investors move into older industries.",
-          "watch": "S&P 500 futures reopen Sunday at 6 p.m. ET. Friday's close was about 7,083 for the futures contract. Watch whether Monday holds above Thursday's lows."
+          "head": "Oracle results tonight test the AI spending trade",
+          "what": "Oracle reports fiscal second-quarter results after Monday's close. Analysts surveyed by MarketBeat and Alphastreet expect adjusted earnings of about $1.89 a share on roughly $21.3 billion in revenue; the company had guided to $1.85 to $1.93 a share and revenue growth of 30% to 34%. Reuters notes the stock has lost about 60% since June, and it was up roughly 2% to 3% before the open, according to market reports.",
+          "why": "Oracle has become the market's main test of whether heavy borrowing to build AI data centers will pay off. A strong backlog and clear funding plan could lift chipmakers and data-center builders; a disappointment on cash flow or spending would likely weigh on the Nasdaq and tech, the S&P 500's largest sector.",
+          "watch": "Capital spending plans, the size of the contract backlog and how quickly it turns into revenue, and any new borrowing."
         },
         {
           "type": "point",
-          "head": "Inflation and retail data will test the Fed's hiking path",
-          "what": "The Fed raised its target range to 4.00%-4.25% last week. Since then, Chicago Fed President Austan Goolsbee has said inflation is getting worse by several measures, and Governor Christopher Waller has continued to argue for more increases. November producer prices are due Tuesday, and November retail sales and industrial production come Wednesday. Published previews disagree on the consensus for retail sales, with forecasts ranging from flat to a modest gain.",
-          "why": "A hot producer-price reading would support bets on a January hike and push up short-term Treasury yields and the dollar. That would weigh on growth stocks, small caps and homebuilders. A weak retail number would add to worries about growth, since consumers face higher borrowing costs and energy prices that are still elevated from the Iran war.",
-          "watch": "The 2-year Treasury yield is the cleanest read on Fed expectations. It closed Friday near 4.76%."
+          "head": "Iran tensions lift oil off four-month lows",
+          "what": "Iran's Revolutionary Guards said several tankers struck mines and caught fire in or near the Strait of Hormuz since Sunday, despite US naval escorts; US Central Command disputes the claims, according to CNBC and other outlets. President Trump said Sunday in Florida that the US could go on the offensive against Iran and that he would likely veto a defense bill that restricts military action there, CNBC and IBTimes reported. Brent was trading near $86 a barrel and US crude near $78, both up about 1.5% from Friday's settlements.",
+          "why": "Oil had fallen about 25% from late October on hopes of de-escalation, which helped airlines and eased inflation worries. A renewed risk premium would support energy stocks, which fell nearly 5% Friday, and pressure airlines and transport.",
+          "watch": "Any verified shipping incidents, the defense bill debate in Congress, and Washington's response to Tehran's demands."
         },
         {
           "type": "point",
-          "head": "Oracle and Micron test the AI trade",
-          "what": "Oracle reports fiscal second-quarter results after the close Monday, and Micron reports after the close Thursday. Previews from several outlets say Oracle shares are far below their highs, hurt by concerns over the debt it is taking on to build data centers. Micron has guided to about $61.5 billion in quarterly revenue. Citi cut its Micron price target to $1,000 from $1,300 but kept a positive view, according to market previews.",
-          "why": "Tech is the largest part of the S&P 500. Last week chipmakers rebounded but borrowing-dependent data-center builders such as CoreWeave did not, showing investors separating cash-rich companies from heavy borrowers. Oracle's spending and financing plans and Micron's memory pricing will show which side of that split holds up.",
-          "watch": "Oracle's capital spending outlook and contract backlog; Micron's margins and next-quarter guidance."
+          "head": "A hawkish Fed and a week of inflation and spending data",
+          "what": "The Fed raised its target range to 4.00%-4.25% last week and its projections point to about two more increases in 2027. Fed funds futures imply roughly an 80% chance of another hike in January, based on CME FedWatch readings cited by several outlets late last week and this morning. St. Louis Fed President Alberto Musalem, who said in November that up to four more hikes might be needed, is scheduled to speak this morning. November producer prices are due Tuesday and retail sales Wednesday.",
+          "why": "Expectations of further hikes have kept Treasury yields near multi-month highs, the dollar firm and pressure on rate-sensitive small caps. Hotter data would likely lift short-term yields and the dollar; softer data could ease that.",
+          "watch": "Musalem's remarks today; consensus for Tuesday's producer price index is a 0.2% fall overall and a 0.2% rise excluding food and energy."
         },
         {
           "type": "point",
-          "head": "Trump meets Xi at the G20 with the trade truce expiring in January",
-          "what": "The G20 summit is at Trump National Doral near Miami. The White House says President Trump will sign a trade agreement with Vietnam on Monday and host Chinese President Xi Jinping for dinner Tuesday, according to CNBC and The Hill. The White House said no major announcements are expected from the Xi meeting. The current US-China trade truce expires January 10, and Trump has said both sides would like to extend it. Separately, Canada and India reached a broad trade deal, the New York Times reported.",
-          "why": "Signs that the truce will be extended would help companies that depend on China, including chipmakers, retailers, industrials and farm exporters, and would support the yuan. A breakdown would raise tariff risk heading into 2027. The Vietnam deal matters for apparel, footwear and electronics companies that make goods there, a group that includes Nike, which reports this week."
+          "head": "G20 opens in Miami with a Vietnam trade deal and Xi dinner ahead",
+          "what": "The two-day G20 summit begins Monday at the Trump National Doral resort. The White House said President Trump and Vietnam's To Lam will sign a trade agreement today; US Trade Representative Jamieson Greer said Vietnam would cut tariffs on US industrial goods to zero and remove duties on nearly all farm goods. Trump hosts Chinese President Xi Jinping on Tuesday. Officials have played down the odds of a breakthrough, but investors will watch for signals on extending the US-China truce that expires January 10.",
+          "why": "The final US tariff rate on Vietnamese goods matters for retailers, apparel and footwear companies and electronics makers that manufacture there. Signs of a China truce extension would help chipmakers and industrials.",
+          "watch": "The published terms of the Vietnam deal and any readout from the Xi meeting."
         },
         {
           "type": "point",
-          "head": "Iran blockade holds as oil sits near August lows",
-          "what": "US Central Command said late last week it is still enforcing the naval blockade of Iran and has redirected about 170 commercial vessels. Iran's foreign minister says Tehran would reopen the Strait of Hormuz within two days if Washington meets its demands, including lifting the blockade and sanctions. Washington has not publicly accepted. Brent crude settled Friday near $84.77 and US crude near $77, both down about 6% on the day after Israel's change of government and a House vote to limit US military action against Iran.",
-          "why": "Cheaper oil helps airlines, transport companies and consumers, and eases the energy part of inflation, which gives the Fed some room. The risk runs both ways. A deal that reopens Hormuz could push crude lower still, while any clash at sea could reverse Friday's drop quickly and lift energy stocks.",
-          "watch": "Weekend headlines on Hormuz will show up first when oil futures reopen Sunday evening."
+          "head": "Anthropic slips ahead of Tuesday's share unlock",
+          "what": "Anthropic shares were down about 3% to 3.5% in overnight and pre-market trading, according to Stock Analysis, Investing.com and other outlets. About 303 million shares become eligible for sale starting Tuesday as the first major post-IPO lockup ends. Reports also cite a new OpenAI model that OpenAI says beats Anthropic's on a coding test.",
+          "why": "A large wave of newly tradable shares can weigh on a stock in the short term, and Anthropic's trading is another gauge of appetite for AI companies.",
+          "watch": "Volume and price action Tuesday when the lockup ends; holders are not required to sell."
         },
         {
           "type": "point",
-          "head": "Washington: funding settled, Cook hearing Monday",
-          "what": "President Trump signed the stopgap spending bill Friday, keeping many agencies funded through mid-March, according to CNBC. On Monday the White House will hold its hearing on whether to remove Fed Governor Lisa Cook. Her lawyers say she will not attend and call the process unfair; the White House says the hearing will go ahead as scheduled, with a Justice Department presentation. The Supreme Court ruled in June that she could not be removed without notice and a chance to respond.",
-          "why": "Avoiding a shutdown keeps federal data such as retail sales and housing starts on schedule. The Cook case bears on how independent the Fed is from the White House. Any sign that removing a governor is becoming easier could push up long-term yields and weaken the dollar, as investors demand more compensation for policy risk."
+          "head": "Fed independence: White House hearing on Governor Cook",
+          "what": "The White House is going ahead with its hearing today on whether to remove Fed Governor Lisa Cook over unproven mortgage fraud allegations, even though Cook has declined to take part, Bloomberg Government and other outlets report. Her lawyer calls the process biased. The panel is led by Kevin Hassett, the president's top economic adviser.",
+          "why": "The case bears on Fed independence; a move to remove Cook could add to the premium investors demand to hold long-term Treasuries.",
+          "watch": "Whether the panel recommends removal and whether Cook's lawyers seek court relief."
         }
       ]
     },
     {
       "title": "Overnight & Global",
-      "kicker": "Friday's close; Asia opens Sunday evening ET",
       "blocks": [
         {
           "type": "sub",
@@ -67,7 +68,7 @@
         },
         {
           "type": "p",
-          "text": "Asian markets last traded Friday, when they absorbed Wall Street's Thursday selloff. Japan's Nikkei 225 fell 3.8% to 57,564.61, and chip-heavy South Korea and Taiwan dropped more than 5%. China held up better: the Shanghai Composite slipped 0.6% and Hong Kong's Hang Seng fell 0.9%. Monday's session should benefit from Friday's chip rebound in the US. This week brings China's November activity data and Japan's inflation figures ahead of Friday's Bank of Japan decision."
+          "text": "Asian markets bounced after last week's tech-driven selloff, following Friday's chip rebound on Wall Street. Japan's Nikkei 225 rose about 1.9% to around 58,684 and the broader Topix about 1%, CNBC reported. South Korea's Kospi gained about 1.3% and the tech-heavy Kosdaq about 3.7%. Hong Kong's Hang Seng was up only modestly, about 0.4% late in the session, and Shanghai was little changed. Japan's quarterly Tankan survey showed large manufacturers' sentiment rising to +27 from +24, beating the +26 forecast in a Reuters poll and reaching its highest level since 1991, according to the Japan Times. That supports the case for a Bank of Japan hike on Friday."
         },
         {
           "type": "sub",
@@ -75,7 +76,7 @@
         },
         {
           "type": "p",
-          "text": "European shares closed lower Friday but well off their lows. The Stoxx 600 fell 0.6%, Germany's DAX lost 1.1% and Britain's FTSE 100 dropped 0.8%. Thursday is the main event. A Reuters poll found most economists expect the ECB to raise its deposit rate a quarter point to 2.75%, and markets price about a 95% chance of that move. The Bank of England also decides Thursday after raising rates to 4% in November. Markets lean toward another quarter-point increase, but Bloomberg Economics calls it a difficult decision to predict. Separately, a deadly explosion at a Serbian explosives plant that has supplied Ukraine and a data breach at a payment processor used by Ryanair and Jet2 were also in the news Friday."
+          "text": "European shares opened slightly higher, with the Stoxx 600 up about 0.1% to 0.2%, according to early reports. Traders are focused on Thursday's European Central Bank and Bank of England decisions, where hikes are widely expected. BP agreed to sell its North Sea business in a deal worth up to $3.6 billion, ending about 60 years in the basin, the BBC and Newsquawk reported. Puma shares fell after the German sportswear maker said late last week its 2026 operating result will miss guidance because of an impairment of about 30 million euros tied to its US and Canada licensing partner."
         },
         {
           "type": "sub",
@@ -83,7 +84,7 @@
         },
         {
           "type": "p",
-          "text": "The dollar index ended Friday near 105.5, close to its highs of the year and supported by the Fed's hike. The euro sits near $1.078, close to a 20-month low; an ECB hike Thursday could give it some support if it is paired with signals of more to come. The pound is near $1.292 ahead of the Bank of England. The yen is weak at about 161.4 per dollar, a level where Japan has stepped in before. The Bank of Japan is widely expected to raise its rate to 1.5% on Friday, a move that typically supports the yen. China's yuan was steady near 6.68 per dollar ahead of the Trump-Xi meeting."
+          "text": "The dollar is holding near its highs for the year ahead of this week's central bank meetings, with the dollar index around 105.5. The euro is near $1.08, just above a 20-month low. The pound is around $1.29. The yen is weak near 161.5 per dollar, a level where Japanese officials have intervened before; a Bank of Japan hike Friday would typically support it. China's yuan is steady near 6.68 per dollar ahead of the Trump-Xi dinner."
         }
       ]
     },
@@ -93,11 +94,11 @@
       "blocks": [
         {
           "type": "p",
-          "text": "US stock and bond markets are closed for the weekend, so the table shows Friday's closing levels. Index futures ended Friday higher, with Nasdaq 100 futures up about 1.3% and S&P 500 futures up about 0.4%, while Dow futures slipped. Futures reopen at 6 p.m. ET Sunday, followed shortly by Asian markets. Friday's pattern favored tech, communication services and airlines and hurt energy, utilities, financials and staples. That split reflects falling oil and a rebound in chips."
+          "text": "Stock futures are pointing to a modestly higher open after the S&P 500 and Dow each lost more than 3% last week. Early reports put S&P 500 futures up about 0.2% and Dow futures up about 150 points, while Nasdaq 100 futures were close to flat; overnight, S&P futures had been up as much as 0.5%. The S&P 500 closed Friday at 7,066.17, roughly 10% below its October record, and the VIX volatility index, at 23.25, is lower than last week's peak but still elevated."
         },
         {
           "type": "p",
-          "text": "The S&P 500 is close to the 10% decline that marks a correction, and the Russell 2000 small-cap index fell again Friday, a sign that higher rates are weighing on smaller companies. Friday is also the year's final quarterly expiration of stock options and futures, known as triple witching, which can bring heavy volume and sharp moves into the close."
+          "text": "Two forces are pulling in different directions this morning. Lower Treasury yields since late last week and the Asian tech rebound are supportive, while oil's bounce and Iran headlines are a headwind for airlines and consumer stocks. Oracle's results after the bell will set the tone for tech heading into Micron on Thursday."
         }
       ]
     },
@@ -106,58 +107,57 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Treasury yields edged lower Friday. The 2-year closed near 4.76%, the 10-year near 4.90% and the 30-year near 5.28%, down 1 to 3 basis points on the day. The 10-year is only about 13 basis points above the 2-year, a fairly flat curve. That usually means traders expect short-term rates to stay high for a while, without strong conviction about long-run growth. MarketWatch noted the 10-year is below where it stood in September when the Fed began this round of hikes, and some analysts take that as a sign long-term yields may have peaked."
+          "text": "Treasury yields closed Friday with the 2-year near 4.77%, the 10-year near 4.90% and the 30-year near 5.28%. This morning, market reports put the 10-year around 4.89%, little changed. The gap between the 2-year and 10-year is only about 12 basis points, a fairly flat curve, which usually means traders expect short-term rates to stay high for a while."
         },
         {
           "type": "p",
-          "text": "The Fed's projections from last week point to about two more quarter-point increases in 2027. Goolsbee and Waller leaned hawkish Friday, and Reuters reported after Thursday's inflation data that traders had added to bets on a January hike. Some analysts take a different view. Commentary in MarketWatch and from Janus Henderson Investors argues that tighter credit for AI borrowers, slowing growth and cheaper oil could let the Fed slow down. This week's producer prices and retail sales will push expectations one way or the other. The next Fed meeting is in late January."
+          "text": "Fed officials have leaned hawkish since last week's hike. Chicago Fed President Austan Goolsbee and Governor Christopher Waller have both argued inflation pressure justifies more tightening. Fed funds futures, as tracked by CME FedWatch and cited by several outlets, imply roughly an 80% chance of a January hike, up from about 70% a week earlier. Some strategists quoted by MarketWatch argue tighter credit and slower growth could let the Fed slow down. The next Fed meeting is in late January."
         },
         {
           "type": "sub",
-          "text": "Fed calendar"
+          "text": "Fed speakers"
         },
         {
           "type": "list",
           "items": [
-            "No Fed speakers today (Sunday).",
-            "Monday: White House hearing on Governor Lisa Cook; she has said she will not attend.",
-            "Fed officials' speaking schedules for the rest of the week were not confirmed at writing; watch for reactions to PPI and retail sales."
+            "Today: St. Louis Fed President Alberto Musalem, scheduled around 8:30 a.m. ET.",
+            "Today: White House hearing on Governor Lisa Cook (not a policy event, but relevant to Fed independence).",
+            "Tuesday: Governor Michelle Bowman (two appearances) and New York Fed President John Williams.",
+            "Wednesday: Governor Bowman again."
           ]
         }
       ]
     },
     {
       "title": "Stocks & Sectors",
-      "kicker": "Friday's session",
       "blocks": [
         {
           "type": "sub",
-          "text": "Leaders"
+          "text": "Friday's leaders"
         },
         {
           "type": "p",
-          "text": "Communication services (+1.3%) and technology (+1.2%) led as chip stocks rebounded; Broadcom rose about 8.7% and the Philadelphia Semiconductor Index about 4.2%. Consumer discretionary (+0.8%) and industrials (+0.7%) followed, helped by airlines. United Airlines was the S&P 500's top gainer, up about 10.8% on cheaper jet fuel."
+          "text": "Communication services and technology led Friday's session, each up more than 1%, as chipmakers rebounded after a sharp selloff earlier in the week. Consumer discretionary and industrials also gained, helped by airlines, which benefit from lower fuel costs."
         },
         {
           "type": "sub",
-          "text": "Laggards"
+          "text": "Friday's laggards"
         },
         {
           "type": "p",
-          "text": "Energy (-4.8%) was by far the weakest sector as crude sank. Utilities fell 2.5%. Many utilities are priced on expected power demand from AI data centers, and the New York Times reports that PJM, the country's largest grid operator, is struggling to add new supply as data-center demand pushes prices higher. Financials (-0.7%) were weighed down by Principal Financial, which fell about 8.6% as a 401(k) access outage reached nine days."
+          "text": "Energy was by far the worst sector, down about 5%, as crude dropped 6%. Utilities fell about 2.6%, hurt by doubts about AI-driven power demand. Consumer staples and financials also declined."
         },
         {
           "type": "sub",
-          "text": "Names to watch Monday"
+          "text": "Pre-market movers"
         },
         {
           "type": "list",
           "items": [
-            "Oracle: reports after Monday's close; the week's first big read on AI infrastructure spending.",
-            "PepsiCo: the WSJ reported, and CNBC followed, that the board will consider candidates to replace CEO Ramon Laguarta amid pressure for a turnaround.",
-            "Principal Financial: any update on restoring customer access to 401(k) accounts.",
-            "Airlines and energy: will move with oil when futures reopen Sunday evening.",
-            "Netflix: digesting its World Cup rights deal; Eli Lilly: after Friday's FDA approval of its Foundayo pill for type 2 diabetes."
+            "Oracle: up about 2% to 3% ahead of results after the close.",
+            "Anthropic: down about 3% to 3.5% before Tuesday's lockup expiry and after OpenAI's new model launch.",
+            "Rhythm Pharmaceuticals: up about 3.5% after the Wall Street Journal and the Financial Times reported AstraZeneca is nearing a deal to buy it for more than $10 billion.",
+            "Energy and airlines: likely to move with oil; energy shares could recover some of Friday's losses if crude holds its gains."
           ]
         }
       ]
@@ -171,7 +171,7 @@
         },
         {
           "type": "p",
-          "text": "Crude posted its second straight weekly loss, with Brent near $84.77 and WTI near $77, each down more than 7% on the week. The New York Times says oil has fallen about 25% since the end of October. Brent is still above its pre-war level of about $72. The main drivers are hopes of de-escalation with Iran, Israel's new government and rising US inventories. Against that, the US says the blockade has largely cut off Iran's oil exports, and Iran is threatening to bar ships that call at Israeli ports from the Strait of Hormuz starting January 1. Any escalation around Hormuz is the main upside risk to prices."
+          "text": "Brent is trading near $86 a barrel and US crude near $78, up about 1.5% after Friday's 6% drop, as Iran's claims of tanker mine strikes and Trump's comments revived supply worries. US crude is still about 27% below its September 15 close, putting oil in a bear market. Supporting prices, the International Energy Agency last week cut its forecast for the 2027 supply glut to about 2.5 million barrels a day from 3.8 million, citing security risks. But the IEA still expects a surplus, and traders have largely discounted unverified incident reports."
         },
         {
           "type": "sub",
@@ -179,7 +179,7 @@
         },
         {
           "type": "p",
-          "text": "Gold ended Friday near $3,753 an ounce, up 0.2%, after falling more than 3% in the days after the Fed's hike. Higher rates and a strong dollar make gold, which pays no interest, less attractive, and CNBC has noted it is on track for its worst year since 2013. Central bank hikes abroad this week could weaken the dollar a bit, which would help gold."
+          "text": "Gold is down more than 1% this morning, trading roughly between $3,680 and $3,720 an ounce in early quotes, after a small gain Friday. A firm dollar and expectations of more Fed hikes make gold, which pays no interest, less attractive."
         },
         {
           "type": "sub",
@@ -187,7 +187,7 @@
         },
         {
           "type": "p",
-          "text": "Bitcoin was near $47,700 and Ether near $1,460 in the latest available quotes from late Friday, both up about 2% as they bounced with tech stocks. A current weekend price could not be confirmed. Earlier this month it dipped below $41,000 amid worries that quantum computing could eventually break its encryption, then rebounded on inflows into spot Bitcoin ETFs. Separately, the wallet maker Ledger has told some users of older versions of its Bitcoin app to move their funds after it confirmed a security flaw."
+          "text": "Bitcoin is down about 1.5% to around $47,000, according to CoinGecko and other price trackers, and Ether is near $1,470. Earlier this month it briefly dipped below $41,000."
         }
       ]
     },
@@ -197,15 +197,16 @@
       "blocks": [
         {
           "type": "p",
-          "text": "It's Sunday, so there are no US economic releases and US markets are closed. What could set the tone for Monday:"
+          "text": "A quiet day for US economic data, so speeches, politics and Oracle will drive trading. What matters most:"
         },
         {
           "type": "list",
           "items": [
-            "6 p.m. ET: US stock index, oil and other futures reopen; Asian markets follow within hours.",
-            "G20 summit in Miami: arrivals and side meetings ahead of Monday's Vietnam trade signing.",
-            "Iran and Hormuz: any response from Washington to Tehran's offer, or incidents at sea.",
-            "Monday: no major US data; Oracle reports after the close. The Empire State manufacturing survey and producer prices follow Tuesday."
+            "8:30 a.m. ET: St. Louis Fed President Musalem speaks; any hint he backs a January hike would reinforce current pricing.",
+            "G20 summit opens in Miami; the US-Vietnam trade agreement signing is expected today.",
+            "White House hearing on Fed Governor Lisa Cook.",
+            "After the close: Oracle earnings and conference call.",
+            "Tomorrow morning: November producer prices (consensus: -0.2% overall, +0.2% core) and the Empire State manufacturing survey (consensus 10.3)."
           ]
         }
       ]
@@ -215,7 +216,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "No major companies report today. These are the key reports this week. Earnings calendars give different dates for Lennar, General Mills and Nike, so treat those as expected dates."
+          "text": "Oracle is the only major report today. Bigger names follow later in the week, listed in the Week Ahead section."
         },
         {
           "type": "table",
@@ -228,27 +229,7 @@
             [
               "Oracle",
               "Mon., after close",
-              "Cloud and AI infrastructure demand, capital spending, contract backlog, and how it is funding its data-center buildout."
-            ],
-            [
-              "Lennar",
-              "Expected Tue./Wed., after close",
-              "New orders, incentives and margins with mortgage rates high; a read on housing."
-            ],
-            [
-              "General Mills",
-              "Expected Thu., before open",
-              "Volumes and pricing for packaged food as shoppers trade down."
-            ],
-            [
-              "Micron",
-              "Thu., after close",
-              "The week's biggest AI test. Guidance was about $61.5 billion in revenue; watch memory prices, margins and the outlook."
-            ],
-            [
-              "Nike",
-              "Expected Thu., after close",
-              "Holiday demand, tariff costs, China sales, and whether the Vietnam trade deal changes its supply-chain outlook."
+              "Consensus about $1.89 a share on about $21.3 billion in revenue. Watch cloud infrastructure growth, the contract backlog and how fast it converts to revenue, capital spending plans, and how it will fund its data-center buildout."
             ]
           ]
         }
@@ -260,10 +241,10 @@
       "blocks": [
         {
           "type": "p",
-          "text": "It's the last full trading week before Christmas, and it's crowded. The Empire State survey and November producer prices come Tuesday, and retail sales, industrial production and the flash PMI business surveys arrive Wednesday. Thursday brings housing starts, the Philadelphia Fed survey and jobless claims. Together they will show whether higher rates are slowing spending and whether price pressure is spreading through supply chains. Overseas, the ECB and Bank of England decide Thursday and the Bank of Japan Friday, with markets expecting hikes at all three; that is a rare synchronized tightening that matters for global bond yields and the dollar. In earnings, Oracle on Monday and Micron on Thursday will test the AI trade, while Nike, Lennar and General Mills give a read on consumers and housing. Politics and geopolitics run alongside: the G20 in Miami with Trump's Vietnam signing and Tuesday dinner with Xi, the Cook hearing Monday, a Senate hearing on Nvidia chip export controls Thursday, and the Iran blockade. Friday's triple witching options expiration could make for a volatile finish."
+          "text": "It's the last full trading week before Christmas and it is crowded. Producer prices and the Empire State survey come Tuesday, along with the end of Anthropic's first big share lockup and the Trump-Xi dinner. Wednesday brings November retail sales (consensus flat), industrial production and flash business surveys, with Lennar's results after the close. Thursday is the busiest day: the ECB and Bank of England are expected to raise rates, US housing starts, jobless claims and the Philadelphia Fed survey are due, Accenture and General Mills report before the open, and Micron and Nike report after the close. Micron is the week's biggest AI test, with consensus revenue estimates above $60 billion. Friday the Bank of Japan meets, with markets expecting a hike to 1.5%, and the final University of Michigan consumer sentiment reading closes the week."
         }
       ]
     }
   ],
-  "bottom_line": "Stocks start the week near correction territory after a 3% weekly loss. Oil is lower and funding is settled, but the Fed is still signaling hikes and AI financing is still in question. Producer prices, retail sales, Oracle, Micron and three central bank decisions will set the direction into year-end."
+  "bottom_line": "Markets are steadier after two losing weeks, but the rebound is tentative: oil and Iran headlines are rising again, the Fed is signaling more hikes, and Oracle's results tonight are the first of several tests for the AI trade this week."
 }
