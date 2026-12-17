@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-16",
-  "written_at": "2026-12-16T12:42:26Z",
-  "title": "Chip rebound lifts futures ahead of November retail sales",
-  "dek": "US stock futures are higher after Tuesday's broad sell-off pushed the Dow and Nasdaq into the red for 2026, with chipmakers including Nvidia recovering some ground before the open. November retail sales at 8:30 a.m. ET is the morning's main test, as markets weigh the odds of another Fed rate hike in January.",
+  "date": "2026-12-17",
+  "written_at": "2026-12-17T12:43:02Z",
+  "title": "Chip rally extends as Micron reports and Bank of England holds",
+  "dek": "US stock futures are higher for a second day as chipmakers keep rebounding ahead of Micron's results after the close. The Bank of England surprised markets by holding rates at 4%, and the European Central Bank decides at 8:15 a.m. ET.",
   "quick": [
-    "Futures are up: early-morning readings had Nasdaq 100 futures about 1% higher, S&P 500 futures up roughly 0.6% to 0.7% and Dow futures up about 0.3%.",
-    "Tuesday was rough: the Dow lost 786 points (1.6%), the S&P 500 fell 1.3% to its lowest close since April, and all 11 sectors finished lower.",
-    "Fed pressure: hotter-than-expected core producer prices and comments from New York Fed President John Williams kept a January rate hike in play.",
-    "Nvidia closed at $119.22, its lowest since May 2025, amid a widening controversy over its CEO and China; the stock was up about 1.5% to 2% pre-market.",
-    "Retail sales at 8:30 a.m. ET: forecasters expect a flat headline and a 0.1% dip excluding autos.",
-    "Overseas: Europe is lower, Asia closed mostly lower, the yen sits near 162 per dollar amid intervention warnings, and Bitcoin is around $44,000."
+    "Futures are up again, led by tech: early readings had Nasdaq 100 futures up about 1.3%, S&P 500 futures up roughly 0.6% to 0.9% and Dow futures up 0.2% to 0.5%.",
+    "Wednesday's rebound: the S&P 500 rose about 1.2% and the Nasdaq about 1.5%, with Micron up nearly 8% on an $8.5 billion memory deal with Apple.",
+    "Surprise in London: the Bank of England held at 4% on a 5-4 vote when markets expected a hike; the pound slipped and gilt yields fell. The ECB is still expected to hike to 2.75%.",
+    "Fed pressure hasn't gone away: futures pricing reported by CME FedWatch puts the odds of a January 27 Fed hike near 80%.",
+    "Oil is up about 2%, with Brent near $88, after reported attacks on tankers in the Strait of Hormuz and near Basra.",
+    "Big day ahead: 8:30 a.m. ET data (Philly Fed, jobless claims, housing starts), Commerce Secretary Lutnick's Senate testimony on Nvidia chips at 9 a.m., then Micron and Nike after the close."
   ],
   "sections": [
     {
@@ -18,38 +18,38 @@
       "blocks": [
         {
           "type": "point",
-          "head": "Rate-hike worries drag the Dow and Nasdaq into the red for 2026",
-          "what": "The Dow fell 786 points, or 1.6%, on Tuesday to 47,713.51, its fifth straight loss, and both the Dow and the Nasdaq gave up their gains for the year, according to the WSJ and other outlets. The S&P 500 dropped 1.3% to 6,893.46, its lowest close since April, leaving it more than 10% below its October high. Every S&P 500 sector fell, and the VIX volatility gauge sits near 25.",
-          "why": "The sell-off was driven by fears of more Fed tightening rather than one company, so it hit cyclical sectors like energy, materials and industrials hardest. With the S&P 500 near flat for the year, today's bounce in futures is being tested against a market that has been selling rallies this month.",
-          "watch": "Whether the S&P 500 holds on to any 2026 gain; prediction markets cited by CNBC show falling odds of a positive year."
+          "head": "Chip rebound rolls into a second day ahead of Micron's results",
+          "what": "Stocks bounced Wednesday after a rough start to the week: the S&P 500 closed near 6,974, up about 1.2%, and the Nasdaq rose about 1.5%, keeping the S&P narrowly positive for 2026. Micron jumped nearly 8% after Apple agreed to about $8.5 billion in commitments to buy US-made memory chips from Micron's Virginia plant, with production starting in 2028. Reuters reported US futures climbing again overnight as the chip rally spilled into Thursday, and Micron was up about 3.6% before the open.",
+          "why": "Semiconductors and the broader tech sector are carrying the market right now, so tech-heavy Nasdaq futures are outpacing the Dow. The rebound is fragile: MarketWatch notes the S&P 500 is still down about 5% in December and on pace for a fourth straight monthly loss.",
+          "watch": "Micron reports after the close. Bloomberg consensus, as cited by Investing.com, is for adjusted earnings of about $38.38 a share on roughly $62.2 billion in revenue. Investors are focused on whether memory price gains are holding up and how long the AI-driven demand boom lasts."
         },
         {
           "type": "point",
-          "head": "Hot core producer prices and a hawkish Williams keep a January hike in view",
-          "what": "November producer prices fell 0.1% overall, but core PPI, which strips out food and energy, rose 0.4%, double the 0.2% economists expected, according to the Bureau of Labor Statistics data reported by CNBC. Most of the headline drop came from a 15.6% fall in gasoline prices. Separately, New York Fed President John Williams said inflation has stayed too high and that further tightening next year is likely to be appropriate, adding that the AI investment boom has become a persistent source of price pressure.",
-          "why": "Sticky underlying inflation supports higher short-term Treasury yields and a stronger dollar, and weighs on rate-sensitive stocks and richly valued tech. The Fed raised rates to 4.00% to 4.25% on December 9, and markets are now focused on whether it moves again on January 27.",
-          "watch": "Retail sales this morning, and any Fed commentary, including from Governor Michelle Bowman."
+          "head": "Bank of England holds at 4% in a surprise; ECB up next",
+          "what": "The Bank of England kept its key rate at 4% on a 5-4 vote, with four members wanting a hike to 4.25%; markets had priced a quarter-point increase. Governor Andrew Bailey was part of the majority, and the bank said another increase is possible as soon as February. Earlier in the week, UK inflation for November came in at 3.6%, softer than feared. The European Central Bank announces its decision at 8:15 a.m. ET and is widely expected to raise its deposit rate a quarter point to 2.75%.",
+          "why": "The pound fell to around $1.27 and short-term UK gilt yields dropped about 5 basis points as traders removed the expected hike. A split, cautious BoE is a reminder that not every central bank is tightening as fast as the Fed, which tends to support the dollar.",
+          "watch": "ECB President Christine Lagarde's press conference at 8:45 a.m. ET and the ECB's new staff forecasts. ING has said slowing euro-zone activity raises the chance this is the ECB's last hike of the cycle."
         },
         {
           "type": "point",
-          "head": "Nvidia hits its lowest close since May 2025 as scrutiny widens",
-          "what": "Nvidia fell 3.6% Tuesday to $119.22, roughly 50% below its October peak, according to CNBC and MarketWatch. The NYT and CNBC reported that CEO Jensen Huang disclosed further relationships with foreign nationals, raising questions about his past testimony to Congress, and the WSJ reported New York's attorney general has opened an inquiry into what Nvidia's board knew about those ties and dealings with a company called Megaspeed. Reuters reported Nvidia has told Chinese customers it is pausing shipments of several AI chips that US rules allow it to sell. Shares were up roughly 1.5% to 2% pre-market, per Reuters and other reports.",
-          "why": "Nvidia is the largest weight in the AI trade and a Dow component, so its slide has been a major drag on the Nasdaq, the semiconductor group and the broader S&P 500. Leadership and legal uncertainty adds to existing worries about China sales.",
-          "watch": "Commerce Secretary Howard Lutnick's Senate Banking Committee hearing on Thursday, where questions about how Nvidia chips reached China are expected."
+          "head": "Markets still betting on another Fed hike in January",
+          "what": "The Fed raised its target range to 4.00% to 4.25% on December 9, its second hike of 2026, and officials' median projection points to two more quarter-point increases in 2027. New York Fed President John Williams said Tuesday some further tightening is likely needed next year and that he doesn't see inflation returning to 2% until 2029. Wednesday's November retail sales were flat overall, matching forecasts, but sales excluding gas stations rose 0.5%, according to the Commerce Department.",
+          "why": "Futures pricing tracked by CME FedWatch, as reported this week, puts roughly 80% odds on a quarter-point hike at the January 27 meeting. That keeps Treasury yields near multi-month highs, with the 10-year around 4.9%, which weighs on rate-sensitive groups like housing, utilities and small caps and supports the dollar.",
+          "watch": "Weekly jobless claims and the Philadelphia Fed factory index at 8:30 a.m. ET. A strong labor or manufacturing reading would likely firm up January hike bets."
         },
         {
           "type": "point",
-          "head": "Trump tells Xi the US is open to more chip exports to China",
-          "what": "After a dinner with Chinese leader Xi Jinping at the G20 summit in Florida, Trump said he is willing to allow more American chip exports to China, according to China's Xinhua news agency and foreign ministry, as reported by CNBC. Beijing's account did not name specific products or say whether US export rules would change. Trump also said he discussed the allegations against Nvidia's CEO with Xi.",
-          "why": "Any easing of export limits would be positive for US chipmakers' China revenue, which helps explain this morning's chip-led futures gains. But the WSJ and NYT both report that political tensions between the two countries over chips and AI are growing even as the leaders' rapport improves, so investors are treating the comments cautiously.",
-          "watch": "Any formal change to export licensing from the Commerce Department."
+          "head": "Nvidia, China chip exports and Lutnick's Senate hearing",
+          "what": "China's foreign ministry said President Trump told Xi Jinping the US is willing to export more chips to China, which helped lift chip stocks Wednesday. A US official said there has been no change to export policy, and Treasury Secretary Scott Bessent said Nvidia's H200 remains the most advanced AI chip the US will sell to China, though that ceiling could rise over time. Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee at 9 a.m. ET, where senators from both parties are expected to press him on how advanced Nvidia chips reached China, including through Singapore-based Megaspeed.",
+          "why": "Nvidia is the market's largest weight in AI, so any signal on China sales or tighter enforcement can move the whole chip group and the Nasdaq. The stock is also under pressure from governance questions around CEO Jensen Huang, who was reinstated weeks ago; the BBC and MarketWatch reported new disclosures and a New York attorney general investigation this week.",
+          "watch": "Reports say Nvidia was higher pre-market, though outlets differ on the size of the move. Watch for any comment from Lutnick on revoking or suspending Nvidia's export licenses, which lawmakers requested in a December 14 letter."
         },
         {
           "type": "point",
-          "head": "Jabil beats and raises, adding to AI hardware demand signals",
-          "what": "Jabil reported preliminary fiscal first-quarter revenue of about $12.5 billion before the open, well above consensus near $10.9 billion, and core earnings of $4.96 a share against estimates around $4.05, according to the company's release. It raised its fiscal 2027 outlook to $50.4 billion in revenue and $22.25 in core EPS, citing AI-related demand, which it now puts at about $27.6 billion.",
-          "why": "Jabil builds hardware for AI data centers, so a strong outlook supports the view that AI infrastructure spending remains intact despite the sell-off in AI stocks. That supports chip and hardware names this morning.",
-          "watch": "Jabil's share reaction at the open and Micron's results Thursday after the close."
+          "head": "Oil climbs on tanker attacks in the Gulf",
+          "what": "Brent crude rose about 2% to near $88 a barrel and US crude to near $80 after reports of attacks on tankers. Iran's Revolutionary Guards navy said four tankers were on fire in the Strait of Hormuz, a claim Reuters could not independently verify, and Iraqi officials reported drone strikes on two tankers loading near Basra. A 2.1 million-barrel drop in US crude stockpiles last week added support.",
+          "why": "Higher oil helps energy stocks but feeds into inflation worries at a time when the Fed is already leaning toward more hikes. It also hits airlines and other fuel-heavy industries.",
+          "watch": "Any confirmation of damage or shipping disruptions in Hormuz, which carries a large share of the world's seaborne oil."
         }
       ]
     },
@@ -63,7 +63,7 @@
         },
         {
           "type": "p",
-          "text": "Asian markets closed mostly lower as investors weighed the prospect of more Fed hikes and their cost for the AI build-out, according to the WSJ. Japan's Nikkei 225 slipped about 0.3% to 58,033, the Hang Seng fell about 0.7%, and Shanghai was little changed. In Japan, the WSJ reported exports rose for a 15th straight month on AI-related demand, adding to the case for a Bank of Japan rate hike on Friday, which economists polled by Reuters widely expect to take its policy rate to 1.5%. China's weak November data, released Tuesday, still hangs over the region: retail sales rose just 0.5% from a year earlier and industrial output grew 4.6%, both below forecasts."
+          "text": "Tech-heavy markets followed Wall Street's chip rally higher. Japan's Nikkei 225 jumped about 3% to around 59,766 and South Korea's Kospi rose about 2.3% to roughly 5,154, according to AP. China lagged: Hong Kong's Hang Seng slipped about 0.3% and the Shanghai Composite eased about 0.2%. The Bank of Japan began a two-day meeting and is widely expected on Friday to raise its policy rate a quarter point to about 1.5%; all 70 economists in a Reuters poll forecast that move."
         },
         {
           "type": "sub",
@@ -71,7 +71,7 @@
         },
         {
           "type": "p",
-          "text": "European stocks opened lower for a second day, with the Stoxx 600 down roughly 0.5% to 0.7% in the morning, and Germany's DAX and Britain's FTSE 100 also lower, per CNBC data. UK consumer price inflation came in at 3.6% for November, below the 3.7% forecast in a Reuters poll; the WSJ reported the rate was unchanged from October. Views differ on what that means for Thursday's Bank of England decision: the WSJ said it raises the chance of a hold, while market pricing cited before the release put the odds of a hike near 80%. The European Central Bank also decides Thursday, and all economists in a Reuters poll expect a quarter-point hike."
+          "text": "European shares snapped a five-day losing streak. The Stoxx 600 was up about 0.75% at roughly 634 by mid-morning, Reuters reported, led by chip-equipment makers: ASML, BE Semiconductor and Aixtron rose between about 4% and 6%. London's FTSE 100 extended small gains after the Bank of England's hold, since a lower-for-longer rate path tends to help UK stocks."
         },
         {
           "type": "sub",
@@ -79,7 +79,7 @@
         },
         {
           "type": "p",
-          "text": "The dollar is firmer, with the dollar index up about 0.3% near 106. The euro is down about 0.2% to 0.3% around $1.074, and the pound fell about 0.4% to near $1.279 after the softer UK inflation figure. The yen is just under 162 per dollar, its weakest since July, and Japan's Finance Minister Satsuki Katayama has warned Tokyo is ready to act; traders cited by FXStreet see 162 to 164 as the likely intervention zone. China's yuan weakened to about 6.71 per dollar, its softest since early October, after the central bank set a weaker-than-expected daily fixing."
+          "text": "The dollar index is near its highest level in about 21 months but eased slightly overnight as traders positioned for the European decisions. The euro is around $1.068, close to a 21-month low hit Wednesday on hawkish Fed expectations; an ECB hike is largely priced in, so Lagarde's tone matters more than the move. The pound dropped to about $1.271 right after the BoE hold before steadying near $1.275, and the euro gained about 0.5% against sterling. The yen is weak at around 162 per dollar, a level Japanese officials have warned could trigger intervention; Tokyo last stepped in during July. The Chinese yuan is steady near 6.71 per dollar."
         }
       ]
     },
@@ -90,11 +90,11 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Futures point to a rebound after Tuesday's sell-off, with the Nasdaq leading. As of early morning, Nasdaq 100 futures were up about 1%, S&P 500 futures roughly 0.6% to 0.7%, and Dow futures about 0.3%. Chip stocks are doing the lifting: Nvidia, AMD, Micron and SanDisk were all higher pre-market, according to TipRanks and Reuters, helped by Jabil's strong outlook and Trump's comments on chip exports to China."
+          "text": "Futures point to a higher open for a second straight day, with the same pattern as Wednesday: tech and chips in front, blue chips lagging. Readings early this morning had Nasdaq 100 futures up about 1.3% and S&P 500 futures up between roughly 0.6% and 0.9%, while Dow futures were up a more modest 0.2% to 0.5%. The gap reflects how much of the move is concentrated in semiconductors and AI-linked names."
         },
         {
           "type": "p",
-          "text": "The bounce is modest compared with the losses of the past week, and it comes before the 8:30 a.m. retail sales report, which can quickly change the rate outlook. Treasury yields are little changed, and the VIX around 25 shows investors are still paying up for protection."
+          "text": "Volatility has cooled a bit: the VIX fell about 6% Wednesday to roughly 23.8, still above its long-run average and signaling that traders remain on edge. Small caps joined Wednesday's rally, with the Russell 2000 up about 0.8%. The early tone could shift quickly around the 8:30 a.m. data, the 8:15 a.m. ECB decision and Lutnick's testimony."
         }
       ]
     },
@@ -104,15 +104,15 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Treasury yields are steady this morning. The 2-year yield is about 4.69%, the 10-year about 4.84% and the 30-year about 5.24%, per CNBC. That leaves the 2-year-to-10-year spread at roughly 15 basis points and the 30-year about 40 basis points above the 10-year. On Tuesday, bonds rallied as investors sought safety from the stock sell-off, which offset some of the upward pressure from the hot core PPI reading."
+          "text": "Treasury yields are elevated. Early quotes this morning had the 2-year near 4.74%, the 10-year near 4.93% and the 30-year near 5.34%, all a few basis points higher than the prior session. That leaves the gap between 10-year and 2-year yields at roughly 20 basis points, a mildly upward-sloping curve. Long-term yields above 5% on the 30-year keep pressure on mortgage rates and on stock valuations."
         },
         {
           "type": "p",
-          "text": "The Fed raised its target range by a quarter point to 4.00% to 4.25% on December 9, its second hike this year. The median projection from Fed officials points to further increases in 2027, which several analysts read as two more quarter-point hikes. Williams reinforced that message on Tuesday."
+          "text": "The message from Fed officials since last week's hike has been hawkish. The dot plot's median shows rates ending 2027 around 4.6%, implying about two more quarter-point hikes, and 17 of 18 officials projected rates above the current midpoint by the end of next year. Williams' comments this week reinforced that view, and coverage has described Governor Christopher Waller as among the more hawkish voices, saying core inflation must fall in a sustained way before any cuts."
         },
         {
           "type": "p",
-          "text": "For the next meeting on January 27, CME FedWatch data put the odds of a quarter-point hike near 75% as of December 10, and OIS pricing cited on December 14 implied about 81%. Those readings predate Tuesday's PPI data, so the latest pricing may differ."
+          "text": "Market pricing: CME FedWatch data cited by several outlets this week put the odds of a January 27 hike at roughly 80% to 83%, with one report putting the chance of a follow-up hike in March at about 50%."
         },
         {
           "type": "sub",
@@ -121,26 +121,22 @@
         {
           "type": "list",
           "items": [
-            "Governor Michelle Bowman, scheduled around 9:00 a.m. ET, per the app's calendar."
+            "No scheduled Fed speeches were confirmed for today in our check of the calendar."
           ]
         }
       ]
     },
     {
       "title": "Stocks & Sectors",
-      "kicker": "Equities",
+      "kicker": "Leaders and laggards",
       "blocks": [
         {
           "type": "sub",
-          "text": "Tuesday's sectors"
+          "text": "Wednesday's sectors"
         },
         {
           "type": "p",
-          "text": "All 11 S&P 500 sectors fell. The defensive groups held up best: real estate was nearly flat, and utilities, technology and communication services each lost less than 1%. Energy was the worst performer, down about 2.3% as oil hit a four-month low, followed by materials (down about 2.3%) and industrials (down about 1.9%), which are most sensitive to growth and rate worries. Financials and consumer discretionary each fell about 1.6%."
-        },
-        {
-          "type": "p",
-          "text": "Oracle was a notable exception, rising about 10% after its results showed cloud revenue jumping 80% and an outlook above estimates, according to CNBC. JPMorgan lowered its year-end S&P 500 target to 7,700, Reuters reported."
+          "text": "Technology was the clear leader, with the tech sector fund up about 2.9% on the chip rebound sparked by the Micron-Apple deal and hopes for more chip sales to China. Communication services, financials, industrials and real estate each gained between about 0.6% and 0.7%. The laggards were the defensive and consumer groups: consumer discretionary fell about 0.3%, consumer staples about 0.2% and materials about 0.1%. That pattern points to money rotating back into beaten-down growth names rather than a broad risk-on move."
         },
         {
           "type": "sub",
@@ -149,17 +145,18 @@
         {
           "type": "list",
           "items": [
-            "Nvidia: up roughly 1.5% to 2% after Tuesday's drop to a 19-month low, helped by Trump's comments on chip exports.",
-            "Micron, AMD and SanDisk: higher alongside Nvidia in a broad chip rebound; Micron reports Thursday.",
-            "Jabil: in focus after beating estimates and raising its full-year revenue outlook to $50.4 billion.",
-            "Lennar: reports after the close; homebuilder sentiment is weak and the group is sensitive to higher rates."
+            "Micron: up about 3.6% pre-market after Wednesday's near-8% jump, ahead of its results tonight.",
+            "Nvidia: higher pre-market on China export hopes, with reports differing on the size of the gain, ahead of Lutnick's testimony.",
+            "Accenture: first-quarter revenue rose 4% to $19.4 billion, slightly above the roughly $19.3 billion analysts expected, and bookings rose to $21.5 billion. It kept its full-year revenue growth outlook at 3% to 6% in local currency.",
+            "CarMax: adjusted earnings of 76 cents a share far exceeded the 42-cent estimate, on revenue of about $6.7 billion versus about $6.62 billion expected.",
+            "General Mills: adjusted earnings of $1.06 a share beat estimates near 95 cents, but sales of $4.66 billion missed the $4.72 billion forecast; shares were slightly lower pre-market near a 52-week low."
           ]
         }
       ]
     },
     {
       "title": "Commodities & Crypto",
-      "kicker": "Oil, gold, digital assets",
+      "kicker": "Oil, gold, Bitcoin",
       "blocks": [
         {
           "type": "sub",
@@ -167,7 +164,7 @@
         },
         {
           "type": "p",
-          "text": "Oil is bouncing from four-month lows. Brent rose about 1% to around $84 a barrel and WTI was near $76.70, after both fell about 1.9% Tuesday. Support came from an industry report showing an unexpected drop in US crude stockpiles and from a drone attack on a tanker near Iraq's Basra port. Gains are limited by concerns about slowing demand and a possible global supply surplus; Brent had settled above $90 as recently as December 10. Official government inventory data comes at 10:30 a.m. ET."
+          "text": "Crude is up about 2%, with Brent near $88 and US crude near $80, rebounding from recent four-month lows on the reported tanker attacks in the Strait of Hormuz and near Basra and on a drawdown in US inventories. The International Energy Agency said this week that disruptions tied to the Iran war pushed global coal use to a record high as buyers replaced oil and gas. Goldman Sachs forecasts Brent averaging $88 in 2027."
         },
         {
           "type": "sub",
@@ -175,7 +172,7 @@
         },
         {
           "type": "p",
-          "text": "Gold is trading near $3,700 an ounce. A firmer dollar is weighing on it, and CNBC reported that Australia's central bank sold almost half its gold reserves, citing dollar strength."
+          "text": "Spot gold is around $3,676 to $3,680 an ounce, up about 0.4% to 0.6%, helped by the dollar easing from its 21-month high. Gold is still about 15% lower than a year ago, as rising real interest rates and a strong dollar have reduced its appeal."
         },
         {
           "type": "sub",
@@ -183,30 +180,32 @@
         },
         {
           "type": "p",
-          "text": "Bitcoin is around $44,000, down about 2% to 3% over the past day after falling more than 7% earlier this week, according to The Block. The Block cited the stock sell-off, year-end tax-loss selling and continued outflows from spot Bitcoin ETFs; Farside data cited by The Crypto Basic show about $778 million left those funds in four trading days. Ether is near $1,390. Ether ETFs saw small inflows on Monday, reversing two days of withdrawals."
+          "text": "Bitcoin is trading around $45,000 to $45,700 after briefly dipping below $43,000 earlier this week, and Ether is near $1,400. Spot Bitcoin ETFs have seen more than $1 billion in net outflows this week, and traders on the prediction market Kalshi put close to even odds on Bitcoin hitting $25,000 before $100,000, according to CNBC. Higher interest rates and a strong dollar remain headwinds for crypto."
         }
       ]
     },
     {
       "title": "Today's Calendar",
-      "kicker": "Data",
+      "kicker": "Thursday",
       "live": "calendar",
       "blocks": [
         {
           "type": "list",
           "items": [
-            "8:30 a.m. ET, Retail sales (November): the most important release today. Consensus is 0.0% for the headline after a 0.2% gain, and a 0.1% decline excluding autos after a 0.6% gain. A strong number would add to January hike bets; a weak one would ease them but raise growth worries.",
-            "9:15 a.m. ET, Industrial production: forecast up 0.1% after a 0.4% drop; capacity use seen at 76.7%.",
-            "9:45 a.m. ET, S&P Global flash PMIs for December: manufacturing seen at 54.0 and services at 54.5, both slightly lower than November.",
-            "10:00 a.m. ET, NAHB homebuilder sentiment: forecast unchanged at 25, a weak level, ahead of Lennar's report.",
-            "10:30 a.m. ET, EIA crude inventories: relevant for oil after the industry report showed a surprise draw."
+            "8:15 a.m. ET, ECB decision: a quarter-point hike to 2.75% is widely expected; Lagarde speaks at 8:45.",
+            "8:30 a.m. ET, Philadelphia Fed manufacturing: forecast 12.3, up from 6.3. The most market-relevant US release today.",
+            "8:30 a.m. ET, weekly jobless claims: forecast 195,000, still very low and consistent with a tight job market.",
+            "8:30 a.m. ET, housing starts (forecast 1.26 million) and building permits (1.31 million): a read on how housing is handling high mortgage rates.",
+            "8:30 a.m. ET, import prices: forecast down 0.4% after a 1.1% jump, an input into the inflation outlook.",
+            "9:00 a.m. ET, Commerce Secretary Lutnick testifies to the Senate Banking Committee on chip export controls.",
+            "10:00 a.m. ET, pending home sales: forecast up 0.2% after a 4.7% drop."
           ]
         }
       ]
     },
     {
       "title": "Earnings to Watch",
-      "kicker": "Reports",
+      "kicker": "Before the open / after the close",
       "blocks": [
         {
           "type": "table",
@@ -217,34 +216,60 @@
           ],
           "rows": [
             [
-              "Jabil (JBL)",
-              "Before the open (reported)",
-              "Beat on revenue and core EPS and raised fiscal 2027 outlook to $50.4B revenue; watch whether the AI-driven guidance holds the stock's gains."
+              "Micron",
+              "After the close",
+              "Consensus near $38 a share on about $62 billion in revenue; memory pricing trends, AI demand durability and capital return plans"
             ],
             [
-              "Lennar (LEN)",
+              "Nike",
               "After the close",
-              "Consensus near $1.42 EPS on about $8.7B revenue; watch margins, sales incentives and new orders with borrowing costs elevated."
+              "Consensus around 34 to 39 cents a share on about $11.1 billion in revenue, down roughly 10%; Greater China sales, gross margin and whether full-year guidance holds. Options imply about an 8% move"
+            ],
+            [
+              "BlackBerry",
+              "After the close",
+              "Progress in its software and automotive businesses"
+            ],
+            [
+              "Accenture",
+              "Reported before the open",
+              "Revenue $19.4 billion, up 4%; bookings $21.5 billion; full-year growth outlook kept at 3% to 6%. Read-through for IT services spending and AI demand"
+            ],
+            [
+              "CarMax",
+              "Reported before the open",
+              "Big earnings beat at 76 cents a share; used-car demand and pricing versus rivals"
+            ],
+            [
+              "General Mills",
+              "Reported before the open",
+              "Earnings beat but sales missed; packaged food demand and pricing pressure"
+            ],
+            [
+              "Cintas",
+              "Before the open",
+              "Estimate about $1.37 a share on about $3.03 billion in revenue; a gauge of business hiring and uniform demand"
+            ],
+            [
+              "FactSet",
+              "Before the open",
+              "Estimate about $5.01 a share; subscription growth for financial data"
             ]
           ]
-        },
-        {
-          "type": "p",
-          "text": "Later this week: General Mills reports Thursday before the open, and Micron and Nike report Thursday after the close."
         }
       ]
     },
     {
       "title": "Week Ahead",
-      "kicker": "Thu & Fri",
+      "kicker": "Through Friday",
       "live": "week",
       "blocks": [
         {
           "type": "p",
-          "text": "Thursday is the busiest day of the week. The ECB and the Bank of England both announce rate decisions, with the ECB widely expected to hike and the Bank of England seen as a closer call. In the US, weekly jobless claims (forecast 195,000), the Philadelphia Fed manufacturing index (forecast 12.3), and housing starts are due, and Commerce Secretary Howard Lutnick faces the Senate Banking Committee over Nvidia chips reaching China. After the close, Micron's results will be a key read on AI memory demand, and Nike reports as well. On Friday, the Bank of Japan is expected to raise rates to 1.5%, which matters for the yen near its intervention zone. Together, these events will shape whether the current sell-off in US stocks deepens or stabilizes heading into the holidays."
+          "text": "After today's busy schedule, Friday brings the Bank of Japan's decision, where a hike to about 1.5% is widely expected and any hint on future moves could swing the yen near its intervention danger zone. In the US, the final University of Michigan consumer sentiment reading (forecast 55.8) and its inflation-expectations gauge at 10 a.m. ET will be watched for signs that price worries are spreading, alongside the Conference Board's leading index. Friday is also the quarterly expiration of stock and index options and futures, which often brings heavy volume and choppy trading. The bigger question for the week's finish is whether Micron's results can sustain the chip rebound and keep the S&P 500 positive for the year."
         }
       ]
     }
   ],
-  "bottom_line": "Futures are recovering part of Tuesday's losses on a chip-led bounce, but the market remains near its lowest levels since April with Fed hike odds elevated. This morning's retail sales report and Thursday's central bank decisions are the next tests."
+  "bottom_line": "The morning tone is cautiously positive, driven by a second day of chip-led buying ahead of Micron's results. Elevated Treasury yields, roughly 80% market odds of another Fed hike in January and higher oil prices remain the main headwinds."
 }
