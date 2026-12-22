@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-21",
-  "written_at": "2026-12-21T12:45:00Z",
-  "title": "Chip stocks lift futures as Anthropic enters the Nasdaq-100",
-  "dek": "Stock futures are modestly higher to start a holiday-shortened week, led by Nvidia and other chipmakers after the Senate passed new AI chip export rules. Anthropic slips in its first session as a Nasdaq-100 member, and Wednesday's PCE inflation report is the week's main test for a Fed that is still raising rates.",
+  "date": "2026-12-22",
+  "written_at": "2026-12-22T12:42:06Z",
+  "title": "Chip stocks drop after Congress passes AI export curbs",
+  "dek": "Nasdaq futures are down more than 1% while Dow futures edge higher, after the House voted 331-0 to send chip export limits to President Trump. The 10-year Treasury yield is back above 5% and oil is at a two-week high a day before the PCE inflation report.",
   "quick": [
-    "Futures up early: Nasdaq-100 about +0.65%, S&P 500 about +0.4%, Dow about +0.1% (Reuters, around 5:20 a.m. ET).",
-    "Nvidia up roughly 2.5% to 3% pre-market after the Senate passed a chip export control package on Sunday; the House may take it up as soon as today.",
-    "Anthropic joins the Nasdaq-100 today, replacing CoreWeave, but trades about 2% lower pre-market after Friday's 12.8% jump to a record.",
-    "10-year Treasury yield sits just under 5%; futures put the odds of a January Fed hike near 83% (CME FedWatch).",
-    "Brent near $90 and WTI near $81 after new attacks on tankers and Saudi energy sites; Bitcoin near $45,900.",
-    "Short week: November PCE inflation on Wednesday, stocks close at 1 p.m. ET Thursday, markets shut Friday for Christmas."
+    "Futures are split: Nasdaq-100 down about 1.2%, S&P 500 down about 0.4%, Dow up about 0.1% (around 6:40 a.m. ET).",
+    "Nvidia and AMD are down roughly 4% to 5% pre-market after Congress cleared tighter limits on AI chip and chip-tool sales to China.",
+    "China promised countermeasures without naming them; ASML fell about 3% in early trading in Europe.",
+    "The 10-year Treasury yield is at 5.02%, with futures implying about an 85% chance of a January Fed hike.",
+    "Brent crude is near $92, a two-week high, after more attacks on ships in the Middle East.",
+    "Today: consumer confidence at 10 a.m. ET, Paychex before the open, KB Home after the close. PCE inflation is Wednesday."
   ],
   "sections": [
     {
@@ -18,38 +18,38 @@
       "blocks": [
         {
           "type": "point",
-          "head": "Fed hike odds stay high ahead of Wednesday's inflation report",
-          "what": "The Fed raised its benchmark rate by a quarter point to a 4.00% to 4.25% range on December 9 in a unanimous vote, and its updated projections show a median of two more hikes in 2027. CME FedWatch data show traders pricing about an 83% chance of another quarter-point hike in January. November PCE inflation, the Fed's preferred gauge, is due Wednesday at 8:30 a.m. ET, with calendar consensus calling for core prices to rise 0.2% on the month after 0.3% in October.",
-          "why": "A hotter-than-expected reading would reinforce January hike bets and could push the 10-year yield through 5%, which tends to pressure rate-sensitive stocks such as real estate, utilities and small caps and support the dollar. A softer reading would back up last week's rally.",
-          "watch": "The 10-year yield's reaction to the PCE release, and any shift in January hike odds."
+          "head": "Congress sends chip export curbs to Trump; chip stocks fall",
+          "what": "The House passed the Export Controls Modernization Act 331-0 on Monday, a day after the Senate approved it unanimously. It would tighten limits on advanced AI chips going to China, give Congress a say over export licenses, require companies to track chips to combat smuggling, and press allies to restrict chipmaking-equipment sales. The bill needs President Trump's signature, and Semafor reported the White House was undecided. Reuters had Nvidia down 4.3%, AMD down 4.7%, Broadcom and Micron down 3.5% and Intel down 3.2% pre-market.",
+          "why": "Chipmakers carry heavy weight in the Nasdaq-100, which is why its futures are falling while the Dow's are not. Nvidia rose before Monday's open on the Senate vote; today's move is the opposite, as investors weigh lost China sales and possible retaliation. Equipment makers are also lower because the bill reaches chip tools, not only chips.",
+          "watch": "Whether Trump signs. A president generally has 10 days, not counting Sundays, to act on a bill."
         },
         {
           "type": "point",
-          "head": "Senate passes chip export controls; Nvidia rises",
-          "what": "The Senate approved the Export Controls Modernization Act by unanimous consent early Sunday, combining the AI Overwatch Act, the Chip Security Act and the MATCH Act. The package would tighten limits on advanced AI chip exports to China, require features such as location verification on controlled chips, and restrict sales of chipmaking equipment to rival countries. It moved on its own after the annual defense bill it was meant to ride on failed in the Senate, 56-42, short of the 60 votes needed. CNBC and ABC News report the House could consider the bills as soon as Monday. Nvidia rose roughly 2.4% to 2.9% pre-market, near $145.",
-          "why": "Semiconductors lead pre-market trading: Reuters reported Micron up 1.4% and AMD up 0.7% alongside Nvidia. Investors appear to read the bill as clearing an overhang rather than adding new pain, after Nvidia gained 14% over the prior five sessions. Even so, Nvidia shares were still down 24% for the year through Friday.",
-          "watch": "A House floor vote, and whether the final text changes from the Senate version."
+          "head": "China, Europe and ASML push back",
+          "what": "China's Commerce Ministry said it would take resolute countermeasures if the US goes ahead, but gave no details. European Commission President Ursula von der Leyen said the EU regretted the vote, and the Dutch government called the equipment provisions ill-advised. ASML, the Dutch maker of chipmaking machines, warned the law could limit its ability to service tools in China and worsen chip shortages. It also said the vote brings no immediate change to its operations.",
+          "why": "ASML expects China to provide about 20% of its 2026 sales, so servicing limits would directly affect revenue. The broader risk is supply: retaliation could reach materials or products that US companies buy from China. MarketWatch cited analysts who think Beijing may wait before responding.",
+          "watch": "Any specific step from Beijing. NPR reported that allies would get 150 days to align their own equipment rules."
         },
         {
           "type": "point",
-          "head": "Anthropic's first day in the Nasdaq-100",
-          "what": "Anthropic (ticker ANT) joins the Nasdaq-100 before today's open, replacing CoreWeave under the index's fast-entry rule for large new listings. The stock jumped 12.8% Friday to a record $155.07, a market value of about $2.07 trillion, and trades near $152 pre-market, down about 1.8% to 2.3%. JPMorgan estimates index funds need to buy about $12.7 billion of the stock, though analysts note much of that buying likely happened in Friday's closing auction.",
-          "why": "Index funds tracking the Nasdaq-100 have to trim other holdings to make room, so heavy weights in the index may see small selling pressure. Index entry does not guarantee gains: SpaceX fell nearly 7% on its first day in the Nasdaq-100 in July.",
-          "watch": "Trading volume at the open and whether the stock holds above its pre-index level."
+          "head": "The 10-year yield is back above 5% before PCE inflation",
+          "what": "The 10-year Treasury yield is about 5.02%, holding Monday's rise. Wednesday's November PCE report, the Fed's preferred inflation gauge, is expected to show core prices up 0.2% on the month, after 0.3% in October. Forecasts for the annual core rate vary: Bloomberg and Reuters surveys point to 3.3%, while FactSet has 3.2%. Wells Fargo thinks core inflation is near its peak, but says a small upside surprise would put it at 3.4%.",
+          "why": "Higher yields raise borrowing costs and make future profits worth less today, which weighs most on expensive growth stocks, homebuilders and real estate. A hot number would support a January hike and the dollar; a soft one would ease pressure on both stocks and bonds.",
+          "watch": "Wednesday, 8:30 a.m. ET, when final third-quarter GDP is released at the same time."
         },
         {
           "type": "point",
-          "head": "Oil holds gains on new Middle East attacks",
-          "what": "Brent traded around $90 a barrel and WTI around $81 early Monday. Brent rose about 6% last week, its first weekly gain in three weeks, after Iranian attacks on tankers and reported Houthi strikes on Saudi refineries, power stations and a gas plant. Reports also cite new drone damage to tankers near Basra, Iraq.",
-          "why": "Higher oil supports energy stocks but feeds inflation worries at a time the Fed is already tightening, which can weigh on bonds. Analysts note rising inventories offer a buffer, and prices had touched a four-month low before last week's rebound on expectations of oversupply.",
-          "watch": "Any further attacks on shipping or Gulf energy sites, and Wednesday's government crude inventory data."
+          "head": "Oil reaches a two-week high on ship attacks",
+          "what": "Brent traded near $91.80 a barrel and WTI near $82.70, both up about 1.3%. A tanker was struck southeast of Iraq's Faw port on Monday, and another vessel was hit near Saudi Arabia's Jazan oil terminal on Sunday, according to UK maritime authorities. Reuters noted that prices rose even as Saudi exports reached their highest since February.",
+          "why": "Higher crude helps energy shares, which were among Monday's best performers. It also raises fuel costs for airlines and shippers and complicates the inflation picture while the Fed is raising rates.",
+          "watch": "More shipping incidents, plus US crude inventories: an industry estimate at 4:30 p.m. ET today and government data Wednesday."
         },
         {
           "type": "point",
-          "head": "Last week's rally sets a strong starting point",
-          "what": "The S&P 500 rose 1.43% Friday to 7,301 and the Nasdaq Composite gained 1.88%, capping a three-day run that Reuters said was the biggest for both since late April 2025. The S&P 500 gained 5.9% and the Nasdaq 7.7% over those three sessions. Friday's trading was amplified by a record quarterly options expiration and index rebalancing at the close. The VIX volatility index fell to about 17.4.",
-          "why": "The rally came despite the Bank of Japan raising rates to 1.5% and the Fed signaling more hikes, led by AI and chip stocks. The S&P 500 is still about 6.6% below its October 6 record, so the holiday week tests whether buyers keep pushing.",
-          "watch": "Whether thin holiday volume amplifies moves in either direction."
+          "head": "Stocks come in on a four-day winning streak",
+          "what": "The S&P 500 rose about 0.65% Monday to 7,349.16, its fourth straight gain. AP called it the longest run since the index's record in early October. The Dow added 0.45% to 49,799.83 and the Nasdaq Composite 0.52% to 25,017.28. Anthropic went the other way, falling about 4.2% to $148.50 in its first session as a Nasdaq-100 member.",
+          "why": "Large technology companies supplied most of Monday's gain, so a chip-led drop tests the part of the market that has been carrying the rebound. Dow futures holding up suggests the selling is concentrated rather than broad, at least so far.",
+          "watch": "Whether selling stays within chips once regular trading starts. Holiday volume is usually thin, which can exaggerate moves."
         }
       ]
     },
@@ -57,12 +57,34 @@
       "title": "Overnight & Global",
       "kicker": "Asia, Europe, FX",
       "blocks": [
-        {"type": "sub", "text": "Asia"},
-        {"type": "p", "text": "Asian stocks followed Wall Street higher, led by tech and chip shares. Japan's Nikkei 225 rose about 1.6% to 61,439 and the broader Topix gained about 1.7%. South Korea's Kospi jumped about 2.7% to near 5,290. Hong Kong's Hang Seng added roughly 0.8% to 0.9%, Australia's ASX 200 rose about 1%, and the Shanghai Composite edged up about 0.1%. The Bank of Japan's rate increase to 1.5% took effect Monday, but it did little for the yen because the Fed is tightening too."},
-        {"type": "sub", "text": "Europe"},
-        {"type": "p", "text": "European shares opened slightly higher. The STOXX 600 was up about 0.1% to 0.2%, near 645, after gaining about 1.1% Friday. Defense stocks led, up about 1.7%, after reports that Germany's MTU Aero Engines is weighing a bid for Melrose, owner of GKN Aerospace, which could compete with a proposal from Advent and Bain. Technology shares rose about 0.9%. RTTNews reported Germany's DAX up about 0.9% and France's CAC 40 up about 0.6% early, with the FTSE 100 roughly flat."},
-        {"type": "sub", "text": "Currencies"},
-        {"type": "p", "text": "The dollar index eased to about 106.3, pulling back from a 21-month high, according to FXStreet. The euro bounced to about $1.068 but stays close to its lowest level in 21 months. The yen remains weak near 161.8 to 161.9 per dollar. The pound is near $1.277, and the dollar buys about 6.71 yuan. Wider rate gaps, with the Fed still hiking, have kept the dollar firm against most major currencies."}
+        {
+          "type": "sub",
+          "text": "Asia"
+        },
+        {
+          "type": "p",
+          "text": "Markets with the most chip exposure fell hardest. South Korea's Kospi lost about 2.2% to 5,173, with SK Hynix down more than 3% during the session. Japan's Nikkei 225 dropped 0.7% to 61,013.60 and the Shanghai Composite 0.6% to 3,603. Hong Kong's Hang Seng was little changed, up about 0.1%. Separately, CNBC reported that Chinese government bond yields are at record lows as households save and businesses hold back on borrowing."
+        },
+        {
+          "type": "sub",
+          "text": "Europe"
+        },
+        {
+          "type": "p",
+          "text": "European shares are higher despite the drop in chip names. The STOXX 600 is up about 0.5% at 650, Germany's DAX about 0.7% and London's FTSE 100 about 0.2%. ASML is the main drag. In deal news, SAP said it is in exclusive talks to buy Pigment, a Paris-based AI planning software company. SAP did not disclose terms; CNBC cited a source putting the price at $3 billion."
+        },
+        {
+          "type": "p",
+          "text": "The UK revised third-quarter growth down to 0.6% from 0.7%. Government borrowing fell to about £8.7 billion in November, less than expected. The Bank of England held its rate at 4.00% last week in a 5-4 vote."
+        },
+        {
+          "type": "sub",
+          "text": "Currencies"
+        },
+        {
+          "type": "p",
+          "text": "The dollar index is flat near 106.2. The yen is the one to watch at about 161.6 per dollar, close to its recent four-month low of 161.75. Japan's finance minister, Satsuki Katayama, repeated that officials are ready to take decisive action if needed, a phrase traders read as a warning of yen-buying intervention. The euro is near $1.07, the pound is slightly higher near $1.278 despite the weaker growth figure, and the yuan is steady at about 6.70 per dollar."
+        }
       ]
     },
     {
@@ -70,74 +92,159 @@
       "kicker": "Pre-market",
       "live": "snapshot",
       "blocks": [
-        {"type": "p", "text": "US stock futures are higher but by smaller margins than Friday's cash-market gains. Around 5:20 a.m. ET, Reuters had Nasdaq-100 e-minis up about 0.65%, S&P 500 e-minis up about 0.4% and Dow e-minis up about 60 points, or 0.1%. The tilt toward the Nasdaq reflects the chip rally: Nvidia, Micron and AMD are all higher before the bell, while Anthropic is the notable laggard among the largest names."},
-        {"type": "p", "text": "The setup is a continuation of last week's tech-led rebound, but trading volumes are typically thin around Christmas, which can make moves sharper than usual. One market overview noted that oil near $90 and a 10-year yield near 5% may cap how far stocks can run before Wednesday's inflation data."}
+        {
+          "type": "p",
+          "text": "The gap between the indexes is the story. As of about 6:40 a.m. ET, Nasdaq-100 futures were down roughly 340 points, or 1.2%, while Dow futures were up about 57 points. S&P 500 futures sat in between, down about 0.4%, because the index holds the same chip giants alongside banks, energy and health care. Losses had grown since earlier in the morning, when Reuters had Nasdaq futures down about 1%."
+        },
+        {
+          "type": "p",
+          "text": "The VIX, a gauge of expected stock swings, is near 17.8, up from about 17. That is a modest rise and does not point to broad alarm. If the futures move holds, the Nasdaq would give back more than all of Monday's 0.5% gain at the open."
+        }
       ]
     },
     {
       "title": "Rates & the Fed",
       "kicker": "Bonds",
       "blocks": [
-        {"type": "p", "text": "Treasury yields are little changed. The 10-year is near 4.98%, the 30-year near 5.38%, and the 2-year was around 4.81% in early trading. That leaves the curve upward-sloping, with the 10-year about 17 basis points above the 2-year and the 30-year about 40 basis points above it. Longer yields sitting near 5% to 5.4% reflect both expected Fed hikes and investors demanding more to hold long-term debt."},
-        {"type": "p", "text": "The Fed under Chair Kevin Warsh raised rates on December 9 in a 12-0 vote, and its median projection calls for two more quarter-point hikes in 2027. CME FedWatch shows traders pricing about an 83% chance of a hike in January, and fed funds futures imply roughly another quarter point by June, according to market reports. President Trump has publicly pushed for a large rate cut and said on December 17 he was disappointed in the Fed's direction so far; the White House has said he retains confidence in Warsh."},
-        {"type": "p", "text": "Views on where long rates settle differ. UBS Global Wealth Management expects the 10-year to settle in a 4.5% to 5% range, while some forecasters warn that a hot PCE number could push it above 5% in the near term."},
-        {"type": "sub", "text": "Fed speakers today"},
-        {"type": "list", "items": ["None scheduled, according to published calendars. No Fed speakers are listed for the rest of the holiday week."]}
+        {
+          "type": "p",
+          "text": "Treasury yields are up about a basis point or less this morning (a basis point is 0.01 percentage point). The 2-year is near 4.86%, the 10-year near 5.02% and the 30-year near 5.41%. The curve slopes upward: the 10-year pays about 16 basis points more than the 2-year, and the 30-year about 39 more than the 10-year."
+        },
+        {
+          "type": "p",
+          "text": "The Fed raised its benchmark rate to a range of 4.00% to 4.25% on December 9. New York Fed President John Williams said on December 15 that some further tightening will likely be appropriate next year. Chair Kevin Warsh did not commit to a January move at his press conference. Fed funds futures imply about an 85% chance of another quarter-point hike at the meeting that ends January 27."
+        },
+        {
+          "type": "p",
+          "text": "Wall Street is divided on where long-term rates go from here. Morgan Stanley, JPMorgan and Barclays expect the 10-year to end 2027 at about 5%, while Goldman Sachs sees it easing to 4.6%. The next 2-, 5- and 7-year note auctions are scheduled for early next week."
+        },
+        {
+          "type": "sub",
+          "text": "Fed speakers today"
+        },
+        {
+          "type": "list",
+          "items": [
+            "No scheduled speakers found for today."
+          ]
+        }
       ]
     },
     {
       "title": "Stocks & Sectors",
-      "kicker": "Friday's session and pre-market",
+      "kicker": "Monday's session and pre-market",
       "blocks": [
-        {"type": "sub", "text": "Leaders and laggards (Friday)"},
-        {"type": "p", "text": "Communication services led the S&P 500 sectors Friday, up about 2.2%, followed by consumer discretionary (about +1.7%), energy (+1.6%) and technology (+1.5%). Growth and AI-linked shares drove the move, and energy gained as oil rose on the Middle East attacks. Real estate was the weakest sector, down about 0.8%, with health care and utilities each slipping about 0.2% to 0.3%. Those rate-sensitive and defensive groups lagged as investors rotated toward growth with the 10-year yield near 5%."},
-        {"type": "sub", "text": "Notable pre-market movers"},
-        {"type": "list", "items": [
-          "Nvidia: up roughly 2.4% to 2.9%, near $145, after the Senate passed the chip export control package.",
-          "Micron: up about 1.4% (Reuters), extending the chip rally after shares fell Friday following its quarterly report.",
-          "AMD: up about 0.7% (Reuters) alongside other chipmakers.",
-          "Anthropic: down about 2%, near $152, on its first day in the Nasdaq-100, after Friday's 12.8% gain to a record."
-        ]},
-        {"type": "sub", "text": "Also on the radar"},
-        {"type": "p", "text": "Disney and Warner Bros. Discovery are in focus after a record weekend at the US box office, estimated at about $460 million to $465 million. Disney and Marvel's Avengers: Doomsday took in about $365 million in North America and roughly $975 million worldwide despite poor reviews, according to the NYT, while Warner Bros.' Dune: Part Three opened to about $78 million domestically. CNBC noted the total, while a record, came in below some analysts' high expectations."}
+        {
+          "type": "sub",
+          "text": "Leaders and laggards (Monday)"
+        },
+        {
+          "type": "p",
+          "text": "Ten of 11 sectors rose, based on the main sector funds. Energy led, up about 1.5% as oil climbed, followed by communication services at 1.4%, helped by a 2.7% gain in Alphabet. Industrials added 0.8%. Technology rose only 0.3%, as chip-equipment makers such as KLA fell. Consumer staples was the only decliner, down 1.1%; Target lost about 4.6% and other retailers also slid."
+        },
+        {
+          "type": "p",
+          "text": "Among individual stocks, General Motors jumped 7.4% to $91.43 on its first day in the Nasdaq-100, and Ford gained about 5.4%. Hasbro fell 6.5%. Viking Therapeutics dropped more than 20% after AbbVie licensed competing obesity drug candidates from another company."
+        },
+        {
+          "type": "sub",
+          "text": "Notable pre-market movers"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Nvidia: down roughly 4% to 5% on the export bill.",
+            "AMD: down nearly 5% for the same reason.",
+            "Broadcom and Micron: each down about 3% to 3.5%.",
+            "Intel: down about 2.5% to 3%.",
+            "Applied Materials and Lam Research: down about 4% to 5% in early quotes, as the bill also covers chipmaking tools.",
+            "Anthropic: down further, near $146, after Monday's drop. Reports note that up to 303 million shares could become eligible for sale on January 5 as post-listing limits start to lift."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Pre-market prices move quickly and differ by source, so treat these as approximate."
+        }
       ]
     },
     {
       "title": "Commodities & Crypto",
       "kicker": "Oil, gold, digital assets",
       "blocks": [
-        {"type": "sub", "text": "Oil"},
-        {"type": "p", "text": "Brent crude is near $90 a barrel and WTI near $81, holding last week's gains. Attacks on tankers and Saudi energy infrastructure have added a risk premium, but analysts note rising inventories and some short-covering behind the rebound, which had followed a four-month low on oversupply expectations. Gulf states are also expanding pipelines to reduce reliance on the Strait of Hormuz in 2027, according to CNBC."},
-        {"type": "sub", "text": "Gold"},
-        {"type": "p", "text": "Gold is trading roughly between $3,645 and $3,675 an ounce, after two straight weekly losses. That is well below the year-ago level of about $4,355. A strong dollar and rising real interest rates, as the Fed hikes, make non-yielding gold less attractive, offsetting some safe-haven demand from Middle East tensions."},
-        {"type": "sub", "text": "Crypto"},
-        {"type": "p", "text": "Bitcoin is near $45,900, down about 1.5% in the past 24 hours and roughly 48% lower for 2026, which puts it on course for its worst year since 2022, according to FinanceFeeds. Ether was near $1,520 early Monday, down about 2%. Crypto has struggled as higher rates and a firm dollar reduce appetite for speculative assets."}
+        {
+          "type": "sub",
+          "text": "Oil"
+        },
+        {
+          "type": "p",
+          "text": "Two forces are pulling on crude. Attacks on ships are raising insurance costs and the risk of lost supply, while recovering Gulf exports point to more barrels. For now the first is winning. Further out, ING expects Brent to end 2027 near $70 as supply recovers, though the WSJ reported today that the widely expected 2027 glut is not a certainty."
+        },
+        {
+          "type": "sub",
+          "text": "Gold"
+        },
+        {
+          "type": "p",
+          "text": "Gold futures are down about 0.8% near $3,606 an ounce, and spot prices slipped below $3,600. Reports tie the drop to higher Treasury yields. Gold pays no interest, so it tends to lose appeal when bonds yield more, even with tension in the Middle East."
+        },
+        {
+          "type": "sub",
+          "text": "Crypto"
+        },
+        {
+          "type": "p",
+          "text": "Bitcoin was near $45,500 and Ether near $1,475 around 6:40 a.m. ET. Bitcoin's change on the day depends on the starting point: it is up on some quotes but lower over 24 hours in several reports. US spot Bitcoin funds lost about $217 million on Monday, while Ether funds took in money for a third straight session, about $119 million over the three days. Bitcoin is down about 48% in 2026."
+        }
       ]
     },
     {
       "title": "Today's Calendar",
-      "kicker": "Monday",
+      "kicker": "Tuesday",
       "live": "calendar",
       "blocks": [
-        {"type": "p", "text": "Monday is a light day for US data, so markets will take their cues mostly from company news, the House schedule on chip export controls, and oil."},
-        {"type": "list", "items": [
-          "8:30 a.m. ET: Chicago Fed National Activity Index for November. The prior reading was -0.06; published forecasts differ on direction, so it is unlikely to move markets much on its own.",
-          "Late morning: Treasury auctions of 3-month and 6-month bills.",
-          "During the day: Possible House consideration of the Senate-passed chip export control bills."
-        ]}
+        {
+          "type": "p",
+          "text": "Consumer confidence is the main release. November's reading jumped 11.4 points, so today shows whether that improvement held into the holidays."
+        },
+        {
+          "type": "list",
+          "items": [
+            "10:00 a.m. ET, Conference Board consumer confidence (December): expected at 101.6, down from 103.3. The expectations component was 83.6 in November; readings below 80 are often seen as a recession warning.",
+            "10:00 a.m. ET, Richmond Fed manufacturing index: expected at 4, up from 3.",
+            "8:15 a.m. ET, ADP weekly employment change: the last reading was 1,300. Usually a minor market mover.",
+            "4:30 p.m. ET, American Petroleum Institute oil inventory estimate."
+          ]
+        }
       ]
     },
     {
       "title": "Earnings to Watch",
-      "kicker": "Light week",
+      "kicker": "Light day",
       "blocks": [
-        {"type": "p", "text": "Earnings are sparse this holiday week. Paychex is the only S&P 500 company scheduled to report, on Tuesday."},
-        {"type": "table", "cols": ["Company", "When", "What to watch"], "rows": [
-          ["Ennis (EBF)", "Monday", "Demand for business printing and forms, and margins."],
-          ["RF Industries (RFIL)", "Monday, after the close", "Orders for wireless and connectivity products."],
-          ["Paychex (PAYX)", "Tuesday, before the open", "Consensus EPS near $1.28; management guided to about 4% revenue growth. A read on small-business hiring."],
-          ["KB Home (KBH)", "Tuesday, after the close", "Consensus EPS near $1.22; orders and pricing with mortgage rates elevated."]
-        ]}
+        {
+          "type": "p",
+          "text": "Two reports matter today: one offers a read on small-business hiring, the other on housing."
+        },
+        {
+          "type": "table",
+          "cols": [
+            "Company",
+            "When",
+            "What to watch"
+          ],
+          "rows": [
+            [
+              "Paychex (PAYX)",
+              "Before the open; call at 9:30 a.m. ET",
+              "Consensus EPS about $1.28 on revenue near $1.6 billion. The company guided to about 4% revenue growth for the quarter. Watch client hiring and the full-year outlook."
+            ],
+            [
+              "KB Home (KBH)",
+              "After the close",
+              "Consensus EPS about $1.19 to $1.22. The company guided to housing revenue of $1.45 to $1.65 billion and a gross margin of 16.0% to 16.6%. Watch orders, after a 12% drop last quarter, and pricing."
+            ]
+          ]
+        }
       ]
     },
     {
@@ -145,9 +252,16 @@
       "kicker": "Holiday-shortened",
       "live": "week",
       "blocks": [
-        {"type": "p", "text": "Tuesday brings Conference Board consumer confidence, expected to dip to 101.6 from 103.3, plus the Richmond Fed manufacturing index and earnings from Paychex and KB Home. Wednesday is the big day: November PCE inflation, with core prices expected up 0.2% for the month, alongside personal income and spending, the final estimate of third-quarter GDP (expected to stay at 4.3% annualized), durable goods orders and new home sales. Thursday has weekly jobless claims, forecast at 190,000, and US stock markets close early at 1 p.m. ET. Markets are closed Friday for Christmas. With thin trading, the PCE report and any developments in the Middle East are the likeliest sources of large moves."}
+        {
+          "type": "p",
+          "text": "Wednesday carries most of the week's data. At 8:30 a.m. ET come November PCE inflation, personal income and spending (each expected up 0.3%), final third-quarter GDP (expected to stay at a 4.3% annual rate) and durable goods orders (expected down 0.5%). New home sales follow at 10 a.m., forecast at 655,000 versus 701,000 previously, then government oil inventories at 10:30."
+        },
+        {
+          "type": "p",
+          "text": "Thursday brings weekly jobless claims, forecast at 190,000 after 181,000, and stocks close early at 1 p.m. ET. US markets are closed Friday for Christmas. A decision by Trump on the chip bill, or a response from Beijing, could come at any point and is not on a calendar."
+        }
       ]
     }
   ],
-  "bottom_line": "The tone is cautiously positive: chip stocks are extending last week's rally and global markets are mostly higher, while yields near 5%, oil near $90 and Wednesday's inflation data keep the Fed's next hike in focus."
+  "bottom_line": "The morning's weakness is concentrated in chip stocks after Congress passed export curbs, while Dow futures and European shares are modestly higher. Yields above 5% and rising oil keep attention on Wednesday's PCE inflation report."
 }
