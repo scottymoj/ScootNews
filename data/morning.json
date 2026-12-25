@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-24",
-  "written_at": "2026-12-24T12:41:59Z",
-  "title": "Futures edge up after US and China extend trade truce",
-  "dek": "Stock futures are modestly higher in thin Christmas Eve trading after Washington and Beijing extended their trade truce to July 10. Stocks close early at 1 p.m. ET, and no major US data is due because this week's reports came out Wednesday.",
+  "date": "2026-12-25",
+  "written_at": "2026-12-25T12:41:47Z",
+  "title": "Trump says he will sign China chip bill; US markets closed",
+  "dek": "US stock and bond markets are closed for Christmas and reopen Monday. The main news since Thursday's early close is President Trump's statement that he will sign tighter limits on chip sales to China, which weighed on Chinese and Japanese technology shares today.",
   "quick": [
-    "S&P 500 futures were up about 0.3% and Nasdaq-100 futures about 0.3% just before 7 a.m. ET. Dow futures were up about 0.25%.",
-    "The US and China extended their trade truce by six months. President Trump still has not said whether he will sign the chip export bill.",
-    "Core PCE inflation rose to 3.4% in November, its highest in about three years and above the 3.3% forecast.",
-    "Futures imply roughly an 85% to 86% chance of a Fed rate increase in January. Trump called the Fed the country's \"biggest problem.\"",
-    "New home sales fell 11.1% in November to the lowest rate since September 2022.",
-    "Stocks close at 1 p.m. ET and bonds at 2 p.m. Both are closed Friday and reopen Monday."
+    "US stock and bond markets are closed today. Regular trading resumes Monday, December 28.",
+    "Trump said Thursday he will sign the chip export bill and will not veto it. Beijing has warned of countermeasures.",
+    "China's CSI 300 fell 0.7% today and had its worst week in two months. Japan's Nikkei lost 0.6%.",
+    "The S&P 500 rose 0.7% Thursday to about 7,431, its second straight weekly gain. The Dow closed at 50,539.",
+    "The 10-year Treasury yield ended near 5.03%. Investors still largely expect a Fed rate increase in January.",
+    "Bitcoin briefly topped $50,000 in thin holiday trading, its highest since December 10."
   ],
   "sections": [
     {
@@ -18,45 +18,45 @@
       "blocks": [
         {
           "type": "point",
-          "head": "US and China extend their trade truce to July 10",
-          "what": "Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the six-month extension on Wednesday. The deal had been due to expire January 10. It keeps tariffs capped and is meant to keep Chinese rare earths and other critical minerals flowing to US buyers. US officials say companies still have trouble getting enough of those materials.",
-          "why": "The extension removes a near-term deadline for chipmakers, manufacturers and importers. Reuters and AP both tied Thursday's gains in global stocks to the news. Rare earths are used in chipmaking equipment, electric vehicles and defense systems, so supply matters across several sectors.",
-          "watch": "Whether shipments of rare earths actually improve, and whether the chip bill below upsets the arrangement."
+          "head": "Trump says he will sign the chip export bill",
+          "what": "Trump told NBC News on Thursday that he will sign the Export Controls Modernization Act and will not veto it, though he said it could cause many problems. He said he would act soon after it reaches his desk. The bill limits the administration's ability to approve advanced AI chip sales to China, tightens anti-smuggling rules and also covers chipmaking equipment. The House passed it 331-0 and the Senate approved it unanimously.",
+          "why": "The reports appeared around the time US stocks closed, so Monday is the first full chance for US investors to react. Nvidia, AMD and chip-equipment makers are the most exposed because they could lose sales in China. Rare earth supply is the second channel: Reuters sources say Beijing is considering wider export curbs, up to a full ban.",
+          "watch": "The signing itself, and whether Beijing names specific measures. Trump also said many of the details are up to the president, so how the law is applied will matter."
         },
         {
           "type": "point",
-          "head": "The chip export bill is still waiting on Trump",
-          "what": "Trump has neither signed nor vetoed the bill tightening limits on advanced AI chip sales to China. He said it would likely cause a large-scale trade war. Reuters sources say Beijing is weighing a response that could include an outright ban on rare earth exports if the bill becomes law. The House passed it 331-0 and the Senate by unanimous consent.",
-          "why": "If it becomes law, Nvidia, AMD and chip-equipment makers face lost China sales and possible retaliation. A veto would ease that pressure for now, though the bill's sponsors have said they would try again in the new Congress.",
-          "watch": "The calendar. Press reports put the end of the 10-day signing window at January 1. The current Congress ends January 3, leaving little time for an override vote. Reports also describe a possible \"pocket veto,\" in which a bill dies unsigned after Congress adjourns, but whether that applies here is disputed."
+          "head": "Chinese stocks have their worst week in two months",
+          "what": "The CSI 300, an index of large mainland companies, fell 0.7% today and about 2% for the week, leaving it near an 18-month low. An index of Chinese chip materials and equipment makers dropped about 5%. Rare earth shares rose on the possibility of tighter Chinese export limits.",
+          "why": "It is the clearest market reaction so far to Trump's statement. The fall came even though Washington and Beijing extended their trade truce to July 10 this week. That suggests investors in China are giving the chip dispute more weight than the extension.",
+          "watch": "Whether US-listed chip and rare earth shares follow the same pattern on Monday."
         },
         {
           "type": "point",
-          "head": "Core inflation reaches a three-year high",
-          "what": "The Fed's preferred inflation gauge, the core PCE index, rose 3.4% in November from a year earlier, up from 3.3% in October. Economists had expected 3.3%. The monthly increase was 0.2%, in line with forecasts. Headline prices rose 0.1% on the month and 3.8% on the year, compared with a 3.7% forecast.",
-          "why": "Faster inflation supports the case for more Fed rate increases, which tends to lift short-term Treasury yields and weigh on rate-sensitive shares such as homebuilders. The first reaction was limited: the 10-year yield touched about 5.03% and then slipped back, and stocks finished higher.",
-          "watch": "Minutes of the Fed's December meeting, expected next Wednesday."
+          "head": "US stocks finish a second straight winning week",
+          "what": "In Thursday's shortened session the S&P 500 rose 0.7%, the Dow 0.9% and the Nasdaq Composite 0.6%. For the week, the Dow gained about 2%, the S&P 500 about 1.8% and the Nasdaq 1.2%. Reports credited the truce extension and gains in the largest companies.",
+          "why": "All 11 sectors rose, so the advance was broad. Volume was light at about 10.4 billion shares, compared with a 20-day average of 18.6 billion. Light trading makes a move less reliable as a signal. Chip stocks were an exception to the good week: the Philadelphia semiconductor index lost 4.4%.",
+          "watch": "The \"Santa Claus rally\" period, which covers the last five trading days of the year and the first two of January. It began Thursday."
         },
         {
           "type": "point",
-          "head": "Growth was strong, but business orders and housing weakened",
-          "what": "Third-quarter GDP growth was left unchanged at a 4.3% annual rate. Weekly jobless claims held at 181,000, below the 190,000 forecast, although cyberattacks that shut benefit websites in at least 17 states may have affected the count. Orders for core capital goods, a stand-in for business investment, fell 1.5% in November when a 0.7% rise was expected. New home sales dropped 11.1% to a 562,000 annual rate, against forecasts of 650,000 to 655,000.",
-          "why": "The mix points in two directions. Low layoffs and solid growth give the Fed room to raise rates, while housing shows the cost of higher borrowing. The supply of unsold new homes reached 10.1 months at the current sales pace, which matters for builders and building suppliers.",
-          "watch": "Mortgage rates. Freddie Mac's 30-year average was 7.20% for November."
+          "head": "Inflation keeps a January rate increase in view",
+          "what": "Core PCE inflation, the Fed's preferred gauge, was 3.4% in November, up from 3.3% in October and the fastest since late 2023. Third-quarter economic growth was left at a 4.3% annual rate. Both reports came out Wednesday, and nothing since has changed the picture.",
+          "why": "Persistent inflation and solid growth support higher short-term rates. That tends to pressure bonds, homebuilders and other borrowers. Stocks have risen this week despite a 10-year yield above 5%.",
+          "watch": "Minutes of the Fed's December meeting, due Wednesday."
         },
         {
           "type": "point",
-          "head": "Nvidia and Anthropic lead a rebound in AI shares",
-          "what": "Nvidia rose 4.4% to $140.81 on Wednesday, nearly recovering Tuesday's 4.6% loss. The New York Times reported that SpaceX is on track to buy about $250 billion of Nvidia chips in 2027. The report relied on unnamed sources and the companies have not confirmed the figure. Anthropic gained 10.9% to $152.91 after Jefferies and Citi repeated their buy ratings. (Anthropic makes the AI model that writes this brief.)",
-          "why": "The Times put the SpaceX figure at more than a third of Nvidia's projected 2027 sales. That suggests strong demand but also heavy reliance on one customer. Nvidia's size means its moves carry through to S&P 500 and Nasdaq funds.",
-          "watch": "Whether chips hold their gains. Reuters noted the Philadelphia semiconductor index is still down more than 3% for the week."
+          "head": "Singapore to charge a former Nvidia customer",
+          "what": "Singapore authorities plan to charge the cloud company Megaspeed on Monday with two offenses tied to handling criminal proceeds. The case comes from an investigation into whether advanced Nvidia chips were diverted to China. Megaspeed has denied wrongdoing. Nvidia has disclosed that US agencies, including the Justice Department and the SEC, are looking into related matters.",
+          "why": "Smuggling allegations helped build support for the chip bill. For Nvidia shares, the case adds legal uncertainty on top of the possible loss of China sales.",
+          "watch": "Monday's court proceedings in Singapore."
         },
         {
           "type": "point",
-          "head": "Imperial Brands provisionally backs a $38.5 billion takeover",
-          "what": "The UK tobacco company said its board is minded to recommend a final proposal of 40 pounds per share in cash from Altria and Japan Tobacco. Japan Tobacco would take Imperial's US operations, and the rest would be combined with Altria. This is not yet a firm offer.",
-          "why": "It would be one of the tobacco industry's larger deals. It bears directly on Altria, a US-listed dividend stock, because of the cash needed and the regulatory approvals still to come.",
-          "watch": "The deadline for a formal offer, now extended to January 15."
+          "head": "Shipping attacks and Cuba tensions remain open risks",
+          "what": "A projectile hit a vessel off Oman, and two Indian sailors were reported missing. Accounts differ on whether a tanker or a tug attached to it was struck, and no attacker has been identified. Separately, Trump said the US will decide within a couple of weeks whether military action against Cuba is needed. He said Secretary of State Marco Rubio has been talking with Havana.",
+          "why": "Oil is the main channel for the Gulf risk, because much of the region's crude passes through the Strait of Hormuz. Prices stayed calm Thursday after Trump said there was no immediate plan to strike Iran. No market reaction to the Cuba comments was found in today's reports.",
+          "watch": "Oil when futures trading resumes, normally Sunday evening ET."
         }
       ]
     },
@@ -70,11 +70,15 @@
         },
         {
           "type": "p",
-          "text": "Most markets rose on the truce extension and Wall Street's gains. Japan's Nikkei 225 added 0.7% to 60,615, helped by technology shares. South Korea's Kospi rose 0.4% to about 5,246. Hong Kong's Hang Seng gained 0.5% to 22,697 in a half-day session, and the Shanghai Composite was little changed, up 0.1% at 3,584."
+          "text": "Japan and mainland China were among the few major markets open today. The Nikkei 225 closed down 0.6% at 60,245 as chip shares fell. Advantest lost 2.2% and Tokyo Electron 1.75%. The weakness was concentrated in technology: the broader TOPIX index rose 0.3%, according to one market report."
         },
         {
           "type": "p",
-          "text": "Bank of Japan Governor Kazuo Ueda told business leaders that AI is among the factors the bank watches when judging the timing and pace of rate increases. He gave no date or size for the next move. The bank raised its rate to about 1.5% last Friday."
+          "text": "The Shanghai Composite fell 0.7% to about 3,558. Investors also noted that a statement from China's central bank offered no new, specific support for stocks. Hong Kong was closed, so the Hang Seng figure in the live table is Thursday's."
+        },
+        {
+          "type": "p",
+          "text": "Japan's unemployment rate rose to 2.5% in November from 2.4%. Tokyo also agreed to pay about 50% more toward the cost of US troops in Japan over the next five years, the New York Times reported."
         },
         {
           "type": "sub",
@@ -82,11 +86,11 @@
         },
         {
           "type": "p",
-          "text": "The STOXX 600 is up about 0.2% to 0.3% near 659. Reuters said that is its highest since November 17, and it is on course for a sixth straight gain. Banks and technology shares are leading. London's FTSE 100 was up about 0.3% in early trading."
+          "text": "European markets are closed today. On Thursday the STOXX 600 added about 0.2% to roughly 658, its highest close since November 16. Reports pointed to the trade truce and lower oil prices. London's FTSE 100 gained about 0.3%, and France's CAC 40 also rose about 0.3%, bringing its weekly gain to 2.8%."
         },
         {
           "type": "p",
-          "text": "German, Swiss and Italian markets are closed today, and London and Paris close early. The DAX figure in the live table below is therefore Wednesday's move, not today's."
+          "text": "Germany and Italy were already closed on Thursday, so the DAX change in the live table dates from Wednesday."
         },
         {
           "type": "sub",
@@ -94,26 +98,26 @@
         },
         {
           "type": "p",
-          "text": "Trading is quiet. The dollar index is around 106.3, close to its recent high. The euro is near $1.068 and the pound near $1.276. The yuan was firmer early today, at about 6.68 per dollar."
+          "text": "Currency trading is very thin. Early today the euro was near $1.070, the pound near $1.280 and the dollar index near 106.1. The dollar bought about 6.68 yuan, little changed despite the drop in Chinese shares."
         },
         {
           "type": "p",
-          "text": "The yen remains the one to watch at about 161.9 per dollar, close to a 40-year low. Traders are alert to the possibility that Japan could step in to support it, particularly around the 162 level. No intervention has been reported."
+          "text": "The yen was near 161.8 per dollar, still a level that keeps traders alert to possible government intervention. Finance Minister Satsuki Katayama pledged decisive action against excessive moves earlier this month. Japan spent about $73 billion supporting the yen in April and May."
         }
       ]
     },
     {
       "title": "Market Snapshot",
-      "kicker": "Pre-market snapshot",
+      "kicker": "US markets closed",
       "live": "snapshot",
       "blocks": [
         {
           "type": "p",
-          "text": "Futures point to a small gain at the open. Just before 7 a.m. ET, S&P 500 futures were up about 0.27% and Nasdaq-100 futures about 0.34%, a little better than their levels two hours earlier. Trading volume is expected to be well below normal, and thin markets can exaggerate small moves."
+          "text": "There is no US stock session today. The futures gains in the table reflect Thursday's shortened trading, before futures stopped for the holiday. They are not a live signal for Monday, and they do not show a full reaction to Trump's chip bill statement."
         },
         {
           "type": "p",
-          "text": "Wednesday was a broad advance. The S&P 500 rose 0.8% to 7,378.44, the Nasdaq Composite gained 1.1%, and the Dow added 0.6% to finish above 50,000. All 11 S&P 500 sectors rose. The VIX, a gauge of expected stock swings, is near 15.6, down from about 17 early Wednesday. The \"Santa Claus rally\" window, the last five trading days of the year plus the first two of the next, begins today."
+          "text": "Thursday's close left the S&P 500 up about 8.6% for the year and a little less than 5% below its record. The Russell 2000 index of smaller companies rose 0.5%. The VIX, which measures expected stock swings, ended near 14.8, and it briefly touched its lowest level in more than two months."
         }
       ]
     },
@@ -123,19 +127,19 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Treasury yields were slightly lower early today, by about one basis point (0.01 percentage point). In the latest reading available, from about 4:40 a.m. ET, the 2-year was near 4.85%, the 10-year near 5.02% and the 30-year near 5.42%. The curve slopes upward: the 10-year pays about 16 basis points more than the 2-year, and the 30-year about 40 more than the 10-year."
+          "text": "The bond market is also closed. Yields barely moved Thursday: the 2-year ended near 4.86%, the 10-year near 5.03% and the 30-year near 5.43%. The 10-year pays about 17 basis points (0.17 percentage point) more than the 2-year. The 30-year pays about 40 more than the 10-year. The curve therefore slopes upward, but only modestly at the shorter end."
         },
         {
           "type": "p",
-          "text": "The Fed raised its benchmark rate to 4.00% to 4.25% on December 9 in a 12-0 vote, its second increase of 2026. New York Fed President John Williams said last week that some further tightening is likely to be appropriate in 2027. Chair Kevin Warsh has said the January decision will depend on incoming data."
+          "text": "The Fed raised its benchmark rate to 4.00% to 4.25% on December 9 in a 12-0 vote. New York Fed President John Williams has since said some further tightening is likely to be appropriate in 2027. Chair Kevin Warsh has said the January decision will depend on incoming data."
         },
         {
           "type": "p",
-          "text": "After the inflation report, fed funds futures implied roughly an 85% to 86% chance of a quarter-point increase at the January 26-27 meeting, up from about 83%. Those odds come from press reports citing CME FedWatch."
+          "text": "Fed funds futures implied roughly an 85% chance of a quarter-point increase at the January 26-27 meeting, according to reports this week citing CME FedWatch. No newer reading was found for today."
         },
         {
           "type": "p",
-          "text": "Trump criticized the central bank again Wednesday night, writing that the Fed and its rate increases, not China, are the country's biggest problem. He chose Warsh for the job and has recently said he is disappointed with him."
+          "text": "Supply is the next test for bonds. The Treasury is scheduled to sell about $183 billion of notes early next week: $69 billion of 2-year and $70 billion of 5-year notes on Monday, then $44 billion of 7-year notes on Tuesday. Weak demand would tend to push yields up."
         },
         {
           "type": "sub",
@@ -144,46 +148,56 @@
         {
           "type": "list",
           "items": [
-            "No scheduled speakers found for today."
+            "None found. Today is a federal holiday."
           ]
         }
       ]
     },
     {
       "title": "Stocks & Sectors",
-      "kicker": "Wednesday's session and pre-market",
+      "kicker": "Thursday's session",
       "blocks": [
         {
           "type": "sub",
-          "text": "Leaders and laggards (Wednesday)"
+          "text": "Leaders and laggards"
         },
         {
           "type": "p",
-          "text": "Based on the main sector funds, industrials gained 1.3% and technology 1.2%. Technology recovered about half of Tuesday's 2.3% drop as chip shares bounced and the truce news arrived. Real estate and materials each added about 0.9%."
+          "text": "Based on the main sector funds, communication services led with a 1.2% gain. Real estate also rose 1.2%, and financials added 1.0%. Health care gained nearly 1%."
         },
         {
           "type": "p",
-          "text": "Energy lagged with a 0.1% gain as crude fell more than 3%. Consumer discretionary rose 0.3% and communication services also rose 0.3%, trailing the wider market."
-        },
-        {
-          "type": "p",
-          "text": "Among individual stocks, Disney rose after Goldman Sachs, Guggenheim and Needham raised their price targets. FTAI Aviation gained after a Jefferies report identified SpaceX as a customer. Hub Group fell sharply after its auditor, Ernst & Young, declined to seek reappointment."
+          "text": "Technology rose the least, up 0.4%, after its 1.2% gain on Wednesday. Consumer discretionary was next at 0.5%. Energy rose 0.9% even though US crude slipped."
         },
         {
           "type": "sub",
-          "text": "Notable pre-market movers"
+          "text": "Notable movers Thursday"
         },
         {
           "type": "list",
           "items": [
-            "Nvidia: down about 0.2% near $140.50, pausing after Wednesday's jump.",
-            "Other very large technology companies: most were slightly higher, according to Reuters.",
-            "Commerce.com: up about 25% after agreeing to be bought by Haveli Investments for $4.15 a share in cash."
+            "XPLR Infrastructure: roughly doubled after an Ares infrastructure fund agreed to buy its public units for $11 each in cash. The previous close was $5.51. XPLR has 45 days to seek a better offer.",
+            "Generac: up about 6.4%. Reports cited a proposed Energy Department rule and a positive note from TD Cowen.",
+            "Anthropic: up 2.7% to $157.05, a record close. Some shares held by insiders and early investors can be sold starting January 5. (Anthropic makes the AI model that writes this brief.)",
+            "Nvidia: up 0.7%. Marvell fell 2.4%.",
+            "SK Hynix: its US-listed shares dipped after the company committed about $10 billion to an AI and chip investment fund."
           ]
         },
         {
+          "type": "sub",
+          "text": "Also worth knowing"
+        },
+        {
           "type": "p",
-          "text": "Pre-market prices are approximate and can change quickly, especially on a light holiday morning."
+          "text": "A Dutch court ordered Meta to stop selling its smart glasses in the Netherlands over privacy concerns. Meta said it will appeal."
+        },
+        {
+          "type": "p",
+          "text": "Mastercard's preliminary count shows US holiday retail sales up 5.7% from a year earlier for November 1 through December 20, excluding autos and gas. Online sales rose 13.7% and in-store sales 2.9%. The figures are not adjusted for inflation, so part of the increase reflects higher prices."
+        },
+        {
+          "type": "p",
+          "text": "There is no pre-market trading today."
         }
       ]
     },
@@ -193,15 +207,15 @@
       "blocks": [
         {
           "type": "sub",
-          "text": "Oil and gas"
+          "text": "Oil"
         },
         {
           "type": "p",
-          "text": "Brent crude is near $90 a barrel and WTI near $81, down slightly after falling more than 3% on Wednesday. The drop followed Trump's comment that there are no immediate plans to strike Iran. Government data also showed US crude stocks rising by about 828,000 barrels last week, when a decline had been expected."
+          "text": "Oil steadied Thursday after falling more than 3% on Wednesday. Brent settled up 0.2% at $90.80 a barrel, and US crude (WTI) slipped 0.4% to $80.93. WTI ended the week down about 0.4%."
         },
         {
           "type": "p",
-          "text": "Supply risks have not gone away. The Houthis claimed new attacks on Saudi refineries, though no refinery damage has been confirmed and prices barely reacted. In natural gas, storage fell by 101 billion cubic feet last week, about as expected, and remains above its five-year average."
+          "text": "Trump's comments on Iran, rising US crude inventories and steady shipments through the Strait of Hormuz have held prices down. The attack off Oman shows that supply risk remains. At the pump, diesel has fallen below $5 a gallon for the first time in months, the New York Times reported."
         },
         {
           "type": "sub",
@@ -209,7 +223,7 @@
         },
         {
           "type": "p",
-          "text": "Spot gold was near $3,647 an ounce at 6 a.m. ET, up about 0.8%. It has recovered from a one-month low, helped by a slightly softer dollar. Analysts say expectations of further Fed increases are limiting the rebound, because gold pays no interest."
+          "text": "Gold futures settled 0.8% higher Thursday at about $3,647 an ounce, helped by a softer dollar and lower oil prices. Silver rose 2.3%. Expectations of more Fed increases remain a headwind because gold pays no interest."
         },
         {
           "type": "sub",
@@ -217,38 +231,41 @@
         },
         {
           "type": "p",
-          "text": "Bitcoin is just above $48,000 and Ether is around $1,570, both higher than a day ago. US spot Bitcoin funds took in about $19.8 million on Wednesday, ending a short run of withdrawals. That is small next to the $77 million that left on Tuesday. Both coins remain sensitive to rate expectations, and Ether is down about 48% this year."
+          "text": "Crypto trades through the holiday. Bitcoin reached about $50,200 today, its highest since December 10, after trading near $49,900 around 3:40 a.m. ET. Ether was near $1,590 at that time, up about 3%."
+        },
+        {
+          "type": "p",
+          "text": "Several reports, citing Farside Investors, said US spot Bitcoin funds took in $281.7 million on Thursday, the most in more than two weeks. One outlet gave a much lower figure. Analysts also cited forced buying by traders who had bet on lower prices, and the expiration of about $9 billion in options. Thin holiday trading can exaggerate these moves."
         }
       ]
     },
     {
       "title": "Today's Calendar",
-      "kicker": "Christmas Eve hours",
+      "kicker": "Christmas Day",
       "live": "calendar",
       "blocks": [
         {
           "type": "p",
-          "text": "No major US economic report was found on today's schedule. Weekly jobless claims, which normally come out on Thursday, were released Wednesday because of the holiday. That leaves trading hours as the main thing to know."
+          "text": "No US economic reports are due today, so there are no consensus forecasts to compare. What matters is when markets reopen and whether political news arrives in the meantime."
         },
         {
           "type": "list",
           "items": [
-            "1:00 p.m. ET: New York Stock Exchange and Nasdaq close early.",
-            "2:00 p.m. ET: recommended early close for the US bond market.",
-            "Friday: US stock and bond markets are closed for Christmas.",
-            "Monday, December 28: regular US trading resumes.",
-            "No set time: any White House decision on the chip bill, or a response from Beijing. News that arrives after 1 p.m. could not be traded in regular US stock hours until Monday."
+            "All day: US stock and bond markets are closed.",
+            "Sunday evening ET: US stock and oil futures normally resume, giving the first look at reaction to the chip bill news.",
+            "Monday, 9:30 a.m. ET: regular US stock trading resumes.",
+            "No set time: Trump's signature on the chip bill, or a response from Beijing."
           ]
         }
       ]
     },
     {
       "title": "Earnings to Watch",
-      "kicker": "Nothing major today",
+      "kicker": "None today",
       "blocks": [
         {
           "type": "p",
-          "text": "Kiplinger's calendar lists no noteworthy reports today, and none from a major US company could be confirmed."
+          "text": "No company reports are expected with US markets closed. The app's earnings feed also failed to load this morning, so its empty list is not a confirmation by itself."
         },
         {
           "type": "table",
@@ -259,14 +276,14 @@
           ],
           "rows": [
             [
-              "No major companies",
+              "None",
               "Before the open",
-              "Earnings Whispers lists no reports."
+              "Markets closed for Christmas"
             ],
             [
-              "No major companies",
+              "None",
               "After the close",
-              "Earnings Whispers lists two reports. Neither could be confirmed as a major company."
+              "Markets closed for Christmas"
             ]
           ]
         }
@@ -279,14 +296,23 @@
       "blocks": [
         {
           "type": "p",
-          "text": "This trading week ends at 1 p.m. today. Next week is also short. The main scheduled event is the release of the Fed's December meeting minutes, expected Wednesday, December 30, at 2 p.m. ET. They may show how much support there was for another increase in January. The bond market has a recommended 2 p.m. close on Thursday, December 31, and markets are closed Friday, January 1."
+          "text": "Trading ended for this week on Thursday. Next week has four trading days, with markets closed Friday, January 1. The main event is Wednesday's Fed minutes, which may show how much support there was for raising rates again in January. Calendars differ on a few release dates, so treat the smaller items below as provisional."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Monday, December 28: November goods trade and inventories, the Dallas Fed manufacturing survey, and 2- and 5-year Treasury auctions. London is closed.",
+            "Tuesday, December 29: Conference Board consumer confidence, with a published consensus of 101.9 after 103.3 in November. Case-Shiller home prices and a 7-year Treasury auction are also listed.",
+            "Wednesday, December 30: Chicago business activity index at 9:45 a.m. ET and Fed minutes at 2 p.m. ET.",
+            "Thursday, December 31: weekly jobless claims, with one published estimate of 185,000 after 181,000. It is the last trading day of 2026."
+          ]
         },
         {
           "type": "p",
-          "text": "The chip bill's reported January 1 deadline falls on that same holiday. Further out, the Fed's next rate decision is due January 27."
+          "text": "The bill signing could come at any point. Lower trading volume through year-end means news may move prices more than usual."
         }
       ]
     }
   ],
-  "bottom_line": "The tone is calm and slightly positive: the truce extension is supporting stocks, while core inflation at 3.4% keeps a January rate increase widely expected. The chip bill remains the main unresolved question going into the long weekend."
+  "bottom_line": "US stocks went into the holiday with a second straight weekly gain and low expected volatility. Trump's plan to sign the chip bill has already weighed on Asian technology shares, and US markets get their first full chance to respond on Monday."
 }
