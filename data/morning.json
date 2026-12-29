@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-28",
-  "written_at": "2026-12-28T12:42:05Z",
-  "title": "Futures fall after US strike on Cuba and chip bill reversal",
-  "dek": "US stock futures are lower, led by technology, as the last trading week of 2026 begins. Investors are weighing a limited US strike in Havana and a chip export bill that President Trump now says he will let become law unsigned.",
+  "date": "2026-12-29",
+  "written_at": "2026-12-29T12:42:16Z",
+  "title": "Bond yields climb as stock futures slip before Fed minutes",
+  "dek": "The 10-year Treasury yield is near 5.10% after two soft note auctions, and US stock futures are slightly lower. Asian chip stocks rebounded overnight, while Cuba, Iran and new chip export limits remain in focus.",
   "quick": [
-    "Early reports had S&P 500 futures down about 0.5% to 0.6%, Nasdaq-100 futures down 1.1% and Dow futures down about 190 points.",
-    "The US struck a drone site in Havana overnight. Officials say no more strikes are planned unless Cuba retaliates.",
-    "Trump will not sign the chip export bill but will let it become law. Nvidia is down about 2.6% and Micron 3.3% before the open.",
-    "Oil jumped about $1 on the Cuba news, then gave it back. Brent is near $91.",
-    "Trump called the Fed the country's \"most dangerous enemy.\" Futures put the odds of a January rate increase near 85%.",
-    "Today: goods trade at 8:30 a.m. ET, a Texas factory survey at 10:30, and $139 billion of Treasury note sales."
+    "S&P 500 futures were down about 0.15% and Nasdaq-100 futures about 0.4% in early reports. Dow futures were down about 0.2%.",
+    "The 10-year Treasury yield rose about 0.06 percentage point to 5.10%. The 30-year is at 5.5%.",
+    "The Treasury sells $44 billion of 7-year notes today, after weak demand for 2-year and 5-year notes on Monday.",
+    "Asia bounced back: Japan's Nikkei gained 1.35% and South Korea's Kospi 1.9%, led by chip stocks.",
+    "Brent crude is around $91 after more tankers were hit near the Strait of Hormuz.",
+    "Today's data is light: October home prices at 9 a.m. ET. Fed minutes come Wednesday at 2 p.m. ET."
   ],
   "sections": [
     {
@@ -18,44 +18,44 @@
       "blocks": [
         {
           "type": "point",
-          "head": "Chip export bill will become law without Trump's signature",
-          "what": "Trump said Sunday that he will not sign the Export Controls Modernization Act but will let it take effect, which reports say happens January 1. That reverses his statement last Thursday that he would sign it. The bill bars sales of Nvidia's advanced Blackwell chips to China, requires safeguards against chips being diverted, and raises penalties. The House passed it 331-0 after a unanimous Senate vote. Trump called the bill hostile to China, and Axios reported messages sent on his behalf saying it made an attack on Taiwan inevitable. Taiwan's foreign ministry rejected his remarks.",
-          "why": "Chip stocks are leading the declines because the bill limits sales to China and could bring retaliation. China and Hong Kong customers made up about 9.5% of Nvidia's revenue last quarter, though its outlook already assumes no data center chip sales to China. Rare earth miners are rising on the possibility that Beijing restricts exports of those materials.",
-          "watch": "Beijing's next step. Its foreign ministry promised \"resolute countermeasures\" if the bill takes effect, but gave no details in the reports found this morning."
+          "head": "Treasury yields jump after two soft auctions",
+          "what": "The 10-year yield rose about 6 basis points (0.06 percentage point) to 5.096% early today, CNBC reported, its highest in more than three weeks. On Monday the Treasury sold $69 billion of 2-year notes at 4.864%, the highest yield at a 2-year sale since May 2024. It also sold $70 billion of 5-year notes at 4.888%. Bids covered the 2-year sale 2.47 times, down from 2.65 in November, and the 5-year sale 2.26 times, down from 2.37.",
+          "why": "Higher yields raise borrowing costs for the government, companies and home buyers. They also tend to weigh on technology and other growth stocks, because future profits are worth less today. Reports cited inflation and heavy government borrowing as reasons for the rise. Thin holiday staffing may also have hurt demand.",
+          "watch": "Today's $44 billion sale of 7-year notes. November's sale drew a 4.708% yield and bids of 2.43 times the amount offered."
         },
         {
           "type": "point",
-          "head": "US strikes a drone site in Havana",
-          "what": "US F-35 jets hit a military facility and naval shipyard in Havana overnight. US officials said four warehouses holding aerial and underwater drones were struck. Early reports list one person injured. Trump told the Wall Street Journal he is not looking for more strikes, but warned of a much harsher response if Cuba retaliates. President Miguel Díaz-Canel called the US justification false and said Cuba's forces are combat-ready, while also saying he wants to avoid escalation. China condemned the strike.",
-          "why": "The dollar rose, while Bitcoin and stock futures fell. Airlines and cruise lines are lower on worries about Caribbean travel, and some defense stocks are higher. The lasting effect on oil looks small so far, because Cuba is not a major producer.",
-          "watch": "Any Cuban retaliation, further flight suspensions, and the reaction in Congress. Lawmakers from both parties had warned against military action."
+          "head": "Chip limits take effect Friday, but the sector steadies",
+          "what": "The Export Controls Modernization Act is expected to become law on January 1 without President Trump's signature. It effectively bars sales of Nvidia's top Blackwell chips to China and tightens rules on chipmaking tools. China's Commerce Ministry has promised countermeasures without naming any. Even so, the main US chip index recovered from an early drop on Monday to close up about 0.8%, and Asian chip stocks rebounded today.",
+          "why": "The bounce suggests investors see much of the bill as already known. The remaining risk is China's response, which could affect chip companies, equipment makers and users of rare earth metals. Rare earth miner USA Rare Earth jumped about 13% on Monday on that possibility.",
+          "watch": "Any specific step from Beijing. US markets are closed Friday, when the law is due to take effect."
         },
         {
           "type": "point",
-          "head": "Trump attacks the Fed as traders expect another increase",
-          "what": "In a Sunday post, Trump called the Federal Reserve the country's biggest enemy, ahead of China and Russia, and demanded lower rates. The Fed raised its benchmark rate to 4.00% to 4.25% on December 9 in a 12-0 vote. Chair Kevin Warsh has defended the increases, saying inflation is still too high. The Fed's preferred price measure, the PCE index, rose 3.8% in November from a year earlier.",
-          "why": "The post did not visibly change rate expectations: futures tracked by CME imply about an 85% chance of a quarter-point increase on January 27. Higher rates tend to weigh on growth stocks, housing and gold. Concern about the Fed's independence can also push long-term yields up.",
-          "watch": "Wednesday's minutes from the December meeting, for signs of how divided officials are about 2027."
+          "head": "Trump says more strikes on Cuba are possible",
+          "what": "Trump described Monday's strike on a Havana naval shipyard as a first phase and said the US \"may go all the way.\" He also said talks with senior Cuban officials would continue. No Cuban military retaliation had been reported this morning. Democrats plan a war powers measure to limit further action, and the UN Security Council was set to hold an emergency meeting. American Airlines has paused Cuba flights until at least January 2.",
+          "why": "The market effect has been modest so far. US stocks closed only slightly lower on Monday and oil gave back its early gain. Airlines and cruise lines are the most exposed to longer travel disruption, and a wider conflict would tend to help the dollar.",
+          "watch": "Any Cuban response, and the new Congress. Democrats take control of both chambers next week."
         },
         {
           "type": "point",
-          "head": "OpenAI missed its sales targets, FT reports",
-          "what": "The Financial Times reported that OpenAI's revenue growth has slowed since annualized sales reached $50 billion this summer, and that fourth-quarter results missed internal targets. It put the latest quarter's cash burn at $13.5 billion. The Wall Street Journal reported similar misses earlier this month. The figures come from unnamed sources, and OpenAI has disputed some of them.",
-          "why": "OpenAI is one of the largest buyers of computing power, with reported plans to spend about $600 billion through 2030. Slower sales raise questions about demand for chips, servers and cloud services. That adds to the pressure on technology shares today.",
-          "watch": "Whether other AI companies and suppliers comment, and any change to OpenAI's reported plan to list shares in the first half of 2027."
+          "head": "More tankers are hit near the Strait of Hormuz",
+          "what": "Two more tankers were reported struck near the strait. Iran's Revolutionary Guard said three tankers hit mines, but a maritime security group said the documented attacks involved projectiles. The US military said it destroyed an Iranian sea drone suspected of trying to lay mines on Monday. Trump said the US has \"total control\" of the waterway. Iran said it will not negotiate unless Washington addresses sanctions and the naval blockade.",
+          "why": "This is the main support for oil. Fewer safe shipments would lift crude and fuel prices, help energy stocks and add to inflation. Progress toward talks would do the opposite.",
+          "watch": "New shipping alerts, and any sign that either side is softening its terms."
         },
         {
           "type": "point",
-          "head": "Iran talks offer goes unanswered as tanker attacks continue",
-          "what": "Vice President Vance and Treasury Secretary Bessent wrote to Iran's leaders this month proposing direct talks \"within days,\" Axios and others reported. The letter ruled out early relief from sanctions or the blockade. Iranian media say Tehran ignored it, and its foreign minister said there is no serious negotiation under way. Reports of tanker attacks and mine strikes around the Gulf continued over the weekend.",
-          "why": "This remains the main driver of oil. Flows through the Strait of Hormuz are still about 30% below pre-war levels, according to one report. Talks would tend to lower crude prices, while confirmed damage to supply would raise them and add to inflation.",
-          "watch": "Any official Iranian reply, and new shipping notices from the Gulf."
+          "head": "A Canada auto tariff deadline is three days away",
+          "what": "Trump has threatened to raise tariffs on Canadian cars, trucks, auto parts and steel to 50% on January 1. Prime Minister Mark Carney has said Canada will not be pushed into a bad deal. The US ambassador said on December 17 that the date could move if talks progress.",
+          "why": "Carmakers and parts suppliers have the most at stake, because parts often cross the border during production. Higher costs could reduce profits or raise car prices.",
+          "watch": "An extension, a deal or a formal tariff order before Friday."
         }
       ]
     },
     {
       "title": "Overnight & Global",
-      "kicker": "Asia lower, Europe steady",
+      "kicker": "Asia up, Europe flat",
       "blocks": [
         {
           "type": "sub",
@@ -63,7 +63,7 @@
         },
         {
           "type": "p",
-          "text": "Chip shares pulled most of the region down. South Korea's Kospi fell about 2.1% to 5,139, with SK Hynix down 3.7% and Samsung Electronics down 2.7%. Japan's Nikkei 225 lost about 0.5% to 59,947. Hong Kong's Hang Seng fell roughly 1%, and Shanghai slipped 0.1%."
+          "text": "Chip shares led a broad recovery from Monday's drop. Japan's Nikkei 225 rose 1.35% to 60,755.81, and South Korea's Kospi gained 1.93% to 5,238.44. Taiwan's main index added about 2.4%. SK Hynix rose about 2% and Samsung Electronics about 1.3%, though both recovered only part of Monday's losses. Shanghai rose 0.25% to 3,562.50, and Hong Kong's Hang Seng gained a little over 0.5%."
         },
         {
           "type": "sub",
@@ -71,7 +71,7 @@
         },
         {
           "type": "p",
-          "text": "European shares are holding up better. The STOXX 600 was up about 0.1% near 659 this morning, close to a five-week high. Germany's DAX was up about 0.3%. Energy stocks gained while the technology group fell 0.6%, with chip equipment maker ASML among the biggest drags. London is closed for a holiday, so trading is thin."
+          "text": "European shares opened higher and then faded. The STOXX 600 was up about 0.25% near 663 in early trading, after closing Monday up 0.4%. By late morning, CNBC had both London's FTSE 100 and Germany's DAX down about 0.05%. London is trading again after its holiday break."
         },
         {
           "type": "sub",
@@ -79,11 +79,11 @@
         },
         {
           "type": "p",
-          "text": "The dollar strengthened after the Cuba strike. The dollar index was around 106.3 overnight, below last week's 21-month high of about 106.65. The euro slipped under $1.07, near a 21-month low. The pound moved toward $1.275, and the yuan was near 6.68 per dollar."
+          "text": "The dollar is holding most of its recent gains, with the dollar index around 106.4 to 106.5. The euro is near $1.067, close to its lowest level in a year, and is on course for its worst year against the dollar since 2015. The pound was at about $1.279 this morning. The yuan was near 6.67 per dollar overnight."
         },
         {
           "type": "p",
-          "text": "The yen is the one to watch. It weakened past 162 per dollar, its lowest in about five months, with one early European quote near 162.8. Notes from the Bank of Japan's December meeting, released today, showed several officials worried that the weak yen will push up prices. They were divided on how fast to raise rates. Japan's finance minister has said the government is ready to act, and thin holiday trading could make any intervention more forceful."
+          "text": "The yen was at about 162.6 per dollar. It touched 162.91 on Monday, its weakest since July 30. Japan has spent about 27 trillion yen this year supporting its currency, according to several reports. Some strategists expect officials to wait until the rate reaches 164 or 165 before stepping in again. The wide gap between US and Japanese interest rates continues to weigh on the yen."
         }
       ]
     },
@@ -94,29 +94,33 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Futures point to a lower open. Losses grew overnight as the chip news was followed by the Cuba strike. Early-morning readings showed S&P 500 futures down about 0.5% to 0.6%, Nasdaq-100 futures down 1.1%, and Dow futures down about 190 points, or 0.3% to 0.4%. The gap reflects how much each index depends on technology."
+          "text": "Futures point to a slightly lower open. Nasdaq-100 futures were up overnight but turned lower as Treasury yields climbed. Early-morning reports showed S&P 500 futures down about 0.15%, Dow futures down 0.16% to 0.19%, and Nasdaq-100 futures down 0.3% to 0.4%. Reuters linked the caution to the chip limits, Cuba, higher yields and doubts about how long the AI rally can last."
         },
         {
           "type": "p",
-          "text": "The starting point is fairly strong. On Thursday the S&P 500 rose 0.7% to 7,430.93, the Dow gained 0.9% to 50,539.15 and the Nasdaq added 0.6% to 25,187.15. The S&P 500 gained about 1.8% for the week. Many traders are away, and light trading can exaggerate moves. The figures in this brief come from overnight and early-morning reports, so check the live table for current prices."
+          "text": "Monday's losses were small. The S&P 500 fell 0.16% to 7,418.97, the Dow lost 0.11% to 50,481.92 and the Nasdaq dropped 0.38% to 25,090.63. The S&P 500 had been down as much as 0.7% earlier in the day. The VIX, a gauge of expected stock swings, rose to 15.43. Trading is thin this week, which can exaggerate moves. These futures figures come from early reports, so check the live table and its time stamp."
         }
       ]
     },
     {
       "title": "Rates & the Fed",
-      "kicker": "Bonds",
+      "kicker": "The main mover today",
       "blocks": [
         {
           "type": "p",
-          "text": "Treasury yields are little changed to slightly lower. CNBC had the 2-year at about 4.84%, the 10-year at 5.02% and the 30-year at 5.43% early today. The 10-year pays about 17 basis points (0.17 percentage point) more than the 2-year, so the curve slopes gently upward. The small move suggests investors have not rushed into bonds for safety."
+          "text": "Longer-term yields are rising the most. CNBC had the 2-year at 4.893%, up about 3 basis points, the 10-year at 5.096% and the 30-year at 5.5%, both up about 6. The 10-year now pays about 20 basis points more than the 2-year, up from about 17 at Monday's close. That steeper curve means investors want more pay for holding longer-term debt."
         },
         {
           "type": "p",
-          "text": "The Treasury sells $69 billion of 2-year notes and $70 billion of 5-year notes today. With few traders at their desks, demand is a real test. Weak sales would tend to push yields up, and strong ones would pull them down."
+          "text": "Inflation is part of the story. The Fed's preferred price measure, the PCE index, rose 3.8% in November from a year earlier. Without food and energy it rose 3.4%. The Fed raised its benchmark rate to a range of 4.00% to 4.25% on December 9."
         },
         {
           "type": "p",
-          "text": "Fed officials' median forecast puts the benchmark rate at 4.6% at the end of 2027, which implies about two more quarter-point increases. Recent remarks differ. New York Fed President John Williams argued this month for more increases, while Governor Michelle Bowman urged colleagues to look ahead rather than back. CME data imply about an 85% chance of an increase at the January 26-27 meeting."
+          "text": "Futures tracked by CME imply about an 83% chance of another quarter-point increase at the January 26-27 meeting, compared with about 85% in Monday's reports. Fed officials' own median forecast points to about two more increases in 2027. New York Fed President John Williams argued this month for more increases. Trump on Sunday again demanded lower rates."
+        },
+        {
+          "type": "p",
+          "text": "Wednesday's minutes from the December meeting should show how officials view the pace from here. Support for a January move would match what is already priced in. Signs of a split could pull short-term yields down."
         },
         {
           "type": "sub",
@@ -125,14 +129,14 @@
         {
           "type": "list",
           "items": [
-            "None found. The New York Fed lists no public events this week, but a full schedule for every Fed official could not be confirmed."
+            "None confirmed. No public remarks by Fed officials turned up for today, though a complete schedule could not be checked."
           ]
         }
       ]
     },
     {
       "title": "Stocks & Sectors",
-      "kicker": "Thursday's close and early movers",
+      "kicker": "Monday's close and early movers",
       "blocks": [
         {
           "type": "sub",
@@ -140,7 +144,11 @@
         },
         {
           "type": "p",
-          "text": "All 11 S&P 500 sectors rose in Thursday's shortened session. Based on the main sector funds, communication services and real estate led with gains of 1.2% each, followed by financials at 1.0%. Technology lagged with a 0.4% gain as chip stocks slid late in the day. Reports tied the better mood to an extension of the US-China trade truce."
+          "text": "Investors leaned toward steadier businesses on Monday. Based on the main sector funds, energy led with a gain of about 0.4%, followed by consumer staples and materials at about 0.3% each. Communication services was weakest, down about 0.9%, and consumer discretionary fell about 0.4%. Technology slipped only 0.1% because chip stocks recovered in the afternoon."
+        },
+        {
+          "type": "p",
+          "text": "Dollar Tree was the S&P 500's top gainer, up 4.3%. Moderna fell about 8% as investors took profits after a very large gain this year. Coinbase dropped about 4% as Bitcoin fell and after it disclosed that hackers had stolen company funds."
         },
         {
           "type": "sub",
@@ -149,31 +157,33 @@
         {
           "type": "list",
           "items": [
-            "Chips: Micron down 3.3%, Intel about 2.7%, Nvidia and AMD about 2.6% each, and Broadcom about 1%. The reasons are the export bill and the OpenAI report.",
-            "Also in chips: Singapore today charged cloud company Megaspeed over about $162 million of servers with Nvidia chips. Nvidia and Super Micro are not charged in that case.",
-            "Rare earths: USA Rare Earth up nearly 10%, Energy Fuels about 6% and MP Materials more than 2%. Investors are considering whether China will limit exports.",
-            "Cruise lines: Royal Caribbean, Carnival and Norwegian each down more than 2% after the Cuba strike.",
-            "Airlines: Delta and American down about 1.5% each, and United about 1.1%. A strong storm in the Northeast has also canceled more than 750 US flights today.",
-            "Defense: Lockheed Martin and RTX are higher after the strike."
+            "IonQ: up about 5% to 7%. The quantum computing company joins the S&P MidCap 400 on January 4. Funds that track the index will need to buy it.",
+            "Other quantum stocks: Rigetti up more than 4% and D-Wave more than 3%, following IonQ.",
+            "Aveanna Healthcare: up about 6%. It joins the S&P SmallCap 600 on January 5.",
+            "Memory and chip stocks: Micron, SanDisk, Intel and AMD each down about 1%. Nvidia was flat. Micron also fell about 1.8% on Monday, after the Pentagon took Chinese rival CXMT off its list of Chinese military companies."
           ]
         },
         {
           "type": "p",
-          "text": "These are early quotes in thin trading and may look different by 9:30 a.m. ET."
+          "text": "One more index change to know: Axiom Solutions, a spin-off from Flex, replaces Aptiv in the S&P 500 on January 4. Early quotes come from thin trading and may look different by 9:30 a.m. ET."
         }
       ]
     },
     {
       "title": "Commodities & Crypto",
-      "kicker": "Oil, gold, digital assets",
+      "kicker": "Oil, gas, gold, digital assets",
       "blocks": [
         {
           "type": "sub",
-          "text": "Oil"
+          "text": "Oil and gas"
         },
         {
           "type": "p",
-          "text": "Brent and US crude each jumped about $1 on news of the Cuba strike, then returned close to Thursday's levels. Reuters had Brent near $90.87 a barrel and US crude near $81.10. Hopes for US-Iran talks are offsetting the tanker attacks. Some screens show Brent near $88 instead. That is the March contract, which is replacing February as the main one, and not a sudden drop."
+          "text": "Oil is higher on the tanker attacks. Brent traded between about $90.50 and $91.30 a barrel this morning, up from about $90.15 on Monday. US crude was around $80 to $81. Expectations of a global surplus in 2027 are limiting the rise. The February Brent contract stops trading Wednesday. March is cheaper, near $88.50, so a lower price on some screens reflects the switch between contracts."
+        },
+        {
+          "type": "p",
+          "text": "Natural gas went the other way. US futures fell about 7% to 8% during Monday's trading as forecasts turned warmer for January, which would reduce heating demand."
         },
         {
           "type": "sub",
@@ -181,7 +191,7 @@
         },
         {
           "type": "p",
-          "text": "Spot gold was near $3,600 an ounce at about 6 a.m. ET, down roughly 0.6%. A stronger dollar and 10-year yields around 5% are weighing on it, because gold pays no interest. The Cuba strike has not brought a clear move into gold."
+          "text": "Spot gold was around $3,600 to $3,610 an ounce, up about 0.3% to 0.4% after falling more than 1% on Monday. A steadier dollar is helping. Higher bond yields work against gold, which pays no interest. Reuters said the metal is heading for its biggest annual drop since 2013."
         },
         {
           "type": "sub",
@@ -189,26 +199,26 @@
         },
         {
           "type": "p",
-          "text": "Bitcoin briefly topped $50,000 late Sunday, then fell below $48,000 after the strike was announced. Reports this morning put it between about $47,700 and $48,300, down 3% to 4%. Some noted that the slide began before the Cuba news. Ether is down about 4%, with one report near $1,524. US Bitcoin funds have had more than $7 billion of net withdrawals this year, according to one report."
+          "text": "Bitcoin is close to $49,000, recovering from about $47,700 on Monday after the Cuba strike. Ether was near $1,580 overnight. Calmer markets in Asia helped, but reports describe demand as weak. US Bitcoin funds have had more than $7 billion of net withdrawals in 2026, on track for their first yearly outflow."
         }
       ]
     },
     {
       "title": "Today's Calendar",
-      "kicker": "Monday",
+      "kicker": "Tuesday",
       "live": "calendar",
       "blocks": [
         {
           "type": "p",
-          "text": "It is a light day for data. The bond auctions may matter as much as the reports."
+          "text": "The bond auction is likely to matter more than the data today."
         },
         {
           "type": "list",
           "items": [
-            "8:30 a.m. ET, goods trade for November: the deficit is expected to narrow to about $145.7 billion from $149.5 billion. A large miss could change estimates of fourth-quarter economic growth.",
-            "8:30 a.m. ET, wholesale inventories for November: expected to rise 0.5% after a 0.9% gain.",
-            "10:30 a.m. ET, Dallas Fed factory survey for December: one published consensus is 6.5, after 6.8 in November. Readings above zero mean growth.",
-            "During the day: the 2-year and 5-year Treasury note auctions."
+            "9:00 a.m. ET, S&P Case-Shiller home prices for October: the 20-city index is expected to be up 2.4% from a year earlier, after 2.6%. That would show price growth still slowing.",
+            "9:00 a.m. ET, federal house price index for October: expected to rise 0.1% from the month before, after no change.",
+            "During the day: the $44 billion 7-year note auction. Weak demand would tend to push yields higher.",
+            "4:30 p.m. ET, weekly oil inventory estimates from the American Petroleum Institute, ahead of Wednesday's government figures."
           ]
         }
       ]
@@ -219,7 +229,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "No major company report could be confirmed for today. The app's earnings feed failed to load overnight, and outside calendars showed only small companies with unconfirmed dates, so none are listed here. Fourth-quarter earnings season starts in mid-January."
+          "text": "No large company is confirmed to report today, and Kiplinger's weekly calendar lists no notable reports. One small biotech has a confirmed date. Fourth-quarter earnings season starts in mid-January."
         },
         {
           "type": "table",
@@ -232,12 +242,12 @@
             [
               "None confirmed",
               "Before the open",
-              "Chip and travel stocks are the focus instead"
+              "No major report found"
             ],
             [
-              "None confirmed",
-              "After the close",
-              "No major report found"
+              "Anavex Life Sciences (AVXL)",
+              "After the close; call at 4:30 p.m. ET",
+              "Small biotech. Analysts expect a loss of $0.11 a share. Options prices imply a very large move."
             ]
           ]
         }
@@ -245,25 +255,24 @@
     },
     {
       "title": "Week Ahead",
-      "kicker": "Last week of 2026",
+      "kicker": "Three trading days left in 2026",
       "live": "week",
       "blocks": [
         {
           "type": "p",
-          "text": "Wednesday's Fed minutes are the main scheduled event of a four-day trading week. The chip bill takes effect Friday, when US markets are closed, so any Chinese response that day might not be traded in the US until Monday, January 4."
+          "text": "Wednesday's Fed minutes are the main scheduled event. Friday brings two policy dates while US markets are closed: the chip law and the Canada tariff deadline. Any reaction in US stocks would wait until Monday, January 4."
         },
         {
           "type": "list",
           "items": [
-            "Tuesday, December 29: October home prices. The 20-city index is expected to be up 2.4% from a year earlier, after 2.6%.",
-            "Wednesday, December 30: the Chicago business activity index, expected at 56.1 after 57.4, then weekly oil inventories and Fed minutes at 2 p.m. ET.",
-            "Thursday, December 31: jobless claims, expected at 189,000 after 181,000. Stocks are due to trade a full day, while bonds are scheduled to close early at 2 p.m. ET.",
+            "Wednesday, December 30: Chicago business activity index, expected at 56.2 after 57.4. Readings above 50 mean growth. Weekly oil inventories follow at 10:30 a.m. ET and Fed minutes at 2 p.m. ET.",
+            "Thursday, December 31: weekly jobless claims, expected at 188,000 after 181,000. Stocks are due to trade a full day. The bond market is advised to close early at 2 p.m. ET.",
             "Friday, January 1: US markets are closed for New Year's Day.",
-            "Around Saturday, January 2: Tesla's fourth-quarter deliveries. The Visible Alpha consensus is about 477,000 vehicles, and Goldman Sachs expects about 510,000."
+            "Around January 2 to 4: Tesla's fourth-quarter deliveries, date not confirmed. The Visible Alpha consensus is about 477,000 vehicles, compared with 418,227 a year earlier."
           ]
         }
       ]
     }
   ],
-  "bottom_line": "Markets start the week cautious, with technology and travel stocks lower and the dollar firmer. Oil and Treasury yields have moved little, and officials describe the Cuba strike as limited."
+  "bottom_line": "The tone is cautious but calm: US futures are slightly lower and Treasury yields are clearly higher, while Asian stocks recovered. The 7-year note auction is today's main scheduled test, followed by Fed minutes on Wednesday."
 }
