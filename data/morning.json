@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-30",
-  "written_at": "2026-12-30T12:41:57Z",
-  "title": "Tech futures rise and oil drops as Fed minutes loom",
-  "dek": "Nasdaq futures are recovering after two days of losses, while the 10-year Treasury yield holds above 5%. Oil is down about 2% on a surprise jump in US stockpiles, and the Fed's December minutes arrive at 2 p.m. ET.",
+  "date": "2026-12-31",
+  "written_at": "2026-12-31T12:42:05Z",
+  "title": "Oil and yields jump on Iran strike reports as 2026 ends",
+  "dek": "Crude is up about 6% after reports that President Trump is weighing new strikes on Iran, and the 10-year Treasury yield is near 5.15%. Stock futures are lower, with the S&P 500 at risk of a fourth straight daily loss and a fourth straight monthly loss.",
   "quick": [
-    "Nasdaq-100 futures were up about 0.5% around 7:30 a.m. ET, S&P 500 futures about 0.15%, and Dow futures were nearly flat.",
-    "Fed minutes come out at 2 p.m. ET. Futures imply about an 85% chance of another rate increase in January.",
-    "The 10-year Treasury yield is near 5.08%, after a 7-year note sale on Tuesday drew weak demand.",
-    "Brent crude fell to about $87 to $88 a barrel after an industry report showed US crude stocks up 8.5 million barrels.",
-    "Cybersecurity stocks are up 3% to 4% before the open after Google disclosed the theft of AI model code.",
-    "The dollar is near a 22-month high, and gold is close to its lowest level in more than a month."
+    "S&P 500 futures were down about 0.4% just before 7 a.m. ET, after the index lost 0.85% on Wednesday.",
+    "Brent crude is around $89 and US crude around $81. No decision on Iran strikes has been made, according to several outlets.",
+    "The 10-year Treasury yield rose about 9 basis points to 5.15% early today. It ended 2025 at 4.18%.",
+    "Fed minutes showed almost all officials expect more rate increases, and a few are open to a half-point move.",
+    "Freeport-McMoRan is up 10% or more before the open after Trump set a 15% tariff on refined copper imports.",
+    "Jobless claims are due at 8:30 a.m. ET. Bonds are advised to close at 2 p.m., stocks trade a full day, and US markets are shut Friday."
   ],
   "sections": [
     {
@@ -18,51 +18,44 @@
       "blocks": [
         {
           "type": "point",
-          "head": "Fed minutes will test bets on a January rate increase",
-          "what": "The Fed publishes the minutes of its December 8-9 meeting at 2 p.m. ET. Officials voted unanimously at that meeting to raise the benchmark rate by a quarter point, to a range of 4.00% to 4.25%. Chair Kevin Warsh avoided committing to a January move at his press conference. CME's FedWatch tool shows about an 85% chance of another quarter-point increase on January 26-27.",
-          "why": "A January increase is mostly priced in. Minutes that show broad support for more increases would tend to keep short-term yields and the dollar high. Signs of hesitation could pull 2-year yields down and help rate-sensitive stocks.",
-          "watch": "How many officials backed further increases, and how they described inflation and slowing growth."
+          "head": "Oil jumps as Trump weighs new strikes on Iran",
+          "what": "The New York Times, Axios and The Wall Street Journal reported that Trump is considering a new round of major strikes on Iran. He met with his national security team on Wednesday, and the reports say he has not decided. Iran's army said seven tankers caught fire after hitting mines near the Strait of Hormuz. The US disputes that account, and a maritime security center said official reports pointed to projectiles, not mines. Brent rose about 5.9% to around $89.30, and US crude rose by a similar amount to around $81.",
+          "why": "About a fifth of the world's oil normally passes through the strait. Higher crude tends to help energy producers and hurt airlines and other heavy fuel users. It also adds to inflation pressure, which is why bond yields are rising with oil today.",
+          "watch": "Any White House decision over the long weekend, when US markets are closed and cannot react until Monday."
         },
         {
           "type": "point",
-          "head": "Weak note sale keeps the 10-year yield above 5%",
-          "what": "The Treasury sold $44 billion of 7-year notes on Tuesday at 4.985%, up from 4.708% in November. Bids covered the sale 2.30 times, down from 2.43. Indirect bidders, a group that includes foreign buyers, took 50.5%, reported as their smallest share since early 2021. The 10-year yield briefly passed 5.1% before closing at 5.064%.",
-          "why": "This was the third soft sale this week, after the 2-year and 5-year notes. Weaker demand means the government has to pay more to borrow, which feeds into mortgage and corporate rates. High yields also weigh on technology and other growth stocks.",
-          "watch": "Whether yields settle now that the week's note sales are done."
+          "head": "The 10-year yield climbs to about 5.15%",
+          "what": "The 10-year Treasury yield rose from about 5.06% on Wednesday to about 5.15% early today. The 30-year was near 5.55%. CNBC said the 10-year is set for its first year-end above 5% since 2001. Trading is thin, which can make moves larger than usual.",
+          "why": "The 10-year guides mortgage rates and company borrowing costs. Higher yields also make future profits worth less today, which weighs most on technology and other growth stocks. Real estate and utilities tend to suffer too, because their dividends compete with bonds.",
+          "watch": "The 8:30 a.m. jobless claims, then thinner trading as the bond market heads for its 2 p.m. close."
         },
         {
           "type": "point",
-          "head": "Oil drops as US stockpiles unexpectedly jump",
-          "what": "The American Petroleum Institute, an industry group, estimated that US crude stocks rose by 8.5 million barrels last week, according to several reports. Analysts polled by Reuters had expected a small drop of about 525,000 barrels. Brent was down about 1.4% early today and later more than 2%, to about $87.36. US crude fell to about $77.13.",
-          "why": "More supply is outweighing the risk to shipping near Iran for now. Lower oil tends to hurt energy producers and help airlines and other heavy fuel users. It also eases some inflation pressure.",
-          "watch": "Official government figures at 10:30 a.m. ET, which can differ widely from the industry estimate."
+          "head": "Fed minutes point to more rate increases in 2027",
+          "what": "Minutes of the December 8-9 meeting showed almost all officials saw further increases as likely to be appropriate. Most judged that progress on bringing inflation down to 2% had stalled. A small group was open to a half-point increase if inflation does not improve. The Fed raised its rate to a range of 4.00% to 4.25% at that meeting in a unanimous vote.",
+          "why": "The minutes backed up what traders already expected, so short-term yields barely moved on Wednesday. Stocks still fell, and several outlets cited the prospect of more than one increase in 2027. Higher rates tend to support the dollar and weigh on gold.",
+          "watch": "The December jobs report on January 8, the main data release before the January 26-27 meeting."
         },
         {
           "type": "point",
-          "head": "Google code theft lifts cybersecurity stocks",
-          "what": "Google said an attacker used an employee's login to steal code for two Gemini 4 AI models from a testing environment on December 24 and 25. It reported no sign that customer data was accessed or that the models were altered. Alphabet fell 1.6% on Tuesday. Before the open today, Okta was up 4.3%, Zscaler 3.7%, CrowdStrike 3.6%, Palo Alto Networks 3.4% and Fortinet 3.2%, according to Investing.com.",
-          "why": "Investors are betting that companies will spend more on security. For Alphabet, the open question is how much the stolen code helps a competitor or attacker. Google has not said how much was taken.",
-          "watch": "Any further disclosure from Google, which says it is working with law enforcement."
+          "head": "Surprise copper tariff lifts US miners",
+          "what": "Trump signed a proclamation on Wednesday that puts a 15% tariff on refined copper imports from January 1, rising to 30% a year later. Ore, concentrates and scrap are excluded. Before the open, reports put Freeport-McMoRan up between 10% and 13% and Southern Copper up about 6.7%. In London, copper was up 2.6% at $12,321 a ton around 5 a.m. ET, after rising as much as 9%.",
+          "why": "Freeport says it produces about 70% of US refined copper, so a tariff on foreign metal raises the value of what it sells at home. Companies that buy copper face higher costs. MarketWatch noted that homebuilders edged lower on the news.",
+          "watch": "The Commerce Department is expected to propose adding more copper products in the coming weeks."
         },
         {
           "type": "point",
-          "head": "AI financing and memory chips stay in focus",
-          "what": "The Information reported that Oracle can borrow up to $15.7 billion from Broadcom to buy custom chips designed for OpenAI, then lease them to OpenAI. Oracle and Broadcom had each disclosed a matching loan without naming the other. Separately, SK Hynix said it will buy about $6.9 billion of chipmaking machines from ASML, with deliveries running through 2028.",
-          "why": "The two stories show different sides of AI spending. The Oracle loan adds to questions about suppliers financing their own customers, and Oracle shares fell 2.1% on Tuesday. The SK Hynix order supports equipment makers, but more memory capacity could eventually weigh on prices. Micron fell about 4.5% on Tuesday on worries about slower memory price growth.",
-          "watch": "Whether chip stocks hold their early gains after two weak days."
-        },
-        {
-          "type": "point",
-          "head": "Cuba and Iran remain open risks",
-          "what": "President Trump said the US is having \"extremely good talks\" with Cuba after Monday's strike on a Havana shipyard, but also said his patience is not unlimited. The UN Security Council met for about three and a half hours on Tuesday without passing a resolution. Iran says it will not negotiate unless Washington lifts sanctions and ends its naval blockade. Attacks on ships near the Strait of Hormuz have continued.",
-          "why": "Markets have mostly looked past both conflicts this week. A wider conflict would tend to lift oil, shipping costs and the dollar. Progress in talks would do the opposite.",
-          "watch": "Congress plans votes next week on limiting military action in Cuba, The New York Times reported."
+          "head": "New US limits on Chinese cars and advanced chips",
+          "what": "Trump signed a law that bans Chinese vehicles from being imported or built in the US for 15 years. Separately, a law barring sales of the most advanced AI chips to China is due to take effect on Friday. Trump had said he would neither sign nor veto that one.",
+          "why": "Most Chinese carmakers were already shut out of the US, so the immediate sales effect is small. BYD rose 1.1% in Hong Kong. The chip law matters more for Nvidia and its peers, because it limits what they can sell in a large market. Both add strain to the US-China trade truce.",
+          "watch": "Any response from Beijing, which has promised countermeasures on chips."
         }
       ]
     },
     {
       "title": "Overnight & Global",
-      "kicker": "Mostly higher, Korea lower",
+      "kicker": "Last session of 2026",
       "blocks": [
         {
           "type": "sub",
@@ -70,11 +63,11 @@
         },
         {
           "type": "p",
-          "text": "Most major markets rose in thin holiday trading. Japan's Nikkei 225 gained 0.5% to 61,060.46 and finished 2026 up about 21%. South Korea's Kospi fell 1.16% to 5,177.80, but still ended the year up 22.9%. Both markets are closed Thursday and reopen January 4."
+          "text": "Trading was light, with Tokyo and Seoul closed. Hong Kong's Hang Seng rose 0.2% to 22,773.48 in a half-day session, helped by mining stocks. It lost about 11% in 2026. Shanghai rose about 0.8% to 3,610.97."
         },
         {
           "type": "p",
-          "text": "Hong Kong's Hang Seng rose 1% to 22,723.81, helped by electric-car makers, while AI stocks Z.AI and MiniMax each fell by more than 10%. Shanghai gained 0.6% to 3,583.57. Chinese stocks are still heading for their worst year since 2022, according to CNBC."
+          "text": "China's official factory index was 49.5 in December, up from 49.4 and in line with forecasts. Readings below 50 mean activity is shrinking, and this was the third month in a row. Production improved, but new orders slipped to 49.3. The index for services and construction rose to 50.0 from 49.7."
         },
         {
           "type": "sub",
@@ -82,7 +75,7 @@
         },
         {
           "type": "p",
-          "text": "European shares are slightly higher. The STOXX 600 was up about 0.3% near 664 this morning, on course for a ninth straight daily gain. Reports named health care and chemicals as the leaders, while cheaper oil helped travel stocks. London's FTSE 100 and Germany's DAX were each up about 0.3% early. Germany's market closes early today and is shut Thursday."
+          "text": "European shares are close to flat. The STOXX 600 was down 0.1% to 0.2% near 662 this morning, after nine straight gains. It is up about 11% to 12% for the year, its fourth annual rise in a row. Travel and leisure stocks fell about 0.8% as fuel costs rose, while copper miners gained. London and Paris have a half day, and Germany, Italy and Switzerland are closed."
         },
         {
           "type": "sub",
@@ -90,11 +83,11 @@
         },
         {
           "type": "p",
-          "text": "The dollar index is around 106.8, near a 22-month high and up almost 9% this year, according to Reuters. Higher US interest rates are the main support. The euro is near $1.06, heading for its biggest yearly drop since 2015, and the pound is near $1.27."
+          "text": "The dollar index was little changed near 107 early today. It is up about 9% in 2026, which reports describe as its best year since 2015. Rising US interest rates have been the main support."
         },
         {
           "type": "p",
-          "text": "The yen was at about 162.5 per dollar, slightly stronger on the day. It is still close to its weakest level since the US and Japan stepped in together to support it in late July, and traders are alert to another move. The yuan firmed to about 6.66 per dollar after China's central bank set its daily reference rate at the strongest level since July 2022."
+          "text": "The euro was near $1.06, on track for its worst year since 2015, and the pound was near $1.27. The yen was about 162.5 per dollar, and the yuan about 6.67 per dollar. None moved much, so the Iran reports have not set off a large rush into the dollar."
         }
       ]
     },
@@ -105,33 +98,29 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Futures point to a modest recovery led by technology. At about 7:35 a.m. ET, Yahoo Finance had Nasdaq-100 futures up 0.5%, S&P 500 futures up 0.15% and Dow futures just above flat. Those gains grew through the morning, since earlier reports showed all three little changed. The live table may carry an older time stamp, so check it before comparing."
+          "text": "Futures point to a lower open. S&P 500 futures were down about 0.4% shortly before 7 a.m. ET, and Dow and Nasdaq-100 futures showed losses of 0.4% to 0.5% in earlier readings. The live table below was last refreshed around 5:20 a.m. ET, so check its time stamp before comparing."
         },
         {
           "type": "p",
-          "text": "The S&P 500 fell 0.34% to 7,393.40 on Tuesday, its second straight loss. The Nasdaq dropped 0.61% to 24,936.33 and the Dow slipped 0.05% to 50,455.94. The VIX, a gauge of expected stock swings, ended at 15.78, a fairly small rise."
-        },
-        {
-          "type": "p",
-          "text": "The \"Santa Claus rally\" window covers the last five trading days of the year and the first two of the next. The Nasdaq has given back its gains for that period, while the S&P 500 and Dow are still ahead, CNBC reported. Volume is light this week, which can exaggerate moves."
+          "text": "On Wednesday the S&P 500 fell 0.85% to 7,331.44, the Dow lost 0.99% to 49,962.51 and the Nasdaq dropped 0.84% to 24,729.82. Smaller companies did worse, with the Russell 2000 down 1.6%. The S&P 500 is still up about 7% for the year, but it needs a gain today to avoid a fourth straight monthly loss."
         }
       ]
     },
     {
       "title": "Rates & the Fed",
-      "kicker": "Minutes at 2 p.m. ET",
+      "kicker": "Yields up across the board",
       "blocks": [
         {
           "type": "p",
-          "text": "Yields edged up this morning. CNBC had the 10-year at about 5.08% and the 30-year at 5.47%, each up about 1 basis point (0.01 percentage point). The 2-year was unchanged at 4.87%. The 10-year pays about 21 basis points more than the 2-year. That is a narrow gap, but it means investors still want some extra pay to hold longer-term debt."
+          "text": "Early today the 2-year yield was about 4.92%, the 10-year 5.15% and the 30-year 5.55%, each up roughly 8 to 9 basis points (0.08 to 0.09 percentage point). The 10-year pays about 23 basis points more than the 2-year. That gap has narrowed this year because short-term yields rose faster: the 2-year started January near 3.47%."
         },
         {
           "type": "p",
-          "text": "Fed officials' median forecast puts the benchmark rate at about 4.6% at the end of 2027, which implies roughly two more quarter-point increases. That forecast was 4.1% in September. Individual views varied, so the minutes may show how firm the support is."
+          "text": "Futures imply about an 85% chance of a quarter-point increase at the January 26-27 meeting, according to CME's FedWatch tool. That was unchanged after the minutes. The odds of another increase in March were about 61%. These figures come from before today's jump in oil."
         },
         {
           "type": "p",
-          "text": "Growth is the other side of the debate. The Atlanta Fed's GDPNow model, which is a running estimate and not an official forecast, cut its fourth-quarter growth reading to 0.8% on December 23 from 1.5%. Its next update is due January 4."
+          "text": "Not everyone expects such a firm path. Tom Lee of Fundstrat told CNBC the Fed could turn out less aggressive in 2027 if pressure from tariffs and oil fades."
         },
         {
           "type": "sub",
@@ -147,7 +136,7 @@
     },
     {
       "title": "Stocks & Sectors",
-      "kicker": "Tuesday's close and early movers",
+      "kicker": "Wednesday's close and early movers",
       "blocks": [
         {
           "type": "sub",
@@ -155,15 +144,15 @@
         },
         {
           "type": "p",
-          "text": "Four of the 11 S&P 500 sectors rose on Tuesday, and about 58% of the index's stocks fell. Based on the main sector funds, energy led by a wide margin with a 1.3% gain, helped by refiners such as Valero, up about 3%. Materials and health care each added about 0.2%."
+          "text": "All 11 S&P 500 sectors fell on Wednesday. Judging by the main sector funds, materials dropped most, down about 1.7%. Utilities, communication services, real estate and consumer staples each lost about 1.3% to 1.4%. Rate-sensitive groups fell as traders digested the Fed minutes."
         },
         {
           "type": "p",
-          "text": "Communication services was weakest, down about 0.8%, as Alphabet and Netflix fell. Real estate lost about 0.7%, a sector that is sensitive to higher yields. Technology dropped about 0.6%, with Nvidia down 1.2%."
+          "text": "Health care held up best, down about 0.6%, and technology also lost about 0.6%. Nvidia fell 2.5%, one of the largest drags on the index. Cybersecurity went the other way: Okta gained 4.8% and Palo Alto Networks 3%, after Google disclosed the theft of AI model code this week."
         },
         {
           "type": "p",
-          "text": "Moderna was the S&P 500's top gainer, up 6.9%. A federal appeals court ruled that the company does not owe a $1.3 billion patent payment linked to Covid-19 vaccines sold to the US government. Arbutus Biopharma, one of the companies that sued, fell nearly 23%."
+          "text": "Snap rose about 5.7%. It agreed to pay $350 million, and up to $500 million in total, to settle claims by a group of states over teenagers' use of Snapchat."
         },
         {
           "type": "sub",
@@ -172,21 +161,21 @@
         {
           "type": "list",
           "items": [
-            "Cybersecurity: Okta, Zscaler, CrowdStrike, Palo Alto Networks and Fortinet are each up about 3% to 4% after the Google breach.",
-            "SK Hynix: its US-listed shares are up about 1% after the equipment order. ASML is up about 0.6%.",
-            "Oracle: down about 0.2% in overnight trading, after Tuesday's 2.1% drop.",
-            "Strategy, the large Bitcoin holder: up about 2% as Bitcoin recovers."
+            "Freeport-McMoRan: up between 10% and 13% on the copper tariff. Southern Copper is up about 6.7%.",
+            "BHP and Rio Tinto: up about 4.8% and 2.6%, also on copper.",
+            "CrowdStrike and Palo Alto Networks: up about 3.1% and 2.6%, adding to Wednesday's gains.",
+            "Crypto-linked stocks: higher as Bitcoin recovers."
           ]
         },
         {
           "type": "p",
-          "text": "Early quotes come from thin trading and may look different by 9:30 a.m. ET."
+          "text": "Early quotes come from thin holiday trading and may look different by 9:30 a.m. ET."
         }
       ]
     },
     {
       "title": "Commodities & Crypto",
-      "kicker": "Oil, gold, digital assets",
+      "kicker": "A broad rebound",
       "blocks": [
         {
           "type": "sub",
@@ -194,11 +183,15 @@
         },
         {
           "type": "p",
-          "text": "Crude is down for a second day. Brent settled at $89.37 on Tuesday and US crude at $78.93, as oil kept flowing out of the Persian Gulf despite the attacks. Today's further drop follows the stockpile estimate. The same report showed gasoline stocks down 2.1 million barrels and distillates, which include diesel, up 1.1 million."
+          "text": "Today's jump reverses Wednesday's drop. Brent settled at $87.03 and US crude at $76.36 after government data showed US crude stocks rose by about 5 million barrels, when analysts had expected a decline of about 2 million. Both are still on course for their largest yearly gains since 2021."
         },
         {
           "type": "p",
-          "text": "One caution on prices: the February Brent contract stops trading today. March has been trading at a lower price, so some screens may show a drop that only reflects the switch between contracts."
+          "text": "A note on comparisons: the February Brent contract expired on Wednesday. Today's price is for March, which had closed lower, near $84.30. That is why a price of about $89 counts as a gain of nearly 6%."
+        },
+        {
+          "type": "p",
+          "text": "Risk has also spread to the Red Sea. Yemen's Houthis said they attacked four sites in Saudi Arabia on Wednesday, including two ports, The Guardian reported."
         },
         {
           "type": "sub",
@@ -206,7 +199,7 @@
         },
         {
           "type": "p",
-          "text": "Spot gold was around $3,550 an ounce this morning after touching its lowest level since November 25. A strong dollar and high bond yields are the main pressures, because gold pays no interest. The metal is down more than 17% in 2026, on track for its worst year since 2013."
+          "text": "Spot gold rose 1.2% to $3,567.70 an ounce by about 4:15 a.m. ET, Reuters reported, recovering from its lowest level since November 25. It is still down about 17% this year, on track for its worst year since 2013. Analysts say the Iran war has hurt gold by lifting oil, inflation and interest rates, since gold pays no interest."
         },
         {
           "type": "sub",
@@ -214,25 +207,25 @@
         },
         {
           "type": "p",
-          "text": "Bitcoin was near $48,600 and Ether near $1,570 in early trading, both higher than at Tuesday's close. The recovery comes even though US Bitcoin funds had about $12.7 million of net withdrawals on Tuesday. That ended a three-day run that brought in about $449 million. Reports cite higher bond yields as a continuing drag."
+          "text": "Bitcoin moved back above $50,000 and was near $50,800 early today, up about 5%. Ether gained a similar amount to around $1,630. Reports cite spot buying and traders being forced to close bets on lower prices, but no single cause is clear. Bitcoin is still down more than 40% in 2026."
         }
       ]
     },
     {
       "title": "Today's Calendar",
-      "kicker": "Wednesday",
+      "kicker": "Thursday",
       "live": "calendar",
       "blocks": [
         {
           "type": "p",
-          "text": "The Fed minutes matter most today. The oil report could move energy stocks earlier in the session."
+          "text": "Jobless claims are the only major US release. They come out an hour before stocks open."
         },
         {
           "type": "list",
           "items": [
-            "9:45 a.m. ET, Chicago business activity index for December: expected at about 56, after 57.4. Readings above 50 mean growth, so that would be a slightly slower expansion.",
-            "10:30 a.m. ET, weekly US oil inventories: forecasts differ. The app's calendar shows a rise of 0.5 million barrels, while the Reuters poll pointed to a drop of about 0.5 million. A build near the industry estimate of 8.5 million would be far above both.",
-            "2:00 p.m. ET, minutes of the Fed's December 8-9 meeting: there is no numerical forecast. The focus is on support for a January increase."
+            "8:30 a.m. ET, weekly jobless claims: forecasts run from about 185,000 to 190,000, after 181,000. Claims that low mean few layoffs. A higher number could take some pressure off yields. Five states' figures were estimated last week after cyberattacks on their systems, so the data may be less reliable than usual.",
+            "10:30 a.m. ET, natural gas storage: the app's calendar shows an expected drop of 92 billion cubic feet, after a drop of 101 billion.",
+            "2:00 p.m. ET, recommended early close for the bond market. Stocks trade until 4 p.m."
           ]
         }
       ]
@@ -243,7 +236,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "No large company is confirmed to report today, and Kiplinger lists no noteworthy reports. Fourth-quarter earnings season starts in mid-January."
+          "text": "No large company is confirmed to report today, and Kiplinger lists no noteworthy reports. Some calendars show small companies such as Hub Group, but those dates are estimates. Fourth-quarter earnings season starts in mid-January."
         },
         {
           "type": "table",
@@ -254,9 +247,9 @@
           ],
           "rows": [
             [
-              "Yiren Digital (YRD)",
-              "Before the open; call at 8:00 a.m. ET",
-              "Small Chinese financial technology company. Reports results for the quarter ended September 30."
+              "None confirmed",
+              "Before the open",
+              "No major report found"
             ],
             [
               "None confirmed",
@@ -269,25 +262,25 @@
     },
     {
       "title": "Week Ahead",
-      "kicker": "Two trading days left in 2026",
+      "kicker": "Policy dates over a long weekend",
       "live": "week",
       "blocks": [
         {
           "type": "p",
-          "text": "After today, the calendar is light until the new year. Two policy dates fall on Friday, when US markets are closed, so any reaction in US stocks would wait until Monday, January 4."
+          "text": "US markets are closed Friday for New Year's Day and reopen Monday, January 4. Several policy changes land while they are shut, so Monday could bring a delayed reaction, along with any news on Iran."
         },
         {
           "type": "list",
           "items": [
-            "Thursday, December 31: weekly jobless claims, expected at 188,000 after 181,000. Stocks are due to trade a full day. The bond market is advised to close early at 2 p.m. ET.",
-            "Friday, January 1: US markets are closed. New limits on advanced chip sales to China are due to take effect. Beijing has promised countermeasures but has not named any.",
-            "Also January 1: Trump's deadline for raising tariffs on Canadian vehicles and parts to 50%. No order had been signed as of December 27, and the US ambassador has said the date could move if talks progress.",
-            "Around January 2: Tesla's fourth-quarter deliveries, date not confirmed. The average estimate compiled by the company is 481,871 vehicles, about 15% more than a year earlier.",
-            "Friday, January 8: the December jobs report at 8:30 a.m. ET, the biggest data release before the Fed's January meeting."
+            "Friday, January 1: the refined copper tariff and the new AI chip export law are due to take effect.",
+            "Also January 1: Trump's deadline for raising tariffs on Canadian vehicles and parts to 50% from 25%. The latest reports found, from several days ago, said no formal order had been issued, and the US ambassador has said the date could slip if talks progress.",
+            "Around January 2: Tesla's fourth-quarter deliveries, date not confirmed. Bank forecasts range from 485,000 at UBS to 500,000 at Goldman Sachs.",
+            "Next week: Democrats take control of Congress. Votes on limiting military action are planned.",
+            "Friday, January 8: the December jobs report at 8:30 a.m. ET. Economists polled by LSEG expect 67,000 new jobs and 4.1% unemployment. November showed a loss of 6,000 jobs and a 4.0% rate."
           ]
         }
       ]
     }
   ],
-  "bottom_line": "Stock futures are modestly higher, led by technology, while oil and gold are under pressure and long-term yields remain above 5%. The Fed minutes at 2 p.m. ET are the main scheduled event in a thin holiday session."
+  "bottom_line": "Stock futures are lower while oil, bond yields, gold and Bitcoin are higher on the last trading day of 2026. Iran is the main open question going into a three-day weekend for US markets."
 }
