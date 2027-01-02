@@ -1,289 +1,300 @@
 {
-  "date": "2027-01-01",
-  "written_at": "2027-01-01T12:42:00Z",
-  "title": "US markets closed today; oil, yields and tariffs set up Monday",
-  "dek": "Stocks ended 2026 with a fourth straight daily loss as oil jumped about 6% to 7% and the 10-year Treasury yield reached 5.2%. Since the close, President Trump has said no Iran strikes are imminent and has raised tariffs on Canadian cars to 35%.",
-  "quick": [
-    "US stock and bond markets are closed for New Year's Day. Index futures reopen Sunday at 6 p.m. ET and stocks on Monday at 9:30 a.m. ET.",
-    "The S&P 500 fell 0.9% on Thursday to 7,265.61. It gained 6.1% in 2026, its smallest annual rise since its 2022 loss.",
-    "Brent crude settled at $90.33, up about 7%. After the close, Trump said \"nothing imminent\" is planned on Iran.",
-    "The 10-year yield ended the year near 5.2%, its highest year-end level since 1999.",
-    "Trump raised the tariff on Canadian cars and core auto parts to 35% from 25%. Canada says it will respond.",
-    "Next big data: factory activity and job openings on Tuesday, then the December jobs report on Friday, January 8."
-  ],
-  "sections": [
+ "date": "2027-01-02",
+ "written_at": "2027-01-02T12:41:40Z",
+ "title": "US and Israel resume Iran strikes; oil futures reopen Sunday evening",
+ "dek": "The US and Israel launched major new strikes on Iran on Friday night, and Iran has responded with missiles and a threat against Gulf oil terminals. Markets are closed for the weekend, so the first full price reaction comes when futures reopen Sunday at 6 p.m. ET.",
+ "quick": [
+  "The US and Israel resumed large-scale strikes on Iran. Trump says the campaign is \"not finished.\" He speaks at 9 a.m. ET today.",
+  "Iran told tankers to stay away from Gulf oil terminals. QatarEnergy has suspended all port operations, including at its main gas export hub.",
+  "Brent crude closed at $90.33 on Thursday. Weekend trading on a crypto platform has put it near $97, but that is not an official price.",
+  "Bitcoin has fallen to around $47,000, down about 4%, in one of the few markets open this weekend.",
+  "Stocks went into the break weaker: the S&P 500 fell 0.9% Thursday and the 10-year Treasury yield reached 5.2%.",
+  "Next week's main data is Friday's December jobs report."
+ ],
+ "sections": [
+  {
+   "title": "What's Driving Markets",
+   "kicker": "Ranked by market impact",
+   "blocks": [
     {
-      "title": "What's Driving Markets",
-      "kicker": "Ranked by market impact",
-      "blocks": [
-        {
-          "type": "point",
-          "head": "Trump says nothing is imminent on Iran",
-          "what": "Speaking at Mar-a-Lago after markets closed, Trump said no new strikes are imminent but that Iran is \"misbehaving.\" Hours earlier, reports that he was weighing major strikes had pushed oil up sharply. Iran's foreign minister said the country is ready for war, while Tehran also said it plans to host talks with countries in the region. Iran's military says tankers caught fire after hitting sea mines in the Strait of Hormuz; reports of its count range from seven to nine, and the US has disputed its account.",
-          "why": "Thursday's rise in oil came from the risk of new strikes, and US oil futures have not traded since the comments. If traders read them as calming, crude and bond yields could give back some of the gain. Airlines and other heavy fuel users would be the most direct beneficiaries, and energy producers the most exposed.",
-          "watch": "Oil futures when they reopen Sunday evening, and any White House decision over the weekend. The Jerusalem Post, citing unnamed sources, reported that a decision could come within days."
-        },
-        {
-          "type": "point",
-          "head": "The 10-year yield ends 2026 at 5.2%",
-          "what": "The 10-year Treasury yield jumped about 14 basis points (0.14 percentage point) on Thursday to roughly 5.2%. That is its first year-end above 5% since 2001 and the highest since 1999. The 2-year rose by a similar amount to about 4.98%, its highest since May 2024. Trading was thin ahead of the holiday.",
-          "why": "Higher oil raises inflation worries, and that raises expectations for Fed rate increases. Higher yields push up mortgage and company borrowing costs. They also weigh on technology and real estate shares, which were among Thursday's weakest groups.",
-          "watch": "Whether the move holds on Monday, when normal trading volumes start to return."
-        },
-        {
-          "type": "point",
-          "head": "US raises tariffs on Canadian cars and parts to 35%",
-          "what": "Trump signed a proclamation on Thursday lifting the tariff on Canadian passenger vehicles to 35% from 25%, and setting a 35% rate on core auto parts. He had earlier threatened 50%. For goods that qualify under the North American trade pact, the tariff applies only to the non-US content. Prime Minister Mark Carney called the move \"entirely unjustified\" and said Canada will act to protect its workers, without announcing specific steps.",
-          "why": "Car parts often cross the border several times, so the change raises costs for automakers with plants in both countries and for their suppliers. Most coverage appeared around or after the close, so auto shares and the Canadian dollar may not fully reflect it until Monday.",
-          "watch": "The start date. ABC, citing a White House fact sheet, says the rate takes effect within a week of a Commerce Department notice, while some other reports gave January 1. Canada's response is the other open question."
-        },
-        {
-          "type": "point",
-          "head": "Copper tariff takes effect and miners surge",
-          "what": "A 15% US tariff on refined copper imports starts today and rises to 30% in 2028. Freeport-McMoRan rose about 12.5% on Thursday, its best day since April 2025. New York copper futures gained about 10%, after rising as much as 18% overnight. London prices rose by less.",
-          "why": "The tariff raises the value of copper produced inside the US, which helps domestic miners. It raises costs for users such as builders, electrical equipment makers and manufacturers.",
-          "watch": "Whether the New York premium lasts. Some analysts point to large US stockpiles, which could limit it."
-        },
-        {
-          "type": "point",
-          "head": "Law limiting AI chip sales to China kicks in",
-          "what": "The Export Controls Modernization Act is due to become law on or around today without Trump's signature. He said he would neither sign nor veto it. It writes limits on selling the most advanced AI chips to China into law and gives Congress time to review some export licenses. China has promised countermeasures but has not announced specific ones in the reports found.",
-          "why": "The main names affected are Nvidia, AMD and makers of chip equipment. Nvidia fell about 1.3% on Thursday and lost about 28% in 2026.",
-          "watch": "Beijing's response."
-        }
-      ]
+     "type": "point",
+     "head": "US and Israel restart major strikes on Iran",
+     "what": "The strikes began late Friday US time and hit targets across Iran, including Tehran. The US also dropped its largest non-nuclear bomb on an Iranian island in the Strait of Hormuz. Trump put the odds that Supreme Leader Mojtaba Khamenei was killed at \"50-50\"; that is unconfirmed. Iran fired missiles at Israel and several Gulf states, and Saudi authorities say debris from intercepted missiles killed 12 people in Riyadh.",
+     "why": "This reverses the setup from Thursday night, when Trump said nothing was imminent. Higher oil prices would add to inflation pressure, which tends to hurt bonds, airlines and other heavy fuel users, and to help oil producers. Analysts quoted by Bloomberg expect Asian stocks to fall on Monday and the dollar to gain.",
+     "watch": "Trump's 9 a.m. ET news conference at Mar-a-Lago with military and intelligence chiefs. Listen for how long the campaign may last and whether energy sites are targets."
     },
     {
-      "title": "Overnight & Global",
-      "kicker": "Most markets closed",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Most major markets are shut today, including Tokyo, Hong Kong, mainland China, London and the main European exchanges. The figures below are from the last sessions of 2026."
-        },
-        {
-          "type": "sub",
-          "text": "Asia"
-        },
-        {
-          "type": "p",
-          "text": "South Korea gave the day's main economic news. December exports reached a record $141.3 billion, according to its trade ministry. Chip exports rose 258.5% from a year earlier to $74.45 billion, more than half of the total. The numbers point to continued heavy spending on AI data centers."
-        },
-        {
-          "type": "p",
-          "text": "Hong Kong's Hang Seng ended Thursday up 0.2% at 22,773.48, and Shanghai gained 0.8% to 3,610.97. Japan's Nikkei finished its year on Wednesday at 61,060.46. China's official factory index was 49.5 in December. Readings below 50 mean activity is shrinking, and this was the third month in a row."
-        },
-        {
-          "type": "sub",
-          "text": "Europe"
-        },
-        {
-          "type": "p",
-          "text": "The STOXX 600 finished Thursday almost unchanged at about 662.7, ending a run of nine gains. It rose about 12% in 2026, its fourth annual gain in a row, and beat the S&P 500 for a second year. London's FTSE 100 added 0.1% to 10,960.29 and gained about 10% for the year. European markets closed before Trump's latest Iran comments."
-        },
-        {
-          "type": "sub",
-          "text": "Currencies"
-        },
-        {
-          "type": "p",
-          "text": "The dollar index ended near 107.4. It rose about 9% in 2026, which Reuters figures show as its best year since 2015. Rising US interest rates were the main support."
-        },
-        {
-          "type": "p",
-          "text": "The euro is near $1.054 after its worst year since 2015, and the pound is near $1.268. The yuan is about 6.67 per dollar. The yen is the one to watch, at about 163 per dollar. That is weaker than the area around 162 where reports say Japan stepped in to support it earlier in 2026."
-        }
-      ]
+     "type": "point",
+     "head": "Iran threatens Gulf oil terminals, and ports clear out",
+     "what": "Iran's Revolutionary Guard said tankers may not dock at terminals in the Persian Gulf or the Gulf of Oman, and that any terminal allowing it would be a target. QatarEnergy then suspended all port operations until further notice and told ships to leave Ras Laffan, its liquefied natural gas (LNG) export hub, and Mesaieed. Reuters sources say Oman's Sohar port also told ships to move out. Bloomberg reports that loadings at Sohar and Fujairah in the UAE appear suspended, and that the US military has paused security support for ships crossing Hormuz.",
+     "why": "Sohar and Fujairah matter because they sit outside the Strait of Hormuz and serve as a way around it. About a fifth of the world's traded oil and gas normally passes through the strait. A long halt would push up oil and LNG prices, with importers in Asia and Europe the most exposed.",
+     "watch": "Any sign that loadings have restarted, and whether energy facilities are hit. Trump has warned of attacks on Iran's infrastructure if it targets the region's energy assets."
     },
     {
-      "title": "Market Snapshot",
-      "kicker": "Thursday's close",
-      "live": "snapshot",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "There is no US trading today, so the table below shows where things ended on Thursday. The S&P 500 fell 0.9%, the Dow lost 441.73 points, or 0.9%, and the Nasdaq dropped 1.0%. Smaller companies fell by a similar amount. The VIX, a gauge of expected stock swings, rose to 17.69. Futures losses in the table are also from Thursday and are not a signal for Monday."
-        },
-        {
-          "type": "p",
-          "text": "For 2026, the S&P 500 gained 6.1%, the Nasdaq about 5.4% and the Dow about 3.0%. All three rose for a fourth straight year, but by the least of those four. The S&P 500 fell in each of the last four months, which last happened at the end of a year in 1941. The Wall Street Journal noted that the Nasdaq is more than 11% below its October high."
-        }
-      ]
+     "type": "point",
+     "head": "Yields were already at multi-decade highs",
+     "what": "The 10-year Treasury yield jumped about 14 basis points (0.14 percentage point) on Thursday to roughly 5.2%, the highest year-end level since 1999. That came on reports that strikes were being considered, before they happened.",
+     "why": "Two forces now pull in opposite directions. Investors often buy Treasuries for safety in a crisis, which lowers yields. Costlier oil raises inflation worries, which lifts them. On Thursday the inflation worry won.",
+     "watch": "Treasury futures on Sunday evening, for a first read on which force is stronger."
     },
     {
-      "title": "Rates & the Fed",
-      "kicker": "Yields at year-end highs",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "The 2-year yield ended at about 4.98%, the 10-year at 5.20% and the 30-year at 5.58%. The 10-year pays about 22 basis points more than the 2-year. That gap shrank during 2026 because short-term yields rose faster: the 2-year began the year near 3.47%."
-        },
-        {
-          "type": "p",
-          "text": "The Fed's target range is 4.00% to 4.25% after an increase in December. Minutes of that meeting, released Wednesday, showed almost all officials expect further increases to be appropriate. Most judged that progress on inflation had stalled, and a few were open to a half-point move."
-        },
-        {
-          "type": "p",
-          "text": "Reports on fed funds futures put the chance of a quarter-point increase at the January 26-27 meeting at about 85%. They also show at least two increases priced in for 2027. Thursday's jobless claims did not argue against that. New claims were 188,000, below the 190,000 economists expected, and low claims mean few layoffs."
-        },
-        {
-          "type": "sub",
-          "text": "Fed speakers today"
-        },
-        {
-          "type": "list",
-          "items": [
-            "None found for the holiday. Preview calendars list Richmond Fed President Tom Barkin and San Francisco Fed President Mary Daly for Wednesday, January 6."
-          ]
-        }
-      ]
+     "type": "point",
+     "head": "Canada weighs its answer to 35% US auto tariffs",
+     "what": "Trump on Thursday raised the tariff on Canadian passenger vehicles and core auto parts to 35% from 25%. Prime Minister Mark Carney called it \"entirely unjustified\" and said Canada will act to protect workers, but Ottawa has not announced specific steps. Ontario Premier Doug Ford has called for matching tariffs on US vehicles.",
+     "why": "Parts can cross the border several times during production, so automakers and suppliers with plants in both countries face higher costs. Auto shares have had little chance to react, since the news came around Thursday's close.",
+     "watch": "The start date, which reports describe differently, and Canada's formal response."
     },
     {
-      "title": "Stocks & Sectors",
-      "kicker": "Thursday's session",
-      "blocks": [
-        {
-          "type": "sub",
-          "text": "Leaders and laggards"
-        },
-        {
-          "type": "p",
-          "text": "Going by the main sector funds, energy was the only one of 11 groups to rise, up 0.1%. The gain was small given how far oil moved. Consumer staples (down 0.2%) and materials (down 0.4%) held up better than the market. Copper miners helped materials."
-        },
-        {
-          "type": "p",
-          "text": "Industrials fell most, down 1.5%, with airlines under pressure from fuel costs. Technology lost 1.4% and real estate 1.3%, both sensitive to higher yields. Financials fell about 1%."
-        },
-        {
-          "type": "sub",
-          "text": "Notable movers on Thursday"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Freeport-McMoRan: up about 12.5% on the copper tariff. Southern Copper also rose.",
-            "JetBlue: down about 13% as oil jumped. Its fuel bill rose 61% in the third quarter.",
-            "United and American: each down about 4%. Cruise lines Carnival and Norwegian also fell on fuel costs.",
-            "Nvidia: down about 1.3% to $134.85. MarketWatch called 2026 its worst year since 2022."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "There is no pre-market trading today. On Monday, automakers and parts suppliers, airlines, oil producers and chip stocks are the groups with the most news to absorb."
-        }
-      ]
+     "type": "point",
+     "head": "New limits on AI chip sales to China become law",
+     "what": "The Export Controls Modernization Act became law on January 1 without Trump's signature, according to reports. It bars licenses for the most advanced AI chips to go to China and gives Congress more oversight of others. Beijing has promised countermeasures; no specific step has been confirmed. Reuters reported earlier that China was considering broad new limits on rare-earth exports.",
+     "why": "Nvidia, AMD and chip-equipment makers are the most directly affected. Rare-earth limits would reach further, into electronics, autos and defense.",
+     "watch": "Any announcement from Beijing as its offices return from the New Year break."
     },
     {
-      "title": "Commodities & Crypto",
-      "kicker": "Oil's best year since 2021",
-      "blocks": [
-        {
-          "type": "sub",
-          "text": "Oil"
-        },
-        {
-          "type": "p",
-          "text": "Brent settled at $90.33 on Thursday, up about 7%, and US crude at $80.87, up 5.9%. Brent rose about 48% in 2026 and US crude about 41%, the largest annual gains since 2021. Both are still below the year's highs, which were above $100."
-        },
-        {
-          "type": "p",
-          "text": "The Red Sea is a second supply risk. A Saudi-led coalition said Yemen's Houthis have begun laying drifting mines in its southern waters, and that it has removed 26. Saudi Arabia has been sending more oil through its Red Sea ports because of the trouble in Hormuz. An analyst at the security firm Ambrey doubted that mines had been placed along the main shipping routes, and no halt to shipping has been confirmed."
-        },
-        {
-          "type": "p",
-          "text": "On supply, OPEC+ kept its first-quarter output targets unchanged at its November meeting and put off a decision on 2027 quotas until June."
-        },
-        {
-          "type": "sub",
-          "text": "Gold"
-        },
-        {
-          "type": "p",
-          "text": "Gold futures settled near $3,585 an ounce on Thursday, up more than 1% on the day. They still lost about 17% in 2026, the worst year since 2013. Silver fell about 39%, its worst year since 1981. Higher interest rates were a headwind, since neither metal pays interest."
-        },
-        {
-          "type": "sub",
-          "text": "Crypto"
-        },
-        {
-          "type": "p",
-          "text": "Crypto trades through the holiday. Bitcoin is around $49,000 to $49,500, back below $50,000 after reaching about $51,300 on Thursday. Ether was near $1,590 late Thursday. With other markets shut, it is one of the few live gauges of risk appetite this weekend, but holiday trading is thin."
-        }
-      ]
-    },
-    {
-      "title": "Today's Calendar",
-      "kicker": "Holiday",
-      "live": "calendar",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "There are no US economic releases today. These are the dates that matter for the long weekend:"
-        },
-        {
-          "type": "list",
-          "items": [
-            "Today: US stock, bond and futures markets are closed.",
-            "Around Saturday, January 2: Tesla's fourth-quarter deliveries, which could slip to Monday. Tesla has not confirmed a date. The average of 28 analysts compiled by the company is about 481,900 vehicles. It needs about 483,900 to match its full-year record from 2023.",
-            "Sunday, 6 p.m. ET: index and oil futures reopen. This will be the first reaction to the Iran comments and the Canada tariffs."
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Earnings to Watch",
-      "kicker": "None today",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "No major US company is reporting on the holiday. The next well-known name found on calendars is below. The large banks start the main fourth-quarter season in mid-January."
-        },
-        {
-          "type": "table",
-          "cols": [
-            "Company",
-            "When",
-            "What to watch"
-          ],
-          "rows": [
-            [
-              "None today",
-              "Markets closed",
-              "No reports before the open or after the close"
-            ],
-            [
-              "Constellation Brands",
-              "Wed., Jan. 6, after the close (per earnings calendars)",
-              "Beer demand, and any comment on tariffs and consumer spending"
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "title": "Week Ahead",
-      "kicker": "January 4 to 8",
-      "live": "week",
-      "blocks": [
-        {
-          "type": "p",
-          "text": "Monday is the first trading day of 2027 and has no major US data, so the weekend's news should set the tone. The data builds toward Friday's jobs report, the main release before the Fed's late-January meeting."
-        },
-        {
-          "type": "list",
-          "items": [
-            "Tuesday, January 5: the ISM factory index, expected near 55.1 after 55.4, where readings above 50 mean growth. Job openings are due the same morning, with forecasts from 7.60 million to 7.75 million.",
-            "Wednesday, January 6: ADP's report on private hiring, plus the Fed's Barkin and Daly.",
-            "Thursday, January 7: weekly jobless claims and the ISM services index.",
-            "Friday, January 8, 8:30 a.m. ET: the December jobs report. Forecasts center on 60,000 to 67,000 new jobs, after a loss of 6,000 in November. Unemployment is expected to edge up to 4.1% from 4.0%."
-          ]
-        },
-        {
-          "type": "p",
-          "text": "Politics also returns. Democrats take control of Congress next week, and The Wall Street Journal reports they are preparing action on credit cards, private equity and housing."
-        }
-      ]
+     "type": "point",
+     "head": "BYD's growth stalls",
+     "what": "China's largest electric-car maker sold about 4.6 million vehicles in 2026, up just 0.07%. Reuters called it the weakest growth in six years. Overseas sales rose 76.5% to about 1.85 million, which offset a drop at home.",
+     "why": "The figures show how competitive China's car market has become, and how much its automakers now rely on exports as trade barriers rise. They also set the scene for Tesla's numbers.",
+     "watch": "Tesla's fourth-quarter deliveries, which could come as soon as today. No results were found as of this writing."
     }
-  ],
-  "bottom_line": "Markets ended 2026 with stocks lower and oil and bond yields higher, and US trading is closed until futures reopen Sunday evening. Trump's comment that no Iran strikes are imminent and the new Canada auto tariffs are the main items not yet reflected in prices."
+   ]
+  },
+  {
+   "title": "Overnight & Global",
+   "kicker": "Markets closed until Monday",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "It's Saturday, so the major stock and currency markets are shut. Prices below are from the last sessions before the strikes."
+    },
+    {
+     "type": "sub",
+     "text": "Middle East"
+    },
+    {
+     "type": "p",
+     "text": "Tehran's main stock index fell 4.45% on Saturday, according to Iran International. Air travel is also disrupted. Dubai's airports reported delays and cancellations after a temporary partial closure of UAE airspace, and Iraq closed its airspace for 24 hours. British Airways canceled Saturday flights to and from Dubai and Doha, and Emirates resumed check-in after a pause."
+    },
+    {
+     "type": "sub",
+     "text": "Asia"
+    },
+    {
+     "type": "p",
+     "text": "Tokyo and other Asian markets reopen on Monday and will be among the first to trade on the news. Japan, South Korea and India import most of their oil, so higher prices are a direct cost. One strategist quoted by Bloomberg said some strike risk was already priced in, and was reluctant to call this the start of a long selloff."
+    },
+    {
+     "type": "p",
+     "text": "Before the break, Japan's Nikkei closed at 61,060.46. Hong Kong's Hang Seng ended Thursday up 0.2% at 22,773.48, and Shanghai gained 0.8% to 3,610.97."
+    },
+    {
+     "type": "sub",
+     "text": "Europe"
+    },
+    {
+     "type": "p",
+     "text": "The STOXX 600 ended the year nearly unchanged on the day at about 662.7, and London's FTSE 100 added 0.1% to 10,960.29. Europe's main exposure is energy. Its supplies of LNG depend partly on global cargoes, so a long Qatari stoppage could raise prices there. In the UK, the cap on household energy bills had already risen 26% for January."
+    },
+    {
+     "type": "sub",
+     "text": "Currencies"
+    },
+    {
+     "type": "p",
+     "text": "The dollar index last stood near 107.4. Analysts cited in weekend coverage expect it to draw early safe-haven demand. The euro was near $1.054, the pound near $1.268 and the yuan about 6.67 per dollar."
+    },
+    {
+     "type": "p",
+     "text": "The yen was close to 163 per dollar. It is often treated as a safe haven, but Japan's oil import bill works against it when crude rises. It is also weaker than the area around 162, where Japan was reported to have stepped in to support it in 2026."
+    }
+   ]
+  },
+  {
+   "title": "Market Snapshot",
+   "kicker": "Thursday's close",
+   "live": "snapshot",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The table shows where markets stood on Thursday, before the strikes. The S&P 500 fell 0.9% to 7,265.61, the Dow lost 0.9% and the Nasdaq fell 1.0%. It was the S&P 500's fourth straight daily loss. Futures in the table also show Thursday's moves, so they say nothing yet about Monday."
+    },
+    {
+     "type": "p",
+     "text": "The VIX, a gauge of expected stock swings, ended at 17.69. That was measured before the strikes. Crypto is the only part of the table that trades all weekend, and those prices change by the hour."
+    }
+   ]
+  },
+  {
+   "title": "Rates & the Fed",
+   "kicker": "Oil complicates the picture",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "The 2-year yield ended Thursday at about 4.98%, the 10-year at 5.20% and the 30-year at 5.58%. The 10-year pays about 22 basis points more than the 2-year, a fairly small gap. It means short-term rates are nearly as high as long-term ones."
+    },
+    {
+     "type": "p",
+     "text": "The Fed raised its target range to 4.00% to 4.25% in December. Minutes of that meeting showed almost all officials expect further increases to be appropriate, and most judged that progress on inflation had stalled."
+    },
+    {
+     "type": "p",
+     "text": "Before the strikes, reports on fed funds futures put the chance of a quarter-point increase at the January 26-27 meeting at about 85%. That figure has not been updated for the new fighting. Higher energy costs could strengthen the case for raising rates, while damage to growth or confidence could weaken it."
+    },
+    {
+     "type": "sub",
+     "text": "Fed speakers"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Today: none found.",
+      "Wednesday, January 6, 8:30 a.m. ET: Richmond Fed President Tom Barkin speaks on the 2027 outlook in Raleigh, with audience questions."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Stocks & Sectors",
+   "kicker": "Thursday's session",
+   "blocks": [
+    {
+     "type": "sub",
+     "text": "Leaders and laggards"
+    },
+    {
+     "type": "p",
+     "text": "Going by the main sector funds, energy was the only one of 11 groups to rise on Thursday, up 0.1%. Consumer staples (down 0.2%) and materials (down 0.4%) held up better than the market. Industrials fell most, down 1.5%, followed by technology, down 1.4%, and real estate, down 1.3%."
+    },
+    {
+     "type": "sub",
+     "text": "Groups with the most to absorb on Monday"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Airlines and cruise lines: fuel costs and canceled flights. JetBlue fell about 13% on Thursday, and United and American about 4% each, before the strikes.",
+      "Oil and gas producers: higher prices help, though companies with operations in the Gulf also face physical risk. US LNG exporters could see more demand if Qatar's halt lasts.",
+      "Defense contractors: they often get attention when fighting resumes.",
+      "Automakers and parts suppliers: the Canada tariffs, plus the effect of fuel prices on car buyers.",
+      "Chipmakers: the new China export law. Nvidia closed at $134.85 on Thursday, down about 1.3%.",
+      "Copper miners: a 15% US tariff on refined copper took effect January 1. Freeport-McMoRan rose about 12.5% on Thursday."
+     ]
+    },
+    {
+     "type": "p",
+     "text": "There is no pre-market trading today."
+    }
+   ]
+  },
+  {
+   "title": "Commodities & Crypto",
+   "kicker": "Oil is the main channel",
+   "blocks": [
+    {
+     "type": "sub",
+     "text": "Oil and gas"
+    },
+    {
+     "type": "p",
+     "text": "Official prices are from Thursday: Brent settled at $90.33, up 7.1%, and US crude at $80.87, up 5.9%. Since then, oil-linked contracts on the crypto platform Hyperliquid have risen. Reports put Brent there at about $97 and US crude between $85 and $87. These markets are far smaller than the main futures exchanges, so treat them as a rough signal."
+    },
+    {
+     "type": "p",
+     "text": "Eurasia Group says prices are likely to reach $100 or more. Priyanka Sachdeva of Phillip Nova also said a move toward $100 for Brent can't be ruled out. Brent was above $100 at its 2026 high."
+    },
+    {
+     "type": "p",
+     "text": "There is little sign of extra supply on the way. OPEC+ has kept its output targets unchanged for the first quarter, and no emergency meeting was found in today's reports. Qatar's gas exports were already reduced: attacks last March knocked out about 17% of its LNG export capacity."
+    },
+    {
+     "type": "sub",
+     "text": "Gold"
+    },
+    {
+     "type": "p",
+     "text": "Gold futures last traded near $3,589 an ounce, up about 1.6% on Thursday. Gold often rises when geopolitical risk does. High interest rates are the counterweight, since gold pays no interest, and it lost about 17% in 2026."
+    },
+    {
+     "type": "sub",
+     "text": "Crypto"
+    },
+    {
+     "type": "p",
+     "text": "Bitcoin is around $47,000, compared with $49,000 or more on Friday morning. Ether is near $1,530. Crypto fell as the strikes began, and one count put bets on rising prices that were forcibly closed at $316 million over four hours on Friday evening. Bitcoin is trading like a risky asset here, not a safe haven."
+    }
+   ]
+  },
+  {
+   "title": "Today's Calendar",
+   "kicker": "Saturday",
+   "live": "calendar",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "There are no US economic releases this weekend. News from the Middle East is what matters:"
+    },
+    {
+     "type": "list",
+     "items": [
+      "Today, 9 a.m. ET: Trump's news conference on Iran.",
+      "Today or Monday: Tesla's fourth-quarter deliveries, with no confirmed date. The average of 28 analysts compiled by the company is about 481,900 vehicles.",
+      "Sunday: the new Congress begins, with Democrats taking control. Their leaders say they will move quickly on legislation to end the military campaign.",
+      "Sunday, 6 p.m. ET: stock index, Treasury, oil and gold futures reopen."
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Earnings to Watch",
+   "kicker": "None this weekend",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "No major company reports today. The large banks open the main fourth-quarter season in mid-January."
+    },
+    {
+     "type": "table",
+     "cols": [
+      "Company",
+      "When",
+      "What to watch"
+     ],
+     "rows": [
+      [
+       "None today",
+       "Weekend",
+       "No reports before the open or after the close"
+      ],
+      [
+       "Constellation Brands",
+       "Wed., Jan. 6, after the close",
+       "Beer demand, tariffs and consumer spending. The company's call is Thursday at 8 a.m. ET"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Week Ahead",
+   "kicker": "January 4 to 8",
+   "live": "week",
+   "blocks": [
+    {
+     "type": "p",
+     "text": "Monday is the first US trading day of 2027, and no major US data is due. Iran news is likely to set the tone early in the week. After that, attention shifts to the job market, ahead of the Fed's late-January meeting."
+    },
+    {
+     "type": "list",
+     "items": [
+      "Tuesday, January 5, 10 a.m. ET: the ISM factory index, expected near 55, where readings above 50 mean growth. November job openings are due at the same time, with forecasts around 7.75 million.",
+      "Wednesday, January 6: ADP's report on private hiring at 8:15 a.m. ET, then Barkin. Constellation Brands reports after the close.",
+      "Thursday, January 7: weekly jobless claims, and the ISM services index at 10 a.m. ET, expected near 55.3.",
+      "Friday, January 8, 8:30 a.m. ET: the December jobs report. An LSEG poll points to 67,000 new jobs, after a loss of 6,000 in November, and unemployment of 4.1%, up from 4.0%."
+     ]
+    }
+   ]
+  }
+ ],
+ "bottom_line": "Markets closed Thursday with stocks lower and oil and yields higher, and the conflict has widened since then. Sunday evening's futures open will give the first broad price reaction, with Gulf oil and gas shipping the main thing to watch."
 }
